@@ -1,12 +1,15 @@
 'use client';
 
-import { use, useState } from 'react';
+import { Suspense, use, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, Smartphone, BookOpen, Bell, CheckCircle2 } from 'lucide-react';
 import { ARTICLES } from '@/lib/articles';
 
-export default function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
+  // Keep everything that was previously inside ArticlePage right here
+
+
   const { slug } = use(params);
   const searchParams = useSearchParams();
   const [storyMode, setStoryMode] = useState(searchParams.get('mode') === 'story');
@@ -123,4 +126,15 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
       </main>
     </div>
   );
+  }
+
+export default function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+  return (
+    <Suspense fallback={<div className="p-8 text-center">Loading article...</div>}>
+      <ArticleContent params={params} />
+    </Suspense>
+  );
 }
+
+
+
