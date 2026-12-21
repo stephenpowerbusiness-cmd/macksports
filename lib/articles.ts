@@ -51,4 +51,26 @@ export const ARTICLES: Article[] = [
       'Prescott added a third rushing touchdown and Brandon Aubrey drilled a 48-yard field goal with 4:02 remaining to pull Dallas within seven, but Corum and the Rams offense converted on third down to run out the clock.',
     ],
   },
+    {
+    slug: 'reece-walsh-ormeau-servo-footage-instigator-or-victim',
+    sport: 'NRL',
+    headline: 'Opinion: Look Closer at the Reece Walsh Servo Footage—Is This the Classic NRL Penalty Bait?',
+    summary: 'While social media rushes to paint the Broncos fullback as an innocent bystander at Ormeau, a closer look at the personal-space pressure tells a very different story.',
+    author: 'Mack Sports Desk',
+    publishedAt: 'Dec 21, 2026',
+    readTime: '3 min read',
+    slides: [
+      { tag: 'NRL ANALYSIS', title: 'Look Closer at the Ormeau Footage', body: 'Social feeds are rushing to paint Reece Walsh as the victim—but the body language tells a familiar rugby league story.' },
+      { tag: 'THE NRL PLAYBOOK', title: 'Crowd the Space, Draw the Shove', body: 'Every NRL fan knows the melee tactic: step right into an opponent’s face, apply pressure, and wait for the retaliatory push.' },
+      { tag: 'THE VERDICT', title: 'Stop Buying the Victim Narrative', body: 'When someone steps into your personal space at a servo, pushing back is a natural reaction—yet the heavier retaliation followed.' },
+    ],
+    content: [
+      'The internet has wasted zero time crowning Brisbane Broncos superstar Reece Walsh the victim following the viral service station confrontation in Ormeau on the northern Gold Coast. At first glance, the clip shows a member of the public shoving Walsh before the Broncos fullback fires back with a heavy push of his own—and the social media sympathy machine immediately went into overdrive.',
+      'Look closer at the mechanics of what happened before that first shove, because every diehard rugby league fan has seen this exact routine play out on an NRL field a dozen times.',
+      'Whenever a melee or push-and-shove erupts during a match, Walsh is rarely far from the middle of it. The textbook NRL dark art is simple: identify an opponent running hot on adrenaline, walk straight into their personal space, get forehead-to-forehead without throwing a strike, and apply just enough pressure until they snap and shove you away to draw the penalty.',
+      'Watch the Ormeau forecourt footage again through that lens. Walsh steps deliberately into the man’s personal space, crowding him face-to-face until the man reacts by shoving Walsh back to clear his own space—a basic reflex when someone walks right up into your face.',
+      'What followed was a far heavier physical retaliation from an elite professional athlete, yet the public narrative has already been spun into a familiar "poor me" storyline while Queensland Police continue their inquiries. Before everyone blindly accepts the victim angle, fans should pay closer attention to who closed the distance first.',
+    ],
+  },
+
 ];
