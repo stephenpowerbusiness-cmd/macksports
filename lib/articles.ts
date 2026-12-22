@@ -11,7 +11,46 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
-     {
+      {
+    slug: 'reece-walsh-three-viral-clips-19-months-pattern',
+    sport: 'NRL',
+    headline: 'Three Viral Clips in 19 Months: Inside Reece Walsh’s Repeat Cycle of Chaos and Damage Control',
+    summary: 'From the May 2025 boxing-glove punch to the September toilet-bowl clip and the Ormeau servo scuffle, every Walsh headline follows the exact same script.',
+    author: 'Mack Sports Desk',
+    publishedAt: 'Dec 22, 2026',
+    readTime: '3 min read',
+    slides: [
+      {
+        tag: 'INCIDENT 1 • MAY 2025',
+        title: 'The Boxing Glove Punch & Morning TV Apology',
+        body: 'In May 2025, Walsh uploaded a TikTok punching a mate in the head with a boxing glove—then appeared on breakfast television days later admitting "it’s not a good look."'
+      },
+      {
+        tag: 'INCIDENT 2 • SEPT 2025',
+        title: 'The Toilet-Bowl Clip & Club Damage Control',
+        body: 'Four months later, Walsh filmed himself drinking water from a toilet bowl as a "recovery method," forcing Brisbane into another round of official damage control.'
+      },
+      {
+        tag: 'INCIDENT 3 • DEC 2026',
+        title: 'Ormeau Servo Scuffle & The "Victim" Spin',
+        body: 'Fifteen months on, Walsh is back under NRL Integrity Unit scrutiny after an altercation at an Ormeau service station—while supporters rush to cast him as a helpless bystander.'
+      },
+      {
+        tag: 'THE VERDICT',
+        title: 'Bad Luck or Main-Character Habit?',
+        body: 'Living in the Brisbane fishbowl brings constant cameras, but three self-inflicted or avoidable viral storms in 19 months raises a blunt question about discipline ahead of 2027.'
+      }
+    ],
+    content: [
+      'When an elite NRL superstar ends up in a viral off-field video once, you can chalk it up to bad luck and a world full of smartphone cameras. When the exact same cycle repeats three times in 19 months, it stops looking like coincidence.',
+      'Rewind to May 2025. Reece Walsh filmed and uploaded a TikTok clip punching a mate in the head with a boxing glove. Within days, the contrite media tour followed—Walsh telling breakfast television that "obviously, it’s not a good look" and insisting he did not condone violence.',
+      'Four months later, in September 2025, the cameras were rolling again. This time it was a Snapchat clip showing Walsh drinking water out of a toilet bowl as a supposed "muscle recovery method," triggering another round of Brisbane Broncos damage control dismissing it as a "poor attempt at humour."',
+      'Now fast-forward to December 19, 2026, at an Ormeau service station. Once again, footage of Walsh in a heated scuffle dominates rugby league headlines, draws Queensland Police and NRL Integrity Unit scrutiny, and immediately splits fans into familiar camps.',
+      'Every chapter follows the identical rhythm: a provocative or reckless moment caught on camera, instant viral oxygen, and a swift pivot into damage control or victimhood. Whether Walsh thrives on the theatre or simply refuses to step out of the spotlight, Brisbane’s 2027 premiership window may depend on whether he finally breaks the loop.'
+    ]
+  },
+
+  {
     slug: 'khawaja-cummins-lyon-hidden-checkmate-boxing-day',
     sport: 'Cricket',
     headline: 'The Hidden Checkmate: How Usman Khawaja Forced a Cricket Australia Reset Without Saying Another Word',
@@ -48,6 +87,45 @@ export const ARTICLES: Article[] = [
       'Those reports unmasked Nathan Lyon as the senior player who allegedly suggested fetching mints during the October 2018 Test in Dubai—barely six months after the Sandpapergate fallout—before then-skipper Tim Paine and Travis Head shut the conversation down on the spot.',
       'Watch what happened next—not what was said into a microphone, but what happened on the team sheet. Lyon was immediately axed for the New Zealand Test series. And when Australia suffered two spinner injuries and a bruising loss in Adelaide ahead of the Boxing Day Test at the MCG, selectors still refused to pick up the phone—flying in Todd Murphy instead.',
       'Cummins kept the podium talking points tidy. Cricket Australia avoided a public apology. Yet by forcing the truth into the daylight, Khawaja triggered the exact quiet accountability he was asking for all along.'
+    ]
+  },
+
+    {
+    slug: 'sydney-sixers-bbl16-illusion-exposed-renegades-scg',
+    sport: 'Cricket',
+    headline: 'Smoke and Mirrors at the SCG: Why the Sydney Sixers Are Playing Lose-First Cricket in BBL|16',
+    summary: 'Even in their lone BBL|16 win over Brisbane, the Sixers looked porous with the ball. Tonight at the SCG, Jake Fraser-McGurk’s 136 off 50 exposed a side relying on miracle batting to paper over real cracks.',
+    author: 'Mack Sports Desk',
+    publishedAt: 'Dec 22, 2026',
+    readTime: '3 min read',
+    slides: [
+      {
+        tag: 'THE SCG REALITY CHECK',
+        title: '228/9 Conceded After Winning the Toss',
+        body: 'Moises Henriques’ side won the toss at the SCG, chose to bowl first—and watched Jake Fraser-McGurk smash 136 off 50 balls (11 sixes) as the Renegades piled on 228/9 to win by 25 runs.'
+      },
+      {
+        tag: 'EVEN THE WIN FELT SHAKY',
+        title: 'One Win in Three—And Nobody Was Convinced',
+        body: 'Their sole BBL|16 victory at the Gabba took a 94* from Josh Philippe and an 18-ball 55 from Jack Edwards to mask a bowling unit leaking boundaries every second over.'
+      },
+      {
+        tag: 'DERBY CHOKE REPEATED',
+        title: 'From 128/4 vs Thunder to 1–2 at Home',
+        body: 'After collapsing from 128/4 against the Thunder on December 19 and conceding 228 tonight at home, the Sixers are leaning on individual heroics instead of repeatable winning cricket.'
+      },
+      {
+        tag: 'CHRISTMAS DAY TEST',
+        title: 'Heat Rematch on Dec 25 Leaves Zero Margin',
+        body: 'With the Brisbane Heat arriving at the SCG on December 25, Sydney’s attack has 72 hours to find control—or risk watching their finals runway vanish before New Year’s.'
+      }
+    ],
+    content: [
+      'In T20 cricket, there is a massive difference between banking two competition points and actually playing winning cricket—and three games into BBL|16, the Sydney Sixers are living proof.',
+      'Even when the Sixers opened their campaign with a 56-run win over the Brisbane Heat at the Gabba, few neutrals walked away convinced they were watching a title contender. It took an unbeaten 94 from Josh Philippe and an outrageous 18-ball 55 plus three wickets from Jack Edwards to paper over an attack that looked vulnerable whenever batters stood still and swung.',
+      'Four days later in the Sydney Smash, the cracks widened—Sydney slumped from 128/4 to 163/7 to hand the Thunder a five-run DLS victory. Tonight at the SCG against the Melbourne Renegades, the illusion snapped completely.',
+      'Winning the toss and electing to bowl on their home turf, the Sixers watched Jake Fraser-McGurk tee off for 136 off just 50 deliveries—12 fours and 11 sixes—as Melbourne posted a monstrous 228/9. Oliver Davies swung hard for 56 off 23 in reply, but chasing 229 every night is a survival strategy, not a game plan.',
+      'Now sitting at 1–2 ahead of their Christmas Day rematch with the Heat at the SCG, the Sixers face an uncomfortable truth: until their bowling group learns to squeeze an innings without needing a batting miracle, even their wins will look borrowed.'
     ]
   },
 

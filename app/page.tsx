@@ -76,7 +76,7 @@ export default function HomePage() {
        
 <GladAiAd variant="leaderboard" />
 
-        {/* Main Two-Column Broadcast Layout */}
+               {/* Main Two-Column Broadcast Layout */}
         {lead && (
           <div className="grid lg:grid-cols-3 gap-5 items-start">
             {/* Left Column (2/3 width): Lead Story + Secondary Stories stacked tightly */}
@@ -114,11 +114,11 @@ export default function HomePage() {
 
               {/* Secondary Stories Grid tucked directly below Lead Story */}
               {rest.length > 0 && (
-                <div className="grid md:grid-cols-2 gap-5">
+                <div className="grid md:grid-cols-2 gap-5 items-start">
                   {rest.map((article) => (
                     <article
                       key={article.slug}
-                      className="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col justify-between"
+                      className="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col"
                     >
                       <div>
                         <span className="text-xs font-black uppercase text-red-700">
@@ -155,7 +155,7 @@ export default function HomePage() {
                   Latest Desk Dispatches
                 </h2>
                 <div className="space-y-3">
-                  {ARTICLES.map((a) => (
+                  {ARTICLES.slice(0, 7).map((a) => (
                     <Link key={a.slug} href={`/news/${a.slug}`} className="block group">
                       <span className="text-[10px] font-black uppercase text-red-700">{a.sport}</span>
                       <p className="text-sm font-bold text-slate-900 group-hover:text-emerald-800 leading-snug">
