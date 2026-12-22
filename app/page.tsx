@@ -76,42 +76,79 @@ export default function HomePage() {
        
 <GladAiAd variant="leaderboard" />
 
-        {/* Hero Lead + Latest Wire Grid */}
+        {/* Main Two-Column Broadcast Layout */}
         {lead && (
           <div className="grid lg:grid-cols-3 gap-5 items-start">
-            <article className="lg:col-span-2 bg-white rounded-xl border-t-4 border-emerald-600 shadow-sm p-6 flex flex-col">
-              <div>
-                <div className="flex items-center justify-between text-xs font-black uppercase mb-2">
-                  <span className="text-red-700 flex items-center gap-1">
-                    <Flame className="w-3.5 h-3.5" /> LEAD STORY • {lead.sport}
-                  </span>
-                  <span className="text-slate-400">{lead.publishedAt}</span>
+            {/* Left Column (2/3 width): Lead Story + Secondary Stories stacked tightly */}
+            <div className="lg:col-span-2 space-y-5">
+              <article className="bg-white rounded-xl border-t-4 border-emerald-600 shadow-sm p-6 flex flex-col">
+                <div>
+                  <div className="flex items-center justify-between text-xs font-black uppercase mb-2">
+                    <span className="text-red-700 flex items-center gap-1">
+                      <Flame className="w-3.5 h-3.5" /> LEAD STORY • {lead.sport}
+                    </span>
+                    <span className="text-slate-400">{lead.publishedAt}</span>
+                  </div>
+                  <Link href={`/news/${lead.slug}`}>
+                    <h1 className="text-2xl md:text-3xl font-black text-slate-950 leading-tight hover:text-emerald-800 transition mb-3">
+                      {lead.headline}
+                    </h1>
+                  </Link>
+                  <p className="text-sm text-slate-600 leading-relaxed mb-5">{lead.summary}</p>
                 </div>
-                <Link href={`/news/${lead.slug}`}>
-                  <h1 className="text-2xl md:text-3xl font-black text-slate-950 leading-tight hover:text-emerald-800 transition mb-3">
-                    {lead.headline}
-                  </h1>
-                </Link>
-                <p className="text-sm text-slate-600 leading-relaxed mb-5">{lead.summary}</p>
-              </div>
-              <div className="pt-4 border-t border-slate-100 flex items-center gap-3">
-                <Link
-                  href={`/news/${lead.slug}?mode=story`}
-                  className="inline-flex items-center gap-1.5 bg-emerald-950 text-white text-xs font-bold px-4 py-2 rounded-lg hover:bg-emerald-800 transition"
-                >
-                  <Play className="w-3.5 h-3.5 text-emerald-400" /> Swipe Story Mode
-                </Link>
-                <Link
-                  href={`/news/${lead.slug}`}
-                  className="inline-flex items-center gap-1 text-xs font-bold text-slate-700 hover:text-slate-950"
-                >
-                  <Newspaper className="w-3.5 h-3.5" /> Full Read <ArrowUpRight className="w-3.5 h-3.5" />
-                </Link>
-              </div>
-            </article>
+                <div className="pt-4 border-t border-slate-100 flex items-center gap-3">
+                  <Link
+                    href={`/news/${lead.slug}?mode=story`}
+                    className="inline-flex items-center gap-1.5 bg-emerald-950 text-white text-xs font-bold px-4 py-2 rounded-lg hover:bg-emerald-800 transition"
+                  >
+                    <Play className="w-3.5 h-3.5 text-emerald-400" /> Swipe Story Mode
+                  </Link>
+                  <Link
+                    href={`/news/${lead.slug}`}
+                    className="inline-flex items-center gap-1 text-xs font-bold text-slate-700 hover:text-slate-950"
+                  >
+                    <Newspaper className="w-3.5 h-3.5" /> Full Read <ArrowUpRight className="w-3.5 h-3.5" />
+                  </Link>
+                </div>
+              </article>
 
+              {/* Secondary Stories Grid tucked directly below Lead Story */}
+              {rest.length > 0 && (
+                <div className="grid md:grid-cols-2 gap-5">
+                  {rest.map((article) => (
+                    <article
+                      key={article.slug}
+                      className="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col justify-between"
+                    >
+                      <div>
+                        <span className="text-xs font-black uppercase text-red-700">
+                          {article.sport} • {article.publishedAt}
+                        </span>
+                        <Link href={`/news/${article.slug}`}>
+                          <h3 className="text-lg font-black text-slate-900 hover:text-emerald-800 mt-1 mb-2">
+                            {article.headline}
+                          </h3>
+                        </Link>
+                        <p className="text-sm text-slate-600 mb-4">{article.summary}</p>
+                      </div>
+                      <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
+                        <Link
+                          href={`/news/${article.slug}?mode=story`}
+                          className="inline-flex items-center gap-1 bg-emerald-950 text-white text-xs font-bold px-3 py-1.5 rounded-lg"
+                        >
+                          <Play className="w-3 h-3 text-emerald-400" /> Swipe Story
+                        </Link>
+                        <Link href={`/news/${article.slug}`} className="text-xs font-bold text-slate-700">
+                          Full Read →
+                        </Link>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              )}
+            </div>
 
-            {/* Right Rail: Latest Wire + Ad Box */}
+            {/* Right Rail (1/3 width): Latest Wire + Ad Box */}
             <aside className="space-y-4">
               <div className="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
                 <h2 className="text-xs font-black uppercase tracking-wider text-emerald-950 border-b border-slate-200 pb-2 mb-3">
@@ -130,42 +167,6 @@ export default function HomePage() {
               </div>
               <GladAiAd variant="sidebar" />
             </aside>
-          </div>
-        )}
-
-
-        {/* Secondary Stories Grid */}
-        {rest.length > 0 && (
-          <div className="grid md:grid-cols-2 gap-5">
-            {rest.map((article) => (
-              <article
-                key={article.slug}
-                className="bg-white rounded-xl border border-slate-200 shadow-sm p-5 flex flex-col justify-between"
-              >
-                <div>
-                  <span className="text-xs font-black uppercase text-red-700">
-                    {article.sport} • {article.publishedAt}
-                  </span>
-                  <Link href={`/news/${article.slug}`}>
-                    <h3 className="text-lg font-black text-slate-900 hover:text-emerald-800 mt-1 mb-2">
-                      {article.headline}
-                    </h3>
-                  </Link>
-                  <p className="text-sm text-slate-600 mb-4">{article.summary}</p>
-                </div>
-                <div className="pt-3 border-t border-slate-100 flex items-center justify-between">
-                  <Link
-                    href={`/news/${article.slug}?mode=story`}
-                    className="inline-flex items-center gap-1 bg-emerald-950 text-white text-xs font-bold px-3 py-1.5 rounded-lg"
-                  >
-                    <Play className="w-3 h-3 text-emerald-400" /> Swipe Story
-                  </Link>
-                  <Link href={`/news/${article.slug}`} className="text-xs font-bold text-slate-700">
-                    Full Read →
-                  </Link>
-                </div>
-              </article>
-            ))}
           </div>
         )}
       </main>
