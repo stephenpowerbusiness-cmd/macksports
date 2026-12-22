@@ -1,7 +1,7 @@
 import Link from 'next/link';
 
 interface GladAiAdProps {
-  variant?: 'ticker' | 'leaderboard';
+  variant?: 'ticker' | 'leaderboard' | 'sidebar';
 }
 
 export default function GladAiAd({ variant = 'ticker' }: GladAiAdProps) {
