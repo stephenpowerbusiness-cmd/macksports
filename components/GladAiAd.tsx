@@ -3,14 +3,13 @@ interface GladAiAdProps {
 }
 
 export default function GladAiAd({ variant = 'leaderboard' }: GladAiAdProps) {
-  const gladUrl = 'https://vercel.app';
+  const gladUrl = '/glad-beta';
 
   if (variant === 'sidebar') {
     return (
       <a
         href={gladUrl}
-        target="_blank"
-        rel="noopener noreferrer"
+       
         className="block rounded-xl border-2 border-emerald-900 bg-white p-5 shadow-sm transition hover:border-amber-500 hover:shadow-md"
       >
         <div className="mb-2 inline-block rounded bg-emerald-950 px-2 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-400">
