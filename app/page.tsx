@@ -76,12 +76,10 @@ export default function HomePage() {
        
 <GladAiAd variant="leaderboard" />
 
-
-
         {/* Hero Lead + Latest Wire Grid */}
         {lead && (
-          <div className="grid lg:grid-cols-3 gap-5">
-            <article className="lg:col-span-2 bg-white rounded-xl border-t-4 border-emerald-600 shadow-sm p-6 flex flex-col justify-between">
+          <div className="grid lg:grid-cols-3 gap-5 items-start">
+            <article className="lg:col-span-2 bg-white rounded-xl border-t-4 border-emerald-600 shadow-sm p-6 flex flex-col">
               <div>
                 <div className="flex items-center justify-between text-xs font-black uppercase mb-2">
                   <span className="text-red-700 flex items-center gap-1">
@@ -112,6 +110,7 @@ export default function HomePage() {
               </div>
             </article>
 
+
             {/* Right Rail: Latest Wire + Ad Box */}
             <aside className="space-y-4">
               <div className="bg-white rounded-xl border border-slate-200 p-4 shadow-sm">
@@ -133,6 +132,7 @@ export default function HomePage() {
             </aside>
           </div>
         )}
+
 
         {/* Secondary Stories Grid */}
         {rest.length > 0 && (

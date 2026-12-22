@@ -11,6 +11,46 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+     {
+    slug: 'khawaja-cummins-lyon-hidden-checkmate-boxing-day',
+    sport: 'Cricket',
+    headline: 'The Hidden Checkmate: How Usman Khawaja Forced a Cricket Australia Reset Without Saying Another Word',
+    summary: 'Pat Cummins publicly brushed off Usman Khawaja’s Cape Town claims as "utter nonsense." Weeks later, Nathan Lyon is frozen out of the Boxing Day Test while Todd Murphy gets the call.',
+    author: 'Mack Sports Desk',
+    publishedAt: 'Dec 22, 2026',
+    readTime: '3 min read',
+    slides: [
+      {
+        tag: 'THE PUBLIC BRUSH-OFF',
+        title: 'Cummins Calls Book "Utter Nonsense"',
+        body: 'When Usman Khawaja challenged the official Sandpapergate narrative in his autobiography, Pat Cummins shut it down fast—calling the claims "utter nonsense" and "not a priority" for a team preaching a clean culture.'
+      },
+      {
+        tag: 'THE DUBAI MINTS LEAK',
+        title: 'Nathan Lyon Unmasked in Nov 27 Reports',
+        body: 'Then came the November 27 bombshell: reports unmasked Nathan Lyon as the senior player who allegedly floated fetching mints in Dubai in October 2018—just six months after Cape Town—before Tim Paine and Travis Head killed the idea.'
+      },
+      {
+        tag: 'THE SILENT AXING',
+        title: 'Dropped for NZ & Snubbed for Boxing Day',
+        body: 'Publicly, Cricket Australia stood by its "clean culture" line. Behind closed doors, Lyon was immediately dropped for the New Zealand series—and passed over again for the Boxing Day Test at the MCG.'
+      },
+      {
+        tag: 'THE ULTIMATE RECEIPT',
+        title: 'Todd Murphy Flown In Over Lyon',
+        body: 'Even with two frontline spinners injured and Australia staring down a defeat in Adelaide, selectors flew in Todd Murphy instead of recalling Lyon. Cummins won the press conference, but Khawaja got the cultural reset.'
+      }
+    ],
+    content: [
+      'In Australian sport, the scoreboard rarely tells the whole truth—and the press conference almost never does.',
+      'When Usman Khawaja released his autobiography earlier this summer and questioned the neat, packaged narrative around Cape Town and team culture, Test captain Pat Cummins went straight into damage-control mode. Cummins defended the squad’s "clean culture" and publicly brushed Khawaja’s book aside as "utter nonsense" and "not a priority."',
+      'On the surface, it looked like the establishment had closed ranks and left Khawaja on an island. Then the November 27 reports dropped.',
+      'Those reports unmasked Nathan Lyon as the senior player who allegedly suggested fetching mints during the October 2018 Test in Dubai—barely six months after the Sandpapergate fallout—before then-skipper Tim Paine and Travis Head shut the conversation down on the spot.',
+      'Watch what happened next—not what was said into a microphone, but what happened on the team sheet. Lyon was immediately axed for the New Zealand Test series. And when Australia suffered two spinner injuries and a bruising loss in Adelaide ahead of the Boxing Day Test at the MCG, selectors still refused to pick up the phone—flying in Todd Murphy instead.',
+      'Cummins kept the podium talking points tidy. Cricket Australia avoided a public apology. Yet by forcing the truth into the daylight, Khawaja triggered the exact quiet accountability he was asking for all along.'
+    ]
+  },
+
   {
     slug: 'jake-paul-vs-cedric-doumbe-prediction-dubai',
     sport: 'Combat',
