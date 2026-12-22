@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { Flame, Play, Newspaper, ArrowUpRight, Radio } from 'lucide-react';
 import { ARTICLES } from '@/lib/articles';
+import GladAiAd from '@/components/GladAiAd';
 
 const SCORE_STRIP = [
   { league: 'NRL', match: 'Walsh Ormeau Update', status: 'BREAKING' },
@@ -72,9 +73,10 @@ export default function HomePage() {
 
       <main className="max-w-6xl mx-auto px-4 py-6 space-y-6">
         {/* AdSense Leaderboard */}
-        <div className="bg-white border border-dashed border-slate-300 rounded-lg p-3 text-center text-xs text-slate-400 uppercase tracking-widest">
-          AdSense / Sponsor Leaderboard Slot (728x90)
-        </div>
+       
+<GladAiAd variant="leaderboard" />
+
+
 
         {/* Hero Lead + Latest Wire Grid */}
         {lead && (
@@ -127,9 +129,7 @@ export default function HomePage() {
                   ))}
                 </div>
               </div>
-              <div className="bg-white border border-dashed border-slate-300 rounded-xl p-6 text-center text-xs text-slate-400 uppercase">
-                Sidebar Ad Slot (300x250)
-              </div>
+              <GladAiAd variant="sidebar" />
             </aside>
           </div>
         )}
