@@ -72,5 +72,65 @@ export const ARTICLES: Article[] = [
       'What followed was a far heavier physical retaliation from an elite professional athlete, yet the public narrative has already been spun into a familiar "poor me" storyline while Queensland Police continue their inquiries. Before everyone blindly accepts the victim angle, fans should pay closer attention to who closed the distance first.',
     ],
   },
+  {
+    slug: 'cameron-vs-mayer-2-christmas-day-boxing-breakdown',
+    sport: 'Combat',
+    headline: 'Chantelle Cameron vs. Mikaela Mayer II: Why Christmas Day Rematch Steals the Holiday Card',
+    summary: 'With Paul vs. Doumbé grabbing casual headlines in Dubai, Chantelle Cameron and Mikaela Mayer collide on December 25 in a technical war with real legacy stakes.',
+    author: 'Mack Sports Desk',
+    publishedAt: 'Dec 22, 2026',
+    readTime: '3 min read',
+    slides: [
+      { tag: 'BOXING PREVIEW', title: 'The Real Fight of Christmas Week', body: 'While casuals watch Dubai on Christmas Eve, Cameron vs. Mayer II delivers pure championship skill 24 hours later.' },
+      { tag: 'TACTICAL KEY', title: 'Range vs. Relentless Pressure', body: 'Mayer needs clean jabs early to stop Cameron from turning this into a brutal phone-booth war.' },
+      { tag: 'THE VERDICT', title: 'Razor-Thin Scorecards Incoming', body: 'Expect high-volume body work and a genuine Fight of the Year contender to close out 2026.' }
+    ],
+    content: [
+      'While casual fight fans have their eyes locked on Jake Paul and Cédric Doumbé in Dubai on Christmas Eve, purists know the sharpest boxing match of the holiday week lands 24 hours later on December 25.',
+      'Chantelle Cameron and Mikaela Mayer bring zero wasted motion into the ring. Both fighters thrive on high-volume pressure, body work, and championship-round conditioning.',
+      'In the rematch, the tactical battle comes down to range control early. Mayer’s jab and clean counters can bank early rounds if she keeps Cameron from turning the fight into a phone-booth brawl.',
+      'However, Cameron’s relentless forward pace and physical strength late in fights have broken elite opponents before. Expect razor-thin scorecards and a genuine Fight of the Year contender to close out 2026.'
+    ]
+  },
+  {
+    slug: 'broncos-offseason-discipline-spotlight-walsh-fallout',
+    sport: 'NRL',
+    headline: 'Inside Red Hill: Why the Broncos Offseason Discipline Will Decide Their 2027 Window',
+    summary: 'Brisbane has the most explosive spine in the NRL, but every viral offseason clip puts fresh scrutiny on whether the Broncos can handle big-club pressure.',
+    author: 'Mack Sports Desk',
+    publishedAt: 'Dec 22, 2026',
+    readTime: '3 min read',
+    slides: [
+      { tag: 'NRL INSIDER', title: 'The Red Hill Fishbowl Reality', body: 'Playing for Brisbane means every servo stop and night out is filmed and dissected within minutes.' },
+      { tag: 'THE ROSTER', title: 'Unmatched Speed, Thin Margin', body: 'Few teams can live with Brisbane’s spine in transition, making composure their only real threat.' },
+      { tag: 'THE MESSAGE', title: 'Own the Space, Ignore the Bait', body: 'Premierships in Queensland are won by cutting out distractions long before Round 1 kicks off.' }
+    ],
+    content: [
+      'Playing for the Brisbane Broncos comes with a fishbowl reality that no Sydney club truly matches. Every trip to the servo, every night out, and every training session is filmed and dissected within minutes.',
+      'On paper, Brisbane’s roster has the speed and firepower to dominate the 2027 NRL season from Round 1. Few teams can live with their transition game when their spine clicks.',
+      'Yet premierships are rarely lost on talent in Queensland—they are lost through distraction and lapses in composure when the pressure ramps up.',
+      'For Brisbane’s leadership group, the message heading into January is simple: own the space, ignore the bait, and let the football do the talking when the trials kick off.'
+    ]
+  },
+  {
+    slug: 'nfl-week-16-playoff-picture-rams-surge-cowboys-crossroads',
+    sport: 'NFL',
+    headline: 'NFL Playoff Picture: Rams Surge Into Contention as Cowboys Face Harsh Offseason Questions',
+    summary: 'Los Angeles proved physical ground-and-pound football still travels in December, while Dallas’s second-half collapse exposes familiar flaws.',
+    author: 'Mack Sports Desk',
+    publishedAt: 'Dec 22, 2026',
+    readTime: '3 min read',
+    slides: [
+      { tag: 'NFL REPORT', title: 'December Football Belongs to LA', body: 'Blake Corum’s 150-yard rushing assault proved the Rams can win ugly in the trenches.' },
+      { tag: 'DALLAS COLLAPSE', title: 'Same Script for the Cowboys', body: 'Giving up 16 unanswered third-quarter points highlights familiar depth and execution cracks.' },
+      { tag: 'PLAYOFF WATCH', title: 'Nobody Wants to Host LA', body: 'With the postseason bracket tightening, Los Angeles looks like the ultimate wildcard spoiler.' }
+    ],
+    content: [
+      'December football separates contenders from pretenders, and Los Angeles delivered a clear statement with its 30–23 comeback win over Dallas.',
+      'Behind Blake Corum’s 150-yard rushing performance and 16 unanswered third-quarter points, the Rams showed they can win ugly in the trenches when passing lanes tighten up.',
+      'For Dallas, the script felt painfully familiar. Leading at halftime before watching the game slip away in the third quarter raises serious questions about defensive depth and situational execution.',
+      'With only weeks left before the postseason bracket locks in, Los Angeles looks like a dangerous wildcard matchup nobody wants to host.'
+    ]
+  }
 
 ];
