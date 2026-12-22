@@ -14,20 +14,11 @@ export default function GladBetaPage() {
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [tradeType, setTradeType] = useState('Builder / Carpenter');
- 
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
-  const [errorMsg, setErrorMsg] = useState('');
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setStatus('loading');
-    setErrorMsg('');
-
-    if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY) {
-      setErrorMsg('Missing Supabase environment variables in Vercel.');
-      setStatus('error');
-      return;
-    }
 
     const { error } = await supabase.from('beta_leads').insert([
       {
@@ -40,7 +31,6 @@ export default function GladBetaPage() {
     ]);
 
     if (error) {
-      setErrorMsg(`${error.code || 'ERR'}: ${error.message}`);
       setStatus('error');
       return;
     }
@@ -154,12 +144,11 @@ export default function GladBetaPage() {
                 </div>
               </div>
 
-             {status === 'error' && (
-                <p className="text-xs font-semibold text-red-600 bg-red-50 border border-red-200 p-2.5 rounded">
-                  Error: {errorMsg}
+              {status === 'error' && (
+                <p className="text-xs font-semibold text-red-600">
+                  Something went wrong saving your spot—please check your connection and try again.
                 </p>
               )}
-         
 
               <button
                 type="submit"
