@@ -1,6 +1,13 @@
+export interface SeriesLink {
+  part: string;
+  title: string;
+  slug: string;
+  status: "LIVE" | "NEXT";
+}
+
 export interface Article {
   slug: string;
-  sport: 'Combat' | 'NFL' | 'NRL' | 'Cricket' | 'NBA';
+  sport: string;
   headline: string;
   summary: string;
   author: string;
@@ -8,6 +15,10 @@ export interface Article {
   readTime: string;
   slides: { tag: string; title: string; body: string }[];
   content: string[];
+  series?: {
+    name: string;
+    items: SeriesLink[];
+  };
 }
 
 export const ARTICLES: Article[] = [
@@ -290,6 +301,5 @@ export const ARTICLES: Article[] = [
       'For Dallas, the script felt painfully familiar. Leading at halftime before watching the game slip away in the third quarter raises serious questions about defensive depth and situational execution.',
       'With only weeks left before the postseason bracket locks in, Los Angeles looks like a dangerous wildcard matchup nobody wants to host.'
     ]
-  }
-
+  },
 ];

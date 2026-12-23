@@ -123,6 +123,64 @@ function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
             ))}
           </div>
         </article>
+    {article.series && (
+  <div className="my-6 rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+    <div className="mb-3 flex items-center justify-between border-b border-slate-100 pb-2">
+      <span className="text-xs font-extrabold tracking-wider text-emerald-800 uppercase">
+        ⚡ Desk Series • {article.series.name}
+      </span>
+      <span className="rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
+        3-PART ARC
+      </span>
+    </div>
+
+    <div className="space-y-2.5">
+      {article.series.items.map((item) => {
+        const isCurrent = item.slug === article.slug;
+        const isLive = item.status === "LIVE";
+
+        return (
+          <div
+            key={item.slug}
+            className={`flex items-center justify-between rounded-md border px-3.5 py-2.5 text-sm ${
+              isCurrent
+                ? "border-emerald-700 bg-emerald-50/70 font-semibold text-slate-900"
+                : "border-slate-200 bg-slate-50 text-slate-700"
+            }`}
+          >
+            <div className="pr-3">
+              <span className="mr-2 text-xs font-bold text-emerald-800">
+                {item.part}:
+              </span>
+              {isLive && !isCurrent ? (
+                <a
+                  href={`/news/${item.slug}`}
+                  className="underline decoration-emerald-700/40 underline-offset-2 hover:text-emerald-800"
+                >
+                  {item.title}
+                </a>
+              ) : (
+                <span>{item.title}</span>
+              )}
+            </div>
+
+            <span
+              className={`shrink-0 rounded px-2 py-0.5 text-[11px] font-bold ${
+                isCurrent
+                  ? "bg-emerald-800 text-white"
+                  : isLive
+                  ? "bg-slate-200 text-slate-700"
+                  : "bg-amber-100 text-amber-800"
+              }`}
+            >
+              {isCurrent ? "READING" : isLive ? "READ →" : "QUEUED"}
+            </span>
+          </div>
+        );
+      })}
+    </div>
+  </div>
+)}
       </main>
     </div>
   );
