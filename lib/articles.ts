@@ -125,7 +125,7 @@ export const ARTICLES: Article[] = [
       'Even when the Sixers opened their campaign with a 56-run win over the Brisbane Heat at the Gabba, few neutrals walked away convinced they were watching a title contender. It took an unbeaten 94 from Josh Philippe and an outrageous 18-ball 55 plus three wickets from Jack Edwards to paper over an attack that looked vulnerable whenever batters stood still and swung.',
       'Four days later in the Sydney Smash, the cracks widened—Sydney slumped from 128/4 to 163/7 to hand the Thunder a five-run DLS victory. Tonight at the SCG against the Melbourne Renegades, the illusion snapped completely.',
       'Winning the toss and electing to bowl on their home turf, the Sixers watched Jake Fraser-McGurk tee off for 136 off just 50 deliveries—12 fours and 11 sixes—as Melbourne posted a monstrous 228/9. Oliver Davies swung hard for 56 off 23 in reply, but chasing 229 every night is a survival strategy, not a game plan.',
-      'Now sitting at 1–2 ahead of their Christmas Day rematch with the Heat at the SCG, the Sixers face an uncomfortable truth: until their bowling group learns to squeeze an innings without needing a batting miracle, even their wins will look borrowed.'
+      'Now sitting at 1–2 ahead of their Boxing Day rematch with the Heat at the SCG, the Sixers face an uncomfortable truth: until their bowling group learns to squeeze an innings without needing a batting miracle, even their wins will look borrowed.'
     ]
   },
 
