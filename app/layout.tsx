@@ -17,8 +17,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Mack Sports | Breaking NRL, Combat, NFL & Australian Sport',
-  description: 'Fast, unfiltered sports news, fight analysis, and match breakdowns.',
+  title: 'Mack Sports | Breaking NRL, Combat, NFL & Australian Sports',
+  description: 'Fast, unfiltered sports news, fight analysis, and market audits.',
+  other: {
+    'google-adsense-account': 'ca-pub-2447554630470403',
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
