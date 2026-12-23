@@ -7,11 +7,12 @@ import { ARTICLES } from '@/lib/articles';
 import GladAiAd from '@/components/GladAiAd';
 
 const SCORE_STRIP = [
-  { league: 'NRL', match: 'Walsh Ormeau Update', status: 'BREAKING' },
-  { league: 'BOXING', match: 'Paul vs Doumbé', status: 'DEC 24 • DUBAI' },
-  { league: 'NFL', match: 'LAR 30 - 23 DAL', status: 'FINAL' },
-  { league: 'BOXING', match: 'Cameron vs Mayer II', status: 'DEC 25' },
+  { league: 'NRL', match: 'Walsh 3 Viral Clips', status: 'LEAD', slug: 'reece-walsh-three-viral-clips-19-months' },
+  { league: 'CRICKET', match: 'Khawaja / Lyon Reset', status: 'BOXING DAY', slug: 'usman-khawaja-hidden-checkmate-nathan-lyon' },
+  { league: 'BOXING', match: 'Paul vs Doumbé', status: 'TOMORROW', slug: 'jake-paul-vs-cedric-doumbe-prediction-dubai' },
+  { league: 'CRICKET', match: 'Sixers SCG Reality Check', status: 'BBL|16', slug: 'sydney-sixers-scg-reality-check-bbl16' },
 ];
+
 
 export default function HomePage() {
   const [selectedSport, setSelectedSport] = useState<string>('All');
