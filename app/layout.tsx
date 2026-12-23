@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { Analytics } from '@vercel/analytics/react';
 import Link from 'next/link';
+import { Analytics } from "@vercel/analytics/next";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -30,9 +31,15 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       
 
       <body className="min-h-full flex flex-col">
-        {children}
-        
-// Inside RootLayout return, right before <Analytics />:
+               {children}
+
+        <footer className="bg-slate-950 text-slate-400 border-t-4 border-emerald-600 mt-16 text-xs">
+          {/* ...keep your existing footer code... */}
+        </footer>
+        <Analytics />
+      </body>
+
+
 <footer className="bg-slate-950 text-slate-400 border-t-4 border-emerald-600 mt-12">
   <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
     <div>
