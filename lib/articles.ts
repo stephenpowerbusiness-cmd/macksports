@@ -12,13 +12,36 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
      {
-    slug: 'reece-walsh-gold-coast-titans-2029-exit-angle-harry-grant-domino',
-    title: 'The 2029 Domino: Why Harry Grant’s Gold Coast Move Puts the Titans in the Box Seat for Reece Walsh',
-    category: 'NRL',
-    date: 'Dec 23, 2026',
-    readTime: '3 min read',
-    excerpt:
-      'Harry Grant’s $6 million switch to Parkwood from 2028 didn’t just beat the Broncos to the punch—it quietly builds the exact roster and lifestyle pitch the Gold Coast needs when Reece Walsh hits the open market.',
+    slug: "reece-walsh-gold-coast-titans-2029-exit-angle-harry-grant-domino",
+    sport: "NRL",
+    headline: "The 2029 Domino: Why Harry Grant's Gold Coast Move Puts the Titans in the Box Seat for Reece Walsh",
+    summary:
+      "Harry Grant's $6 million switch to Parkwood from 2028 didn't just beat the Broncos to the punch—it quietly builds the exact roster and lifestyle pitch the Gold Coast needs when Reece Walsh hits the open market.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 23, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "THE 2028 SHOCKWAVE",
+        title: "Harry Grant Flips the QLD Arms Race",
+        body: "Grant's four-year switch to the Gold Coast Titans from 2028 didn't just beat Brisbane to a signature—it set up the ultimate 2029 ambush."
+      },
+      {
+        tag: "THE NOV 1 DEADLINE",
+        title: "Rival Clubs Circle Red Hill in 2028",
+        body: "Reece Walsh is locked in at Brisbane until the end of 2029, meaning rival clubs can formally table offers from November 1, 2028."
+      },
+      {
+        tag: "THE PARKWOOD PITCH",
+        title: "Josh Hannay, Tino & Star Ownership",
+        body: "With Josh Hannay coaching, Grant running the ruck, and Matty Johns plus Gorden Tallis in ownership, Parkwood is no longer a gamble."
+      },
+      {
+        tag: "THE BRISBANE TAX",
+        title: "Fishbowl Scrutiny vs. Coastal Reset",
+        body: "Every viral clip turns up the Red Hill heat, while Red Hill's cap squeeze gives the Titans a clean shot at bringing a Nerang junior home."
+      }
+    ],
     content: [
       "When Harry Grant signed on to join the Gold Coast Titans from 2028 on a four-year deal, the immediate headline was simple: the Titans finally beat Brisbane in a heavyweight recruitment battle.",
       "Look two years further down the calendar, and the real shockwave is aimed straight at Red Hill. Reece Walsh is locked in at the Broncos through the end of 2029, meaning rival clubs can formally table offers from November 1, 2028—right as Grant finishes his first season steering the Gold Coast spine alongside Tino Fa'asuamaleaui.",
@@ -27,7 +50,8 @@ export const ARTICLES: Article[] = [
       "Then there is the salary cap reality at Red Hill. Brisbane has been exploring ways to extend Walsh well beyond 2029 on a deal north of $1.5 million a season under the rising cap, while also balancing spine and forward-pack retention. If the Broncos hit a cap squeeze—or if Walsh decides after seven seasons under the Red Hill microscope that a coastal reset makes sense—Gold Coast sits 45 minutes down the highway with a Nerang junior background, an Origin-calibre spine, and the exact commercial stage to let him operate without daily Brisbane back-page saturation.",
       "Brisbane still holds all the cards for the next three seasons, and Walsh has repeatedly stated his commitment to bringing silverware back to Red Hill. But by landing Harry Grant for 2028, the Gold Coast Titans didn't just buy a hooker—they bought credibility for the biggest open-market sweepstakes of 2029."
     ]
-  },  
+  },
+
   {
     slug: 'reece-walsh-three-viral-clips-19-months-pattern',
     sport: 'NRL',
