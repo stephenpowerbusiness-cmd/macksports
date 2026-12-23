@@ -29,7 +29,9 @@ export default function ContactPage() {
             <div><strong>Publisher:</strong> Velocity Matrix (Mack Sports)</div>
             <div><strong>Location:</strong> Brisbane, Queensland, Australia</div>
             <div><strong>Editorial &amp; Media Inquiries:</strong> desk@macksports.com.au</div>
-            <div><strong>Social Channels:</strong> @MackSportsTV (YouTube, TikTok, Instagram, X)</div>
+            <div><strong>Social Channels:</strong> @MackSportsTV (YouTube, TikTok, Instagram) • @MackSportsTV1 (X)</div>
+
+
           </div>
 
           <p className="text-xs text-slate-500">
