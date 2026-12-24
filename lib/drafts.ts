@@ -1,4 +1,4 @@
-import { Article } from './articles';
+import { Article } from "./articles";
 
 export const DRAFT_ARTICLES: Article[] = [
   // Paste Part 2 & Part 3 objects here
@@ -82,6 +82,111 @@ export const DRAFT_ARTICLES: Article[] = [
       "Crucially, Canterbury also represents the exact safety net that could undercut the Gold Coast Titans' 2029 ambitions. If Josh Hannay's side fails to prove its defensive toughness in 2027 before Grant arrives, Walsh would be looking at two vastly different propositions: betting his prime years on a Parkwood rebuild, or stepping into a battle-hardened Canterbury system engineered by one of the sharpest football minds in the game.",
       "Brisbane remains firmly in the box seat while Walsh chases premiership glory at Red Hill. But the moment national panel shows start asking Gould how Canterbury's 2029 cap shapes up, the Broncos will find themselves fighting a two-front war against both Parkwood and Belmore."
     ]
+  },
+  {
+    slug: "sydney-swans-pullman-civil-claim-defamation-concerns-notices",
+    sport: "AFL",
+    headline: "Pullman Hotel Claims vs. Concerns Notices: Inside the Sydney Swans Legal Standoff",
+    summary: "As civil allegations stemming from the Pullman Hotel matter collide with defamation Concerns Notices led by Sue Chrysanthou SC, the battle off the field is moving faster than anything on the SCG turf.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 24, 2026",
+    readTime: "4 min read",
+      series: {
+      name: "AFL Off-Field Legal Watch",
+      items: [
+        {
+          part: "PART 1",
+          slug: "sydney-swans-pullman-civil-claim-defamation-concerns-notices",
+          title: "The Pullman Civil Claims & Defamation Pushback",
+          status: "NEXT",
+        },
+        {
+          part: "PART 2",
+          slug: "courtroom-cost-asymmetry-afl-defamation-war-chests-sydney",
+          title: "The Cost Asymmetry Behind Modern Defamation Threats",
+          status: "NEXT",
+        },
+      ],
+    },
+
+    slides: [
+      {
+        tag: "THE FLASHPOINT",
+        title: "Civil Claims Meet Legal Pushback",
+        body: "Allegations tied to the Pullman Hotel civil proceedings have triggered an aggressive wave of defamation Concerns Notices.",
+      },
+      {
+        tag: "THE HEAVY HITTER",
+        title: "Sue Chrysanthou SC Enters",
+        body: "Bringing in one of Australia's premier defamation silks signals an immediate effort to shut down public commentary.",
+      },
+      {
+        tag: "THE REALITY",
+        title: "Two Tracks, Different Rules",
+        body: "Civil liability claims and defamation threats operate on entirely separate legal clocks—and very different budgets.",
+      },
+    ],
+    content: [
+      "Long before a ball is bounced in the 2027 AFL premiership season, the sharpest contest involving Sydney football figures is playing out through formal legal correspondence rather than match-day tactics.",
+      "Civil proceedings connected to alleged events at the Pullman Hotel have placed intense scrutiny on how clubs, players, and associates manage reputational risk once private disputes enter the public domain.",
+      "Rather than waiting for civil discovery or courtroom cross-examination to unfold slowly, the immediate response from named parties has been the deployment of formal defamation Concerns Notices—spearheaded by high-profile defamation barrister Sue Chrysanthou SC.",
+      "In Australian media law, a Concerns Notice is the mandatory statutory warning shot before a defamation writ is filed. It puts publishers, commentators, and everyday social media users on a strict 28-day clock to retract, apologize, or prepare for Supreme or Federal Court litigation.",
+      "For AFL fans watching from the outer, the clash creates an unusual standoff: on one track sits a civil claim testing disputed facts and accountability; on the other sits a reputational counter-offensive aimed at freezing public discussion before a judge ever rules on the underlying evidence.",
+      "Whether those notices remain strategic deterrents or escalate into full-blown defamation trials will dictate how much the public ever hears about the Pullman Hotel dispute.",
+    ],
+  },
+
+  {
+    slug: "courtroom-cost-asymmetry-afl-defamation-war-chests-sydney",
+    sport: "AFL",
+    headline: "The Cost Asymmetry: Why Defamation Threats Freeze Australian Sports Coverage",
+    summary: "When seven-figure legal war chests meet independent outlets and everyday critics, the financial math of Australian defamation law often decides the outcome before a single witness takes the stand.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "4 min read",
+     series: {
+      name: "AFL Off-Field Legal Watch",
+      items: [
+        {
+          part: "PART 1",
+          slug: "sydney-swans-pullman-civil-claim-defamation-concerns-notices",
+          title: "The Pullman Civil Claims & Defamation Pushback",
+          status: "NEXT",
+        },
+        {
+          part: "PART 2",
+          slug: "courtroom-cost-asymmetry-afl-defamation-war-chests-sydney",
+          title: "The Cost Asymmetry Behind Modern Defamation Threats",
+          status: "NEXT",
+        },
+      ],
+    },
+
+    slides: [
+      {
+        tag: "THE MATH",
+        title: "War Chests vs. Budgets",
+        body: "Defending a single Supreme Court defamation action in Australia routinely runs into hundreds of thousands of dollars.",
+      },
+      {
+        tag: "THE CHILL",
+        title: "Silence Without a Verdict",
+        body: "When legal fees dwarf potential damages, issuing a Concerns Notice often achieves the goal without going to trial.",
+      },
+      {
+        tag: "THE LESSON",
+        title: "Stick to Verified Records",
+        body: "Fair and accurate reporting of court documents remains the strongest shield in Australian sports journalism.",
+      },
+    ],
+    content: [
+      "In Australian sports media, the biggest factor determining what gets published rarely sits in an editorial style guide—it sits on a barrister's fee schedule.",
+      "The wave of Concerns Notices surrounding the Sydney Swans Pullman Hotel civil dispute highlights a glaring structural reality in Australian law: the massive cost asymmetry between well-resourced claimants and the outlets or individuals covering them.",
+      "Under Australian defamation rules, the burden of proving truth rests squarely on the publisher, and the preliminary battles over imputations and public-interest defenses alone can burn through six figures before a trial date is even set.",
+      "When elite silks like Sue Chrysanthou SC are briefed to issue pre-trial notices, recipients face an immediate commercial calculation. Even when a commentator believes their opinion is fair, fighting a multi-year courtroom war can cost more than a small media operation earns in years.",
+      "That financial imbalance explains why high-profile legal threats so often produce quiet deletions and sudden silence across sports talkback and social media—even when the underlying civil claims remain unresolved.",
+      "For credible sports desks, the takeaway is straightforward: separate rumor from filed court records, attribute every allegation accurately, and never hand a plaintiff an easy procedural target.",
+    ],
   },
 
 ];
