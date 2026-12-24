@@ -23,6 +23,38 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
      {
+    slug: "boxing-day-test-2026-mcg-pitch-todd-murphy-australia-nz",
+    sport: "Cricket",
+    headline: "6 Millimetres of Grass: Why the MCG Pitch Will Decide Todd Murphy's Boxing Day Gamble",
+    summary: "With Mitchell Starc ruled out and MCG curator Matt Page trimming the turf back to a five-day recipe, Australia's Boxing Day selection against New Zealand hinges on whether spin even gets into the game.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 24, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "THE MCG SURFACE",
+        title: "6–8mm of Grass Changes Everything",
+        body: "Curator Matt Page has trimmed the MCG deck back from last summer's 10mm green top to ensure a five-day contest against New Zealand—giving batters early hope before wear arrives late."
+      },
+      {
+        tag: "SELECTION CALL",
+        title: "Todd Murphy Enters the Spotlight",
+        body: "With Matthew Kuhnemann sidelined by a hamstring injury and Nathan Lyon left out of the Boxing Day mix, Victorian off-spinner Todd Murphy faces a massive home test against New Zealand's left-handers."
+      },
+      {
+        tag: "PACE ROTATION",
+        title: "Life Without Mitchell Starc",
+        body: "Mitchell Starc's hamstring injury forces Pat Cummins, Josh Hazlewood, and Scott Boland to carry the heavy new-ball workload on a surface designed to reward patience over pure seam."
+      }
+    ],
+    content: [
+      "Every Boxing Day Test at the Melbourne Cricket Ground comes down to a handful of millimetres before a single ball is bowled. Ahead of Saturday's third Test between Australia and New Zealand, MCG head curator Matt Page has trimmed the pitch grass back to a 6–8mm window—deliberately dialing back last summer's 10mm seam-heavy surface to guarantee a genuine five-day contest in front of 85,000 fans.",
+      "For Pat Cummins and the Australian selectors, that turf call carries huge tactical consequences. With Mitchell Starc ruled out due to a hamstring strain and Matthew Kuhnemann also sidelined, Victorian off-spinner Todd Murphy has been drafted into the squad while veteran Nathan Lyon watches from the outside.",
+      "On paper, Murphy's off-spin matches up neatly against a New Zealand top order stacked with left-handers. In practice, a traditional 6–8mm MCG pitch rarely breaks open until late on Day 3 or Day 4—meaning Australia's pace battery of Cummins, Josh Hazlewood, and Scott Boland will have to do the early heavy lifting without Starc's left-arm angle.",
+      "New Zealand arrives in Melbourne knowing a disciplined first-innings total can put real pressure on an Australian lineup managing fitness clouds over Alex Carey and Matt Renshaw. If the MCG surface plays true early as planned, Boxing Day won't be decided by a two-day shootout—it will test which bowling attack has the stamina to crack open Day 4."
+    ]
+  },
+  {
     slug: "reece-walsh-gold-coast-titans-2029-exit-angle-harry-grant-domino",
     sport: "NRL",
     headline: "The 2029 Domino: Why Harry Grant's Gold Coast Move Puts the Titans in the Box Seat for Reece Walsh",
