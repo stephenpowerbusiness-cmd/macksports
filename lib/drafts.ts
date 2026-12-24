@@ -188,5 +188,107 @@ export const DRAFT_ARTICLES: Article[] = [
       "For credible sports desks, the takeaway is straightforward: separate rumor from filed court records, attribute every allegation accurately, and never hand a plaintiff an easy procedural target.",
     ],
   },
-
+    {
+    slug: "2028-house-of-cards-dazn-loss-perth-bears-nrl-expansion",
+    sport: "NRL",
+    headline: "The 2028 House of Cards: Why DAZN’s $1.5B Loss and Perth’s Off-Field Chaos Expose the NRL’s Expansion Gamble",
+    summary: "With DAZN billionaire Len Blavatnik reportedly exploring a sale after a £772m loss and Perth’s permanent training base facing no fixed deadline, the NRL’s twin-expansion blueprint is hitting commercial reality.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "4 min read",
+    series: {
+      name: "Mack Audit: 2028 Expansion Stress Test",
+      items: [
+        {
+          part: "PART 1",
+          slug: "2028-house-of-cards-dazn-loss-perth-bears-nrl-expansion",
+          title: "The 2028 House of Cards: DAZN’s $1.5B Loss & Perth’s Infrastructure Delays",
+          status: "NEXT",
+        },
+        {
+          part: "PART 2",
+          slug: "2028-nrl-stress-test-broadcast-risk-club-power-png",
+          title: "What Happens If the Cash Stops? Inside the 2028 NRL Club Revolt Stress Test",
+          status: "NEXT",
+        },
+      ],
+    },
+    slides: [
+      {
+        tag: "THE BROADCAST RISK",
+        title: "A $5.3B Vision Meets a $1.5B Loss",
+        body: "DAZN’s reported financial strain creates the first major pressure point in the NRL’s 2028 expansion plan.",
+      },
+      {
+        tag: "THE PERTH PROBLEM",
+        title: "Growth Without a Fixed-Deadline Base",
+        body: "Perth’s temporary WACA setup and delayed permanent facility leave a 2027 launch exposed to avoidable disruption.",
+      },
+      {
+        tag: "THE POLITICAL SWITCH",
+        title: "PNG’s Underwriting Has a Kill Clause",
+        body: "Federal funding for the PNG Chiefs remains tied to geopolitical security conditions that Canberra can enforce.",
+      },
+    ],
+    content: [
+      "Australian Rugby League Commission leadership has spent the past 18 months selling a golden 2028 horizon: a $5.3 billion broadcast pact anchored by Foxtel and DAZN, a reborn Perth Bears franchise entering in 2027, and a $600 million federally backed Papua New Guinea team joining a year later.",
+      "On paper, it reads like an unstoppable growth cycle. On the balance sheet, however, three separate public disclosures this week reveal how heavily that vision relies on fragile external assumptions.",
+      "First came corporate filings and reports out of London confirming that billionaire backer Len Blavatnik is exploring strategic options—including a potential sale—for DAZN after the sports streamer posted a staggering £772 million (roughly $1.5 billion AUD) annual loss. DAZN acquired Foxtel and Kayo to anchor its Australian footprint ahead of the NRL’s $500M-a-year rights cycle starting in 2028. When a global broadcaster carries billion-dollar annual deficits, cost discipline—not blank-cheque generosity—inevitably follows.",
+      "Second, on the western front, the Perth Bears are three months out from kickoff amid persistent administrative turbulence. Following senior front-office departures and off-field scrutiny, Acting WA Premier Rita Saffioti acknowledged this week that there is still no fixed deadline for the club’s promised $20 million permanent Malaga training facility, even as the squad prepares to operate out of its upgraded WACA base.",
+      "Third sits the $600 million federal underwriting for the PNG Chiefs in 2028. While existing NRL clubs welcomed the $68 million expansion sweetener ($4 million per club paid in instalments), the bilateral funding arrangement is explicitly tied to strict geopolitical security benchmarks—meaning Canberra holds a contractual kill-switch if diplomatic conditions shift.",
+      "None of these pressure points prove the NRL’s expansion strategy will fail. What they do prove is that the league has stacked high-wire commercial, political, and broadcast dependencies onto a single 24-month window—leaving almost zero margin for error if any single pillar wobbles.",
+    ],
+  },
+  {
+    slug: "2028-nrl-stress-test-broadcast-risk-club-power-png",
+    sport: "NRL",
+    headline: "What Happens If the Cash Stops? Inside the 2028 Stress Test That Could Trigger an NRL Club Revolt",
+    summary: "Run a 2028 stress test on rugby league’s expansion architecture: if broadcast restructuring collides with a tough Perth debut and federal treaty conditions, powerhouse NRL clubs still hold the ultimate veto.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 26, 2026",
+    readTime: "4 min read",
+    series: {
+      name: "Mack Audit: 2028 Expansion Stress Test",
+      items: [
+        {
+          part: "PART 1",
+          slug: "2028-house-of-cards-dazn-loss-perth-bears-nrl-expansion",
+          title: "The 2028 House of Cards: DAZN’s $1.5B Loss & Perth’s Infrastructure Delays",
+          status: "NEXT",
+        },
+        {
+          part: "PART 2",
+          slug: "2028-nrl-stress-test-broadcast-risk-club-power-png",
+          title: "What Happens If the Cash Stops? Inside the 2028 NRL Club Revolt Stress Test",
+          status: "NEXT",
+        },
+      ],
+    },
+    slides: [
+      {
+        tag: "THE STRESS TEST",
+        title: "When Three Headwinds Collide",
+        body: "A tough Perth debut, broadcast restructuring, and treaty conditions would test central reserves at once.",
+      },
+      {
+        tag: "THE CLUB VETO",
+        title: "The Cheque Must Clear First",
+        body: "Since the 1990s Super League war, heavyweight NRL clubs have backed central rule only while distributions flow.",
+      },
+      {
+        tag: "THE OUTCOME",
+        title: "Expansion Bears the First Cut",
+        body: "If central cash tightens, high-cost political expansion licences sit first on the chopping block.",
+      },
+    ],
+    content: [
+      "In corporate finance, a stress test does not predict disaster—it measures what happens to a balance sheet when multiple worst-case variables hit at the exact same time. Apply that same discipline to the NRL’s 2028 expansion blueprint, and a clear structural vulnerability emerges.",
+      "Consider the chain reaction if three plausible headwinds converge over the next 24 months. First, imagine the Perth Bears endure a bruising, low-attendance 2027 debut season while permanent infrastructure in Malaga remains delayed, dampening commercial enthusiasm in Western Australia and testing state-government appetite for ongoing underwriting.",
+      "Second, factor in counterparty risk around the $5.3 billion broadcast cycle. With DAZN nursing a £772 million annual loss and weighing corporate restructuring or a potential sale of parent assets, any move by future owners to renegotiate, sub-license, or trim non-core broadcast commitments would strike directly at the central revenue pool promised to ARLC clubs.",
+      "Third, examine the $600 million federal funding deal underpinning the PNG Chiefs. Because that capital is structured as a conditional foreign-policy investment rather than pure commercial television revenue, any diplomatic friction or budget reassessment in Canberra immediately places the 19th licence in jeopardy.",
+      "History shows how Australian rugby league responds when central cash flows tighten. Ever since the Super League conflict of the 1990s, the game’s heavyweight clubs have tolerated strong central governance on one non-negotiable condition: that the cheque clears on schedule.",
+      "If broadcast distributions stall or expansion drains central reserves instead of expanding them, powerhouse clubs possess both the financial muscle and institutional memory to reassert control—putting high-cost political expansion projects first on the chopping block to protect core club distributions.",
+    ],
+  },
 ];
+ 
