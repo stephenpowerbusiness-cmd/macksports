@@ -1,3 +1,4 @@
+
 import HomeStudioStrip from "@/components/HomeStudioStrip";
 import Link from "next/link";
 import DeskVideoPlayer from "@/components/DeskVideoPlayer";
@@ -11,9 +12,18 @@ export const metadata = {
 export default function StudioPage() {
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900">
-      {/* Broadcast Header Banner */}
+      {/* Broadcast Header Banner */}        
       <section className="bg-[#0F172A] text-white border-b-4 border-[#D97706]">
         <div className="max-w-6xl mx-auto px-4 py-8">
+          <div className="mb-5">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#065F46] hover:bg-emerald-800 text-white text-xs font-extrabold uppercase tracking-wider border border-emerald-500/40 transition"
+            >
+              ← Back to Mack Sports Desk
+            </Link>
+          </div>
+
           <div className="flex flex-wrap items-center gap-3 mb-3">
             <span className="bg-[#B91C1C] text-white text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded">
               ON AIR • MACK TV STUDIO
@@ -31,7 +41,6 @@ export default function StudioPage() {
           </p>
         </div>
       </section>
-
       {/* Main Feature Episode Stage */}
       <section className="max-w-6xl mx-auto px-4 py-8">
         <div className="bg-white border border-slate-200 rounded-xl shadow-sm p-5 md:p-8">
