@@ -50,6 +50,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
             <nav className="flex flex-wrap items-center gap-5 font-bold">
               <Link href="/" className="hover:text-emerald-400">Home</Link>
               <Link href="/audit" className="text-amber-400 hover:underline">Mack Audit ⚡</Link>
+              
+
+<Link
+  href="/studio"
+  className="px-3 py-1 rounded bg-[#B91C1C] text-white text-xs font-extrabold uppercase tracking-wider hover:bg-red-800 transition"
+>
+  TV Studio 📺
+</Link>
+
+
               <Link href="/about" className="hover:text-emerald-400">About</Link>
               <Link href="/privacy-policy" className="hover:text-emerald-400">Privacy Policy</Link>
               <Link href="/contact" className="hover:text-emerald-400">Contact</Link>
