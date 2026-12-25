@@ -22,6 +22,39 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+    {
+    slug: "parramatta-eels-lincoln-fletcher-top-30-mohamed-alameddine-bulldogs",
+    sport: "NRL",
+    headline: "The Parramatta Trade-Off: Eels Lock In Mitchell Moses' Heir Apparent While Handing a Strike Winger to the Bulldogs",
+    summary: "Parramatta has upgraded schoolboy halfback Lincoln Fletcher into its 2027 Top 30 squad—but allowed NSW Cup try-scorer Mohamed Alameddine to walk straight across town to Canterbury.",
+    author: "Mack Sports NRL Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "THE SUCCESSION PLAN",
+        title: "Lincoln Fletcher Steps Up",
+        body: "Parramatta has elevated former Australian Schoolboy halfback Lincoln Fletcher into its Top 30 roster as Mitchell Moses' long-term No. 7 successor.",
+      },
+      {
+        tag: "THE RIVAL SWOOP",
+        title: "Alameddine Joins Canterbury",
+        body: "After scoring eight tries in 12 NSW Cup games in 2026, winger Mohamed Alameddine rejected an Eels development deal to join brother Zain at Belmore.",
+      },
+      {
+        tag: "THE VERDICT",
+        title: "Spine Security vs. Wing Depth",
+        body: "Jason Ryles prioritized halfback insurance for 2027—even if it meant watching a World Cup winger walk into a rival jersey.",
+      },
+    ],
+    content: [
+      "Parramatta's Christmas Day roster shuffle tells you everything about where coach Jason Ryles is placing his long-term chips ahead of the 2027 NRL season.",
+      "By upgrading former Australian Schoolboy representative Lincoln Fletcher into the club's Top 30 squad through the end of next year, the Eels have officially put a succession plan in motion behind veteran halfback Mitchell Moses.",
+      "Yet that spine security came with an immediate cross-town sting: Lebanese Rugby League World Cup winger Mohamed Alameddine—who crossed for eight tries in 12 NSW Cup appearances in 2026 and trained with Parramatta's NRL squad for two years—bypassed an Eels development spot to sign with the Canterbury Bulldogs alongside his younger brother Zain.",
+      "Elsewhere on the Christmas Day signings sheet, Parramatta also brought young hooker Ezra Leota back from Canberra to learn behind Ryley Smith and Tallyn Da Silva after losing junior rake Lachlan Coinakis to St George Illawarra.",
+      "Locking down a future No. 7 and refreshing dummy-half depth is smart list management—but if Alameddine breaks out in blue and white next winter, Belmore will be thanking Parramatta for leaving the door ajar.",
+    ],
+  },
   {
     slug: "cedric-doumbe-knocks-out-jake-paul-round-6-dubai-ksi-fallout",
     sport: "BOXING",
