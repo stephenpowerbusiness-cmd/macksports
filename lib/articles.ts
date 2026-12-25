@@ -23,41 +23,103 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
-
-    {
-    slug: "parramatta-eels-lincoln-fletcher-top-30-mohamed-alameddine-bulldogs",
-    sport: "NRL",
-    headline: "The Parramatta Trade-Off: Eels Lock In Mitchell Moses' Heir Apparent While Handing a Strike Winger to the Bulldogs",
-    videoUrl: "https://youtube.com/shorts/QhyD9ysmh-s?si=nAQOB6X9-Bo0kzq-",
-    summary: "Parramatta has upgraded schoolboy halfback Lincoln Fletcher into its 2027 Top 30 squad—but allowed NSW Cup try-scorer Mohamed Alameddine to walk straight across town to Canterbury.",
-    author: "Mack Sports NRL Desk",
-    publishedAt: "Dec 25, 2026",
+      {
+    slug: "australia-four-changes-boxing-day-test-mcg-new-zealand",
+    sport: "Cricket",
+    headline: "Four Changes, Zero Margin: Australia Hits the Panic Button for the MCG Boxing Day Test",
+    summary: "Trailing New Zealand 1–0 after Adelaide, Pat Cummins and Josh Hazlewood return alongside Todd Murphy and Jake Weatherald—while Alex Carey plays through a broken finger.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 26, 2026",
     readTime: "3 min read",
     slides: [
       {
-        tag: "THE SUCCESSION PLAN",
-        title: "Lincoln Fletcher Steps Up",
-        body: "Parramatta has elevated former Australian Schoolboy halfback Lincoln Fletcher into its Top 30 roster as Mitchell Moses' long-term No. 7 successor.",
+        tag: "BOXING DAY TEST",
+        title: "Four Axes Swing After Adelaide Shock",
+        body: "Australia walks onto the Melbourne Cricket Ground on Boxing Day facing something rarely seen in modern home summers: a genuine series survival test against New Zealand."
       },
       {
-        tag: "THE RIVAL SWOOP",
-        title: "Alameddine Joins Canterbury",
-        body: "After scoring eight tries in 12 NSW Cup games in 2026, winger Mohamed Alameddine rejected an Eels development deal to join brother Zain at Belmore.",
+        tag: "TEAM NEWS",
+        title: "Cummins, Hazlewood & Murphy Return",
+        body: "Skipper Pat Cummins and Josh Hazlewood return to spearhead the pace attack, while local off-spinner Todd Murphy and opener Jake Weatherald step into the XI."
       },
       {
         tag: "THE VERDICT",
-        title: "Spine Security vs. Wing Depth",
-        body: "Jason Ryles prioritized halfback insurance for 2027—even if it meant watching a World Cup winger walk into a rival jersey.",
-      },
+        title: "Carey's Broken Finger & Black Caps History",
+        body: "Alex Carey plays with a protective guard over a broken left index finger as New Zealand chases its first Test series win in Australia since 1985–86."
+      }
     ],
     content: [
-      "Parramatta's Christmas Day roster shuffle tells you everything about where coach Jason Ryles is placing his long-term chips ahead of the 2027 NRL season.",
-      "By upgrading former Australian Schoolboy representative Lincoln Fletcher into the club's Top 30 squad through the end of next year, the Eels have officially put a succession plan in motion behind veteran halfback Mitchell Moses.",
-      "Yet that spine security came with an immediate cross-town sting: Lebanese Rugby League World Cup winger Mohamed Alameddine—who crossed for eight tries in 12 NSW Cup appearances in 2026 and trained with Parramatta's NRL squad for two years—bypassed an Eels development spot to sign with the Canterbury Bulldogs alongside his younger brother Zain.",
-      "Elsewhere on the Christmas Day signings sheet, Parramatta also brought young hooker Ezra Leota back from Canberra to learn behind Ryley Smith and Tallyn Da Silva after losing junior rake Lachlan Coinakis to St George Illawarra.",
-      "Locking down a future No. 7 and refreshing dummy-half depth is smart list management—but if Alameddine breaks out in blue and white next winter, Belmore will be thanking Parramatta for leaving the door ajar.",
-    ],
+      "Australia walks onto the Melbourne Cricket Ground on Boxing Day facing something rarely seen in modern home summers: a genuine series survival test against New Zealand. Trailing 1–0 after a 77-run defeat in Adelaide, selectors have swung the axe with four major changes to the starting XI.",
+      "Skipper Pat Cummins and Josh Hazlewood both return to spearhead the pace attack after missing Adelaide, replacing injured left-armer Mitchell Starc and seamer Michael Neser. Local off-spinner Todd Murphy gets the nod over Mitch Swepson, while 32-year-old South Australian opener Jake Weatherald beats out Sam Konstas to partner Travis Head after piling on four centuries in his last six Sheffield Shield innings.",
+      "Behind the stumps, Alex Carey has been cleared to play wearing a protective guard over a broken left index finger, underlining how thin Australia's margin for error has become. With New Zealand captain Tom Latham celebrating his 100th Test and Mitchell Santner returning from a broken hand to bolster the Black Caps, day one at the MCG decides whether Australia's reset holds—or whether New Zealand edges closer to its first Test series win in Australia since 1985–86."
+    ]
   },
+
+  {
+    slug: "fonua-pole-bulldogs-storm-exodus-nrl-boxing-day-power-shift",
+    sport: "NRL",
+    headline: "The Bulldogs' Quiet Land-Grab: Why Fonua Pole's Tigers Exit Exposes the NRL's Broken Transfer Clock",
+    summary: "With Fonua Pole tipping Canterbury off on his 2028 move from Wests Tigers and Melbourne bleeding stars to Gold Coast and Souths, clubs are building rosters two years ahead of kickoff.",
+    author: "Charlie V. Wilson",
+    publishedAt: "Dec 26, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "TRANSFER WIRE",
+        title: "Pole Tells Concord He's Walking",
+        body: "Wests Tigers middle forward Fonua Pole has informed Concord he will depart after 2027, with Canterbury-Bankstown positioned to land his signature."
+      },
+      {
+        tag: "ROSTER SHIFT",
+        title: "Bulldogs Stack While Melbourne Bleeds",
+        body: "Canterbury adds Pole alongside Mohamed Alameddine as Melbourne loses Harry Grant to the Titans, Cameron Munster to Souths, and Stefano Utoikamanu to the Roosters for 2028."
+      },
+      {
+        tag: "CHARLIE V AUDIT",
+        title: "The 24-Month Lame-Duck Problem",
+        body: "Locking in star spines and starting props up to two years before kickoff risks turning every current NRL season into a lame-duck farewell tour."
+      }
+    ],
+    content: [
+      "While most fans are carving up Christmas leftovers, NRL recruitment managers are already locking in 2028 packs. Wests Tigers middle forward Fonua Pole has informed Concord he will depart at the end of the 2027 season, with Canterbury-Bankstown positioned to land his signature once the cooling-off window clears.",
+      "Adding a young, punchy middle forward like Pole while working through retention talks with Max King—and already welcoming strike winger Mohamed Alameddine across from Parramatta—shows Canterbury playing long-ball roster construction. Meanwhile, Melbourne's post-November 1 bleeding continues: Harry Grant is bound for the Gold Coast Titans from 2028, Cameron Munster is heading to South Sydney, and Stefano Utoikamanu is off to the Roosters.",
+      "At some point, head office has to ask whether locking in star spines and starting props 14 to 24 months before they pull on the jersey helps fans—or turns every current season into a lame-duck farewell tour."
+    ]
+  },
+
+{
+    slug: "bbl16-boxing-day-double-header-sixers-heat-scorchers-stars",
+    sport: "Cricket",
+    headline: "BBL|16 Boxing Day Double-Header: Sixers Face Brisbane Heat Reality Check Before Finn Allen Invades Perth",
+    summary: "Sydney's bowling attack is under the microscope against Brisbane at the SCG, while ex-Scorcher Finn Allen headlines a high-voltage night clash at Perth Stadium.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 26, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "BBL|16 PREVIEW",
+        title: "Sixers Bowling Under Fire at the SCG",
+        body: "Sydney Sixers host the Brisbane Heat at the SCG needing answers with the ball after Jake Fraser-McGurk's 32-ball century torched their attack."
+      },
+      {
+        tag: "LADDER SWING",
+        title: "Heat Eye Early Powerplay Damage",
+        body: "Brisbane arrives in Sydney looking to exploit a Sixers attack leaking powerplay runs ahead of their New Year's Day rematch."
+      },
+      {
+        tag: "PERTH NIGHTCAP",
+        title: "Finn Allen's Explosive Return West",
+        body: "Former Scorchers title winner Finn Allen returns to Perth Stadium in Melbourne Stars colours fresh off an explosive ILT20 run."
+      }
+    ],
+    content: [
+      "Once stumps are drawn at the MCG, BBL|16 takes over the Boxing Day spotlight with a prime-time double-header across Sydney and Perth. First up at the SCG, the Sydney Sixers host the Brisbane Heat desperately needing answers with the ball after Jake Fraser-McGurk's blistering 32-ball century powered the Renegades past them earlier this week.",
+      "Brisbane arrives in Sydney looking to capitalise on a Sixers attack that has leaked runs in the powerplay, setting up a pivotal early-season ladder swing before the two clubs meet again on New Year's Day.",
+      "Later tonight at Perth Stadium, the Perth Scorchers welcome the Melbourne Stars in a clash loaded with storyline spice. Former Scorchers title winner Finn Allen returns to his old home deck in Stars colours fresh off an explosive run in the ILT20 (68*, 51, and 114), squaring off against Perth's rising 19-year-old all-rounder Will Malajczuk and an international-grade Scorchers pace attack."
+    ]
+  },
+
+   
   {
     slug: "cedric-doumbe-knocks-out-jake-paul-round-6-dubai-ksi-fallout",
     sport: "BOXING",
