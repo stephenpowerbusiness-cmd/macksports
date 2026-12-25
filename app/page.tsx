@@ -35,7 +35,7 @@ export default function HomePage() {
             <span className="bg-emerald-500 text-slate-950 font-black px-2.5 py-0.5 rounded text-lg">MACK</span>
             <span className="text-xl font-black uppercase tracking-tight">Sports</span>
           </div>
-          <nav className="flex items-center gap-1.5 overflow-x-auto">
+          <nav className="flex items-center gap-2 overflow-x-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
             {activeSports.map((sport) => (
               <button
                 key={sport}
