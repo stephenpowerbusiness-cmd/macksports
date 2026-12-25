@@ -28,7 +28,7 @@ export const ARTICLES: Article[] = [
     slug: "parramatta-eels-lincoln-fletcher-top-30-mohamed-alameddine-bulldogs",
     sport: "NRL",
     headline: "The Parramatta Trade-Off: Eels Lock In Mitchell Moses' Heir Apparent While Handing a Strike Winger to the Bulldogs",
-   videoUrl: "https://youtube.com/shorts/QhyD9ysmh-s?si=nAQOB6X9-Bo0kzq-",
+    videoUrl: "https://youtube.com/shorts/QhyD9ysmh-s?si=nAQOB6X9-Bo0kzq-",
     summary: "Parramatta has upgraded schoolboy halfback Lincoln Fletcher into its 2027 Top 30 squad—but allowed NSW Cup try-scorer Mohamed Alameddine to walk straight across town to Canterbury.",
     author: "Mack Sports NRL Desk",
     publishedAt: "Dec 25, 2026",
@@ -62,6 +62,8 @@ export const ARTICLES: Article[] = [
     slug: "cedric-doumbe-knocks-out-jake-paul-round-6-dubai-ksi-fallout",
     sport: "BOXING",
     headline: "Round 6 Again: Cédric Doumbé Flattens Jake Paul in Dubai—Before KSI Hijacks the Ring",
+    videoUrl: "https://youtube.com/shorts/EgMchK4onUE?si=yVVGQfJKKBQrCGHi",
+
     summary: "After surviving the early rounds behind his jab, Jake Paul gassed out and walked into a crushing sixth-round left hook—only to walk back his retirement pledge minutes later.",
     author: "Mack Sports Desk",
     publishedAt: "Dec 25, 2026",
