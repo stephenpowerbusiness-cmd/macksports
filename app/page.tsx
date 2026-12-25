@@ -1,5 +1,5 @@
 'use client';
-
+import RoosterNavDropdown from '@/components/RoosterNavDropdown';
 import { useState } from 'react';
 import Link from 'next/link';
 import { Flame, Play, Newspaper, ArrowUpRight, Radio } from 'lucide-react';
@@ -54,6 +54,7 @@ export default function HomePage() {
               className="px-3 py-1 rounded text-xs font-black uppercase tracking-wider bg-amber-500 text-slate-950 hover:bg-amber-400 transition shrink-0"
             >
               Mack Audit ⚡
+              <RoosterNavDropdown />
             </Link>
           </nav>
         </div>
