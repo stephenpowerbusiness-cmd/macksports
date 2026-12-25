@@ -49,13 +49,15 @@ export default function HomePage() {
                 {sport}
               </button>
             ))}
-            <Link
-              href="/audit"
-              className="px-3 py-1 rounded text-xs font-black uppercase tracking-wider bg-amber-500 text-slate-950 hover:bg-amber-400 transition shrink-0"
-            >
-              Mack Audit ⚡
-              <RoosterNavDropdown />
-            </Link>
+            <div className="flex items-center gap-2.5">
+  <Link
+    href="/audit"
+    className="bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/40 font-black text-xs px-3 py-1.5 rounded-lg uppercase tracking-wider transition"
+  >
+    Mack Audit ⚡
+  </Link>
+  <RoosterNavDropdown />
+        </div>
           </nav>
         </div>
 
