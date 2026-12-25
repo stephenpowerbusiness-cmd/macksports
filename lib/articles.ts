@@ -118,8 +118,6 @@ export const ARTICLES: Article[] = [
       "Later tonight at Perth Stadium, the Perth Scorchers welcome the Melbourne Stars in a clash loaded with storyline spice. Former Scorchers title winner Finn Allen returns to his old home deck in Stars colours fresh off an explosive run in the ILT20 (68*, 51, and 114), squaring off against Perth's rising 19-year-old all-rounder Will Malajczuk and an international-grade Scorchers pace attack."
     ]
   },
-
-   
   {
     slug: "cedric-doumbe-knocks-out-jake-paul-round-6-dubai-ksi-fallout",
     sport: "BOXING",
