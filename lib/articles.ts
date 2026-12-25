@@ -460,5 +460,36 @@ export const ARTICLES: Article[] = [
       'With only weeks left before the postseason bracket locks in, Los Angeles looks like a dangerous wildcard matchup nobody wants to host.'
     ]
   },
- 
+   {
+    slug: "jake-paul-vs-cedric-doumbe-prediction-dubai",
+    sport: "Combat",
+    headline: "Jake Paul vs. Cédric Doumbé Prediction: Redemption or Reality Check in Dubai?",
+    summary: "After surviving late rounds before suffering a broken jaw against Anthony Joshua, Jake Paul returns on Christmas Eve against former Glory kickboxing champ Cédric Doumbé.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 21, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "THE REALITY CHECK",
+        title: "Jake Paul Learned the Hard Way",
+        body: "Stepping in with unified heavyweight champion Anthony Joshua exposed the gap between crossover boxing and the elite tier."
+      },
+      {
+        tag: "THE STAKES",
+        title: "Redemption in Dubai vs. Doumbé",
+        body: "December 24 at Coca-Cola Arena brings another huge payday and a natural size edge for Paul—but real danger if dragged into deep waters."
+      },
+      {
+        tag: "OFFICIAL VERDICT",
+        title: "Stick Behind the Jab for a Late KO",
+        body: "If Paul carries hesitation from AJ, he lacks the pure boxing class to survive a firefight. Pick: Jake Paul by late KO with caution."
+      }
+    ],
+    content: [
+      "When Jake Paul stepped into the ring with former unified heavyweight world champion Anthony Joshua, he crossed a line he was not built to survive. Credit where it is due—he had the courage to take the walk. But once Joshua closed the distance, the gap between a crossover star and the heavyweight elite was exposed, with Paul spending the later rounds on his bike before being stopped with a broken jaw.",
+      "Now, Paul returns on December 24 at Coca-Cola Arena in Dubai (Christmas Day morning in Australia) against former Glory kickboxing champion Cédric Doumbé. On paper, it is redemption by Jake Paul standards—and another lucrative spectacle where Paul holds a clear natural size advantage at cruiserweight.",
+      "The danger is psychological. If Paul carries any mental scars or hesitation from the Joshua beating and Doumbé forces a real firefight, Paul does not have the defensive polish or ring IQ to swing a tough war back in his favor.",
+      "His cleanest path to victory is disciplined distance: dancing behind the jab, banking early rounds on points, and waiting for Doumbé to fade before looking for a late stoppage. Even with some hesitation, the official Mack Sports call is Jake Paul by late knockout."
+    ]
+  },
 ];
