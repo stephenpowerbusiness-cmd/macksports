@@ -462,7 +462,7 @@ export const ARTICLES: Article[] = [
   },
    {
     slug: "jake-paul-vs-cedric-doumbe-prediction-dubai",
-    sport: "Combat",
+    sport: "BOXING",
     headline: "Jake Paul vs. Cédric Doumbé Prediction: Redemption or Reality Check in Dubai?",
     summary: "After surviving late rounds before suffering a broken jaw against Anthony Joshua, Jake Paul returns on Christmas Eve against former Glory kickboxing champ Cédric Doumbé.",
     author: "Mack Sports Desk",
