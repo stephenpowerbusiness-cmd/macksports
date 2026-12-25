@@ -13,6 +13,24 @@ export interface AuditCard {
 }
 
 export const DAILY_AUDITS: AuditCard[] = [
+ 
+  {
+    id: 'mcg-boxing-day-test-audit',
+    sport: 'CRICKET',
+    event: 'DEC 26 • MCG BOXING DAY TEST',
+    matchup: 'Australia vs. New Zealand',
+    kickoff: 'Dec 26 • 10:30 AM AEDT',
+    selectionA: { name: 'Australia', odds: '1.55' },
+    selectionB: { name: 'New Zealand', odds: '3.10' },
+    overroundTag: '4.85% Standard Bookie Margin',
+    verdictBadge: 'PANIC SELECTION & SPIN GAMBLE',
+    angles: [
+      'Four Changes After Adelaide: Cummins and Hazlewood return to rescue a depleted attack, while Nathan Lyon is axed for Todd Murphy on a trimmed 6mm MCG pitch.',
+      'Durability Check: Alex Carey keeps with a protective guard over a broken left index finger while Jake Weatherald debuts under immediate series-saving pressure.',
+      'Market Sanity: Early public money backs Australia on home turf prestige despite trailing 1–0 and New Zealand welcoming Mitchell Santner back for Tom Latham’s 100th Test.'
+    ],
+    deskNote: 'Click "Load Into Calculator" above to test live bookie margin and implied probability before first ball.'
+  },
   {
     id: 'paul-doumbe-dubai-audit',
     sport: 'COMBAT',
