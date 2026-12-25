@@ -22,7 +22,41 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
- {
+  {
+    slug: "cedric-doumbe-knocks-out-jake-paul-round-6-dubai-ksi-fallout",
+    sport: "BOXING",
+    headline: "Round 6 Again: Cédric Doumbé Flattens Jake Paul in Dubai—Before KSI Hijacks the Ring",
+    summary: "After surviving the early rounds behind his jab, Jake Paul gassed out and walked into a crushing sixth-round left hook—only to walk back his retirement pledge minutes later.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "3 min read",
+     slides: [
+      {
+        tag: "DUBAI SHOCK",
+        title: "Doumbé Left Hook Flattens Jake Paul at 2:59 of Round 6",
+        body: "After surviving the opening rounds behind his jab, Jake Paul faded in the fourth and walked into a clean left hook with one second left in Round 6."
+      },
+      {
+        tag: "RETIREMENT U-TURN",
+        title: "Paul Bins Retirement Vow Minutes After Second Straight KO Loss",
+        body: "Despite promising before the bout to walk away if defeated, Paul immediately scrapped his retirement pledge before leaving Coca-Cola Arena."
+      },
+      {
+        tag: "RING CHAOS",
+        title: "KSI Storms the Canvas to Spark Post-Fight Melee in Dubai",
+        body: "Longtime rival KSI jumped into the ring moments after the stoppage, triggering a chaotic face-off as MVP admits Paul's boxing future is at a crossroads."
+      }
+    ],
+
+    content: [
+      "In our pre-fight breakdown, we called Dubai a reality check for Jake Paul—and at 2:59 of Round 6, Cédric Doumbé delivered the receipt.",
+      "For three rounds at Coca-Cola Arena, the blueprint for a Paul decision win actually looked alive. Working behind a stiff jab and leaning on his cruiserweight size, Paul out-landed the former two-time Glory kickboxing champion early while Doumbé patiently downloaded his timing.",
+      "Then the exact trap we flagged snapped shut. Once Doumbé found his range in the fourth and started walking Paul down, the American's gas tank emptied fast. Repeated clinches drew loud boos from the Dubai crowd until the final ten seconds of the sixth, when Doumbé detonated a clean left hook flush on Paul's jaw—dropping him flat for his second consecutive sixth-round stoppage loss in twelve months.",
+      "Paul was transported to a local hospital as a precaution alongside fiancée Jutta Leerdam, where he quickly posted a joking recovery clip. Before leaving the ring, however, he had already binned his pre-fight vow to retire if he lost—sparking a chaotic ring invasion and face-off with longtime rival KSI as MVP co-founder Nakisa Bidarian admitted Paul's boxing future is now at a genuine crossroads.",
+      "Meanwhile, Doumbé—who revealed afterward he fought with an injured left shoulder—proved real championship striking pedigree travels across codes, leaving Paul with zero margin left against legitimate strikers."
+    ]
+  },
+  {
     slug: "josh-hannay-titans-mentality-test-harry-grant-reece-walsh-2029",
     sport: "NRL",
     headline: "The Josh Hannay Test: Why Harry Grant Alone Won't Fix Gold Coast's Mentality Before 2029",

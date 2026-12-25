@@ -9,7 +9,7 @@ import GladAiAd from '@/components/GladAiAd';
 const SCORE_STRIP = [
   { league: 'NRL', match: 'Walsh 3 Viral Clips', status: 'LEAD', slug: 'reece-walsh-three-viral-clips-19-months' },
   { league: 'CRICKET', match: 'Khawaja / Lyon Reset', status: 'BOXING DAY', slug: 'usman-khawaja-hidden-checkmate-nathan-lyon' },
-  { league: 'BOXING', match: 'Paul vs Doumbé', status: 'TOMORROW', slug: 'jake-paul-vs-cedric-doumbe-prediction-dubai' },
+  { league: 'BOXING' , match: 'Doumbé KO6 Paul • KSI Chaos', status: 'LIVE', slug: 'cedric-doumbe-knocks-out-jake-paul-round-6-dubai-ksi-fallout' },
   { league: 'CRICKET', match: 'Sixers SCG Reality Check', status: 'BBL|16', slug: 'sydney-sixers-scg-reality-check-bbl16' },
 ];
 
