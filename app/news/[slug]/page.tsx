@@ -1,15 +1,12 @@
 'use client';
-
 import { Suspense, use, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, Smartphone, BookOpen, Bell, CheckCircle2 } from 'lucide-react';
 import { ARTICLES } from '@/lib/articles';
+import DeskVideoPlayer from '@/components/DeskVideoPlayer';
 
 function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
-  // Keep everything that was previously inside ArticlePage right here
-
-
   const { slug } = use(params);
   const searchParams = useSearchParams();
   const [storyMode, setStoryMode] = useState(searchParams.get('mode') === 'story');
@@ -52,7 +49,6 @@ function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
             <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Sponsored Slot</span>
             <p className="font-black text-sm mt-1">Full-Screen Vertical Story Ad Placement</p>
           </div>
-
           <div className="bg-slate-900 border border-slate-700 rounded-xl p-5">
             <div className="flex items-center gap-2 text-amber-400 font-black text-xs uppercase mb-2">
               <Bell className="w-4 h-4" /> Mack Sports Daily Drop
@@ -113,6 +109,10 @@ function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
           <h1 className="text-2xl md:text-3xl font-black leading-tight">{article.headline}</h1>
           <p className="text-sm font-semibold text-slate-500 border-b border-slate-100 pb-4">By {article.author}</p>
 
+          {article.videoUrl && (
+            <DeskVideoPlayer videoUrl={article.videoUrl} headline={article.headline} />
+          )}
+
           <div className="bg-slate-50 border border-dashed border-slate-300 rounded p-3 text-center text-xs text-slate-400 uppercase">
             In-Article Display Ad Slot (Responsive)
           </div>
@@ -123,68 +123,66 @@ function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
             ))}
           </div>
         </article>
-    {article.series && (
-  <div className="my-6 rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
-    <div className="mb-3 flex items-center justify-between border-b border-slate-100 pb-2">
-      <span className="text-xs font-extrabold tracking-wider text-emerald-800 uppercase">
-        ⚡ Desk Series • {article.series.name}
-      </span>
-      <span className="rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
-        3-PART ARC
-      </span>
-    </div>
 
-    <div className="space-y-2.5">
-      {article.series.items.map((item) => {
-        const isCurrent = item.slug === article.slug;
-        const isLive = item.status === "LIVE";
-
-        return (
-          <div
-            key={item.slug}
-            className={`flex items-center justify-between rounded-md border px-3.5 py-2.5 text-sm ${
-              isCurrent
-                ? "border-emerald-700 bg-emerald-50/70 font-semibold text-slate-900"
-                : "border-slate-200 bg-slate-50 text-slate-700"
-            }`}
-          >
-            <div className="pr-3">
-              <span className="mr-2 text-xs font-bold text-emerald-800">
-                {item.part}:
+        {article.series && (
+          <div className="my-6 rounded-lg border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="mb-3 flex items-center justify-between border-b border-slate-100 pb-2">
+              <span className="text-xs font-extrabold tracking-wider text-emerald-800 uppercase">
+                ⚡ Desk Series • {article.series.name}
               </span>
-              {isLive && !isCurrent ? (
-                <a
-                  href={`/news/${item.slug}`}
-                  className="underline decoration-emerald-700/40 underline-offset-2 hover:text-emerald-800"
-                >
-                  {item.title}
-                </a>
-              ) : (
-                <span>{item.title}</span>
-              )}
+              <span className="rounded bg-amber-100 px-2 py-0.5 text-[11px] font-bold text-amber-800">
+                3-PART ARC
+              </span>
             </div>
-
-            <span
-              className={`shrink-0 rounded px-2 py-0.5 text-[11px] font-bold ${
-                isCurrent
-                  ? "bg-emerald-800 text-white"
-                  : isLive
-                  ? "bg-slate-200 text-slate-700"
-                  : "bg-amber-100 text-amber-800"
-              }`}
-            >
-              {isCurrent ? "READING" : isLive ? "READ →" : "QUEUED"}
-            </span>
+            <div className="space-y-2.5">
+              {article.series.items.map((item) => {
+                const isCurrent = item.slug === article.slug;
+                const isLive = item.status === "LIVE";
+                return (
+                  <div
+                    key={item.slug}
+                    className={`flex items-center justify-between rounded-md border px-3.5 py-2.5 text-sm ${
+                      isCurrent
+                        ? "border-emerald-700 bg-emerald-50/70 font-semibold text-slate-900"
+                        : "border-slate-200 bg-slate-50 text-slate-700"
+                    }`}
+                  >
+                    <div className="pr-3">
+                      <span className="mr-2 text-xs font-bold text-emerald-800">
+                        {item.part}:
+                      </span>
+                      {isLive && !isCurrent ? (
+                        <a
+                          href={`/news/${item.slug}`}
+                          className="underline decoration-emerald-700/40 underline-offset-2 hover:text-emerald-800"
+                        >
+                          {item.title}
+                        </a>
+                      ) : (
+                        <span>{item.title}</span>
+                      )}
+                    </div>
+                    <span
+                      className={`shrink-0 rounded px-2 py-0.5 text-[11px] font-bold ${
+                        isCurrent
+                          ? "bg-emerald-800 text-white"
+                          : isLive
+                          ? "bg-slate-200 text-slate-700"
+                          : "bg-amber-100 text-amber-800"
+                      }`}
+                    >
+                      {isCurrent ? "READING" : isLive ? "READ →" : "QUEUED"}
+                    </span>
+                  </div>
+                );
+              })}
+            </div>
           </div>
-        );
-      })}
-    </div>
-  </div>
-)}
+        )}
       </main>
     </div>
   );
-  }
+}
 
 export default function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
   return (
@@ -193,6 +191,3 @@ export default function ArticlePage({ params }: { params: Promise<{ slug: string
     </Suspense>
   );
 }
-
-
-

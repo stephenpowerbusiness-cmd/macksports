@@ -2,7 +2,7 @@ export interface SeriesLink {
   part: string;
   title: string;
   slug: string;
-  status: "LIVE" | "NEXT";
+  status: "LIVE" | "NEXT"
 }
 
 export interface Article {
@@ -13,6 +13,7 @@ export interface Article {
   author: string;
   publishedAt: string;
   readTime: string;
+  videoUrl?: string;
   slides: { tag: string; title: string; body: string }[];
   content: string[];
   series?: {
@@ -22,10 +23,12 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+
     {
     slug: "parramatta-eels-lincoln-fletcher-top-30-mohamed-alameddine-bulldogs",
     sport: "NRL",
     headline: "The Parramatta Trade-Off: Eels Lock In Mitchell Moses' Heir Apparent While Handing a Strike Winger to the Bulldogs",
+   videoUrl: "https://youtube.com/shorts/QhyD9ysmh-s?si=nAQOB6X9-Bo0kzq-",
     summary: "Parramatta has upgraded schoolboy halfback Lincoln Fletcher into its 2027 Top 30 squad—but allowed NSW Cup try-scorer Mohamed Alameddine to walk straight across town to Canterbury.",
     author: "Mack Sports NRL Desk",
     publishedAt: "Dec 25, 2026",
