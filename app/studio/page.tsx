@@ -1,7 +1,4 @@
-
-
-
-
+import HomeStudioStrip from "@/components/HomeStudioStrip";
 import Link from "next/link";
 import DeskVideoPlayer from "@/components/DeskVideoPlayer";
 import { FEATURED_EPISODE, STUDIO_GRABS } from "@/lib/studio";
