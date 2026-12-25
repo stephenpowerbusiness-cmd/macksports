@@ -334,4 +334,96 @@ export const ARTICLES: Article[] = [
       'With only weeks left before the postseason bracket locks in, Los Angeles looks like a dangerous wildcard matchup nobody wants to host.'
     ]
   },
+  {
+    slug: "josh-hannay-titans-mentality-test-harry-grant-reece-walsh-2029",
+    sport: "NRL",
+    headline: "The Josh Hannay Test: Why Harry Grant Alone Won't Fix Gold Coast's Mentality Before 2029",
+    summary:
+      "Landing Harry Grant for 2028 gave Parkwood instant credibility, but a marquee spine player can't rewire a locker room's defensive standards overnight if Josh Hannay hasn't already built them in 2027.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 25, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "THE COACHING CLOCK",
+        title: "Josh Hannay Is on the Clock in 2027",
+        body: "Hannay arrived on huge hype, but 2027 is where he has to prove he can forge hard-edged standards before Harry Grant ever puts on a Titans jersey."
+      },
+      {
+        tag: "THE SILVER BULLET MYTH",
+        title: "Superstars Amplify Culture—They Don't Invent It",
+        body: "History across the NRL shows a marquee signing cannot paper over soft defensive reads or a fragile locker-room mentality."
+      },
+      {
+        tag: "THE WALSH EQUATION",
+        title: "Why Reece Walsh Will Watch 2027 Closely",
+        body: "If Gold Coast still leaks soft tries in 2027, pitching Reece Walsh on a 2029 switch becomes a much harder sell."
+      },
+      {
+        tag: "THE SYDNEY SHADOW",
+        title: "Stumble on the Coast, and Belmore Circles",
+        body: "Every defensive lapse at Parkwood only strengthens the case for proven systems like Gus Gould's Bulldogs when 2029 talks heat up."
+      }
+    ],
+    content: [
+      "Signing Harry Grant for 2028 was the exact headline the Gold Coast Titans needed to prove they can swing heavyweight punches in the NRL player market.",
+      "Now comes the harder question that every rugby league panel will eventually ask once the dust settles: if Josh Hannay cannot get his current roster defending with ruthless, finals-calibre discipline in 2027, why does anyone assume Grant's arrival in 2028 automatically turns Parkwood into a premiership machine?",
+      "For years, the Titans have fallen into the trap of treating marquee recruitment as a silver bullet. Yet across two decades of NRL history, superstar spine players do not invent a club's defensive culture from scratch—they amplify whatever standards already exist inside the four walls.",
+      "Hannay arrived at the Gold Coast carrying huge coaching wraps and immediately oversaw a major roster reset to clean up the club's salary cap and defensive leaks. That puts the accountability clock squarely on 2027. Before Grant takes a single snap out of dummy-half at Robina, Hannay has 24 rounds to prove he can get his current forward pack winning the ruck, scrambling on their own try-line, and closing out tight games.",
+      "Those next ten months also directly shape the 2029 Reece Walsh chessboard. If Gold Coast looks organized, tough, and structurally sound under Hannay across 2027, then adding Grant in 2028 creates an irresistible platform to pitch Walsh when rival clubs can formally enter talks on November 1, 2028.",
+      "If Parkwood stumbles again, however, the narrative flips overnight. A superstar fullback weighing up life after Red Hill will look straight past coastal lifestyle pitches toward proven, battle-hardened systems—opening the door wide for heavyweights like Phil Gould and the Canterbury Bulldogs to dominate the conversation."
+    ]
+  },
+   {
+    slug: "sydney-swans-pullman-civil-claim-defamation-concerns-notices",
+    sport: "AFL",
+    headline: "Pullman Hotel Claims vs. Concerns Notices: Inside the Sydney Swans Legal Standoff",
+    summary: "As civil allegations stemming from the Pullman Hotel matter collide with defamation Concerns Notices led by Sue Chrysanthou SC, the battle off the field is moving faster than anything on the SCG turf.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 24, 2026",
+    readTime: "4 min read",
+      series: {
+      name: "AFL Off-Field Legal Watch",
+      items: [
+        {
+          part: "PART 1",
+          slug: "sydney-swans-pullman-civil-claim-defamation-concerns-notices",
+          title: "The Pullman Civil Claims & Defamation Pushback",
+          status: "NEXT",
+        },
+        {
+          part: "PART 2",
+          slug: "courtroom-cost-asymmetry-afl-defamation-war-chests-sydney",
+          title: "The Cost Asymmetry Behind Modern Defamation Threats",
+          status: "NEXT",
+        },
+      ],
+    },
+
+    slides: [
+      {
+        tag: "THE FLASHPOINT",
+        title: "Civil Claims Meet Legal Pushback",
+        body: "Allegations tied to the Pullman Hotel civil proceedings have triggered an aggressive wave of defamation Concerns Notices.",
+      },
+      {
+        tag: "THE HEAVY HITTER",
+        title: "Sue Chrysanthou SC Enters",
+        body: "Bringing in one of Australia's premier defamation silks signals an immediate effort to shut down public commentary.",
+      },
+      {
+        tag: "THE REALITY",
+        title: "Two Tracks, Different Rules",
+        body: "Civil liability claims and defamation threats operate on entirely separate legal clocks—and very different budgets.",
+      },
+    ],
+    content: [
+      "Long before a ball is bounced in the 2027 AFL premiership season, the sharpest contest involving Sydney football figures is playing out through formal legal correspondence rather than match-day tactics.",
+      "Civil proceedings connected to alleged events at the Pullman Hotel have placed intense scrutiny on how clubs, players, and associates manage reputational risk once private disputes enter the public domain.",
+      "Rather than waiting for civil discovery or courtroom cross-examination to unfold slowly, the immediate response from named parties has been the deployment of formal defamation Concerns Notices—spearheaded by high-profile defamation barrister Sue Chrysanthou SC.",
+      "In Australian media law, a Concerns Notice is the mandatory statutory warning shot before a defamation writ is filed. It puts publishers, commentators, and everyday social media users on a strict 28-day clock to retract, apologize, or prepare for Supreme or Federal Court litigation.",
+      "For AFL fans watching from the outer, the clash creates an unusual standoff: on one track sits a civil claim testing disputed facts and accountability; on the other sits a reputational counter-offensive aimed at freezing public discussion before a judge ever rules on the underlying evidence.",
+      "Whether those notices remain strategic deterrents or escalate into full-blown defamation trials will dictate how much the public ever hears about the Pullman Hotel dispute.",
+    ],
+  },
 ];
