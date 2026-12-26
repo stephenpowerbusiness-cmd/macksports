@@ -23,7 +23,38 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+       {
+    slug: "nfl-christmas-fallout-bills-seahawks-bears-week-17-playoff-audit",
+    sport: "NFL",
+    headline: "Christmas Day Shockwaves: Bills Seize AFC Control, Rams Teeter on Brink & Bears Clinch North Edge",
+    summary: "Josh Allen's late strike to DJ Moore snaps Denver's home streak, Seattle pushes Matthew Stafford's Rams to elimination's edge, and Chicago survives Green Bay ahead of Week 17.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 26, 2026",
+    readTime: "3 min read",
+    slides: [
       {
+        tag: "AFC NO. 1 SEED",
+        title: "Allen & Moore Break Denver's Mile High Streak",
+        body: "Buffalo's 24–20 Christmas Day comeback hands Bo Nix's Broncos their first home loss and puts the Bills in pole position for the AFC's top seed."
+      },
+      {
+        tag: "NFC ELIMINATION WATCH",
+        title: "Seahawks Push Stafford & Rams to the Brink",
+        body: "Seattle's 20–13 win drops Los Angeles to 8–7, leaving the preseason Super Bowl favourites facing elimination if Minnesota beats Washington."
+      },
+      {
+        tag: "MACK AUDIT • WEEK 17",
+        title: "Chicago Clinches & Watch the -110 Vig Tax",
+        body: "Caleb Williams and the Bears edge Green Bay 21–19 to punch their playoff ticket—reminding bettors to strip standard -110 vig before Week 17 kicks off."
+      }
+    ],
+    content: [
+      "The NFL's Christmas Day triple-header just reshaped both conferences heading into Week 17. In Denver, Josh Allen threw for 291 yards and three touchdowns—capping a late comeback with a 46-yard go-ahead strike to a gutsy DJ Moore—as the Buffalo Bills handed the Broncos their first home defeat of the season, 24–20, to seize control of the AFC's No. 1 seed.",
+      "In the NFC, the defending champion Seattle Seahawks delivered a clinical 20–13 win over the Los Angeles Rams behind Sam Darnold and Jaxon Smith-Njigba. Matthew Stafford threw two interceptions and failed on a fourth-and-1 sneak from his own 29-yard line, dropping the Rams to 8–7 and leaving Los Angeles on the verge of postseason elimination if Minnesota takes care of Washington.",
+      "Earlier at Soldier Field, the Chicago Bears punched their playoff ticket with a tense 21–19 win over the Green Bay Packers behind two D'Andre Swift touchdowns, knocking Green Bay's postseason odds down to six percent ahead of a massive Week 17 NFC North showdown against Detroit. For bettors eyeing early Week 17 spreads—including Cincinnati (-7) vs. Baltimore and Dallas (-2.5) vs. the Giants—remember to run every standard -110 line through the Mack Audit calculator first to verify true break-even probability before paying retail bookmaker juice."
+    ]
+  },
+  {
     slug: "perth-scorchers-melbourne-stars-finn-allen-optus-bounce-bbl16",
     sport: "Cricket",
     headline: "Finn Allen's Perth Homecoming, Stars' Injury Crisis & Optus Bounce: Three Angles Deciding Tonight's BBL|16 Clash",
