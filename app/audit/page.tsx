@@ -3,6 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import MultiTaxAuditor from '@/components/MultiTaxAuditor';
+import LiveEdgeKelly from '@/components/LiveEdgeKelly';
 import { DAILY_AUDITS } from '@/lib/audits';
 
 
@@ -275,7 +276,10 @@ export default function MackAuditPage() {
           </div>
         </div>
 
+                <LiveEdgeKelly />
+
         <MultiTaxAuditor />
+
 
         <section className="space-y-4">
           <h2 className="text-lg font-black text-slate-900">
