@@ -5,17 +5,14 @@ import Link from 'next/link';
 import { Analytics } from "@vercel/analytics/next";
 import Script from "next/script";
 
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
 });
-
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
-
 export const metadata: Metadata = {
   title: 'Mack Sports | Breaking NRL, Combat, NFL & Australian Sports',
   description: 'Fast, unfiltered sports news, fight analysis, and market audits.',
@@ -58,8 +55,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 >
   TV Studio 📺
 </Link>
-
-
               <Link href="/about" className="hover:text-emerald-400">About</Link>
               <Link href="/privacy-policy" className="hover:text-emerald-400">Privacy Policy</Link>
               <Link href="/contact" className="hover:text-emerald-400">Contact</Link>

@@ -24,6 +24,37 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
       {
+    slug: "perth-scorchers-melbourne-stars-finn-allen-optus-bounce-bbl16",
+    sport: "Cricket",
+    headline: "Finn Allen's Perth Homecoming, Stars' Injury Crisis & Optus Bounce: Three Angles Deciding Tonight's BBL|16 Clash",
+    summary: "Former Scorcher Finn Allen returns to Optus Stadium in Stars green, Melbourne arrive without Marcus Stoinis and Todd Murphy, and Perth's 145km/h pace trio holds the key.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 26, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "BBL|16 HOMECOMING",
+        title: "Finn Allen Walks Back Into Optus Fortress",
+        body: "Twelve months after lifting a Big Bash trophy in Perth orange, Finn Allen returns in Melbourne Stars green fresh off scores of 68*, 51, and 114 in the ILT20."
+      },
+      {
+        tag: "TEAM NEWS",
+        title: "Stars Miss Stoinis & Test Call-Up Murphy",
+        body: "Captain Marcus Stoinis remains sidelined with a hamstring strain alongside Mark Steketee, while Todd Murphy is away on MCG Boxing Day Test duty."
+      },
+      {
+        tag: "MACK AUDIT",
+        title: "Hard-Length Bounce Over Powerplay Hype",
+        body: "Jhye Richardson, Lance Morris, and Mahli Beardman carry an eight-match Perth streak over Melbourne on a pitch that punishes flat-deck boundary expectations."
+      }
+    ],
+    content: [
+      "Twelve months ago, Finn Allen was lifting a Big Bash trophy at Optus Stadium in Perth orange after blasting 38 sixes across the summer. Tonight, fresh off scores of 68 not out, 51, and 114 in the ILT20, the New Zealand opener walks back into his old fortress wearing Melbourne Stars green against the exact new-ball attack he used to stand behind.",
+      "While Allen gives the Stars immediate powerplay firepower, Melbourne arrive patching major structural holes. Skipper Marcus Stoinis remains sidelined with a hamstring strain alongside Mark Steketee, while Test spinner Todd Murphy is on Boxing Day duty at the MCG—leaving Glenn Maxwell, Hilton Cartwright, and English twin all-rounders Jamie and Craig Overton to carry the middle overs.",
+      "Retail markets routinely price Optus Stadium night clashes for 170-plus fireworks, yet Perth's extra carry and early seam movement reward hard-length pace over blind slogging. With Jhye Richardson, Lance Morris, and Mahli Beardman fresh off dismantling Hobart for 130—and Perth holding an eight-game winning streak over Melbourne—the Scorchers' home pace depth remains the sharpest benchmark in BBL|16."
+    ]
+  },
+  {
     slug: "australia-four-changes-boxing-day-test-mcg-new-zealand",
     sport: "Cricket",
     headline: "Four Changes, Zero Margin: Australia Hits the Panic Button for the MCG Boxing Day Test",
