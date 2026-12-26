@@ -2,7 +2,9 @@
 
 import React, { useState } from 'react';
 import Link from 'next/link';
+import MultiTaxAuditor from '@/components/MultiTaxAuditor';
 import { DAILY_AUDITS } from '@/lib/audits';
+
 
 type RoosterScenario = {
   id: string;
@@ -108,7 +110,9 @@ export default function MackAuditPage() {
   return (
     <div className="min-h-screen bg-slate-100 text-slate-900">
       <header className="bg-slate-900 text-white border-b-4 border-amber-500">
+        
         <div className="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
+         
           <div className="flex items-center gap-3">
             <span className="bg-amber-500 text-slate-950 font-black text-xs px-2.5 py-1 rounded uppercase tracking-wider">
               Velocity Rooster ⚡
@@ -271,10 +275,14 @@ export default function MackAuditPage() {
           </div>
         </div>
 
+        <MultiTaxAuditor />
+
         <section className="space-y-4">
           <h2 className="text-lg font-black text-slate-900">
             Daily Desk Audits &amp; Flashscore Blind Spots
           </h2>
+
+
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {DAILY_AUDITS.map((item) => (
               <div
