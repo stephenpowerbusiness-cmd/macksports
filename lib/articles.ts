@@ -23,7 +23,38 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
-       {
+      {
+    slug: "epl-boxing-day-fallout-title-race-top-four-three-way-audit",
+    sport: "Soccer",
+    headline: "Boxing Day Premier League Fallout: Title Race Pressure, Top-Four Squeeze & The 3-Way Draw Trap",
+    summary: "Festive fixture congestion exposes squad depth at the top of the Premier League table, tightens the Champions League chase, and inflates bookmaker overrounds on 1X2 match lines.",
+    author: "Mack Sports Desk",
+    publishedAt: "Dec 27, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "PREMIER LEAGUE • FESTIVE RUN",
+        title: "48-Hour Turnarounds Test Title Contenders",
+        body: "Back-to-back festive fixtures strip away rotation luxury—punishing top-heavy squads that rely on high-press intensity every three days."
+      },
+      {
+        tag: "TOP-FOUR SQUEEZE",
+        title: "Mid-Table Ambush Games Decide January Momentum",
+        body: "Away favourites priced under 1.65 during congested holiday weeks carry hidden fatigue risk against organized low-block hosts."
+      },
+      {
+        tag: "MACK AUDIT • 1X2 MARGINS",
+        title: "Why 3-Way Soccer Lines Hide Extra Bookie Juice",
+        body: "Adding the Draw outcome lets retail bookmakers quietly stack 5.5% to 8.0% overround—making Mack Audit's 3-way calculator essential before kickoff."
+      }
+    ],
+    content: [
+      "The Premier League's festive sprint is where title contenders separate from pretenders. With managers forced into rapid 48-to-72-hour turnarounds between Boxing Day and New Year's fixtures, early-season tactical rhythm gives way to pure squad depth and set-piece discipline.",
+      "Further down the table, the race for Champions League places remains jammed within a handful of points. Away favourites travelling on short rest frequently take heavy public money on name recognition alone, even when underlying chance creation dips in second halves.",
+      "For bettors, Premier League 1X2 markets carry a built-in structural catch: unlike two-way NFL or NBA spreads, the three-way Home, Draw, and Away split allows bookmakers to tuck 5.5% to 8.0% margin across three outcomes. Plugging all three prices into the Mack Audit calculator—now supporting both AU Decimal and US American formats—exposes the true fair price before kickoff."
+    ]
+  },  
+  {
     slug: "nfl-christmas-fallout-bills-seahawks-bears-week-17-playoff-audit",
     sport: "NFL",
     headline: "Christmas Day Shockwaves: Bills Seize AFC Control, Rams Teeter on Brink & Bears Clinch North Edge",

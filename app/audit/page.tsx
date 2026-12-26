@@ -291,7 +291,7 @@ export default function MackAuditPage() {
                     </span>
                   </div>
                   <h3 className="text-base font-black text-slate-900">{item.matchup}</h3>
-                  <ul className="space-y-1 text-xs text-slate-600 list-disc pl-4">
+                                    <ul className="space-y-1 text-xs text-slate-600 list-disc pl-4">
                     {item.angles.map((angle, i) => (
                       <li key={i}>{angle}</li>
                     ))}
@@ -305,9 +305,7 @@ export default function MackAuditPage() {
                   </span>
                   <button
                     type="button"
-                    onClick={() =>
-                      loadPreset(item.matchup, item.selectionA.odds, item.selectionB.odds)
-                    }
+                    onClick={() => loadPreset(item.matchup, item.selectionA.odds, item.selectionB.odds)}
                     className="bg-amber-500 hover:bg-amber-400 text-slate-950 font-black text-xs px-3.5 py-2 rounded-lg transition shrink-0"
                   >
                     Load Into Calculator ⚡
@@ -321,3 +319,7 @@ export default function MackAuditPage() {
     </div>
   );
 }
+
+
+
+                 
