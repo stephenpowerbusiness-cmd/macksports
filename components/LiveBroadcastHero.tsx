@@ -80,9 +80,9 @@ export default function LiveBroadcastHero() {
   if (playlist.length === 0) return null;
 
   const activeItem = playlist[activeIndex] || playlist[0];
-  const embedSrc = `https://youtube.com{activeItem.videoId}?autoplay=1&mute=${
-    isMuted ? 1 : 0
-  }&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
+
+    const embedSrc = "https://youtube.com" + "/embed/" + activeItem.videoId + `?autoplay=1&mute=${isMuted ? 1 : 0}&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
+
 
   const selectChannel = (idx: number, tag: string) => {
     setActiveIndex(idx);
