@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import Link from 'next/link';
 import { FEATURED_EPISODE, STUDIO_GRABS } from '@/lib/studio';
 
@@ -24,77 +24,87 @@ function extractYouTubeId(url: string): string {
   return '';
 }
 
-export default function LiveBroadcastHero() {
-  const playlist: BroadcastChannelItem[] = useMemo(() => {
-    const items: BroadcastChannelItem[] = [];
-    const featId = extractYouTubeId(FEATURED_EPISODE.videoUrl);
-    if (featId) {
+function buildPlaylist(): BroadcastChannelItem[] {
+  const items: BroadcastChannelItem[] = [];
+  const featId = extractYouTubeId(FEATURED_EPISODE.videoUrl);
+  if (featId) {
+    items.push({
+      id: FEATURED_EPISODE.id,
+      tag: 'LEAD DESK • CRICKET',
+      title: FEATURED_EPISODE.title,
+      videoId: featId,
+      articleSlug: FEATURED_EPISODE.relatedSlug,
+      durationSec: 18,
+    });
+  }
+  STUDIO_GRABS.forEach((grab) => {
+    const vid = extractYouTubeId(grab.videoUrl);
+    if (vid && vid !== featId) {
       items.push({
-        id: FEATURED_EPISODE.id,
-        tag: 'LEAD DESK • CRICKET',
-        title: FEATURED_EPISODE.title,
-        videoId: featId,
-        articleSlug: FEATURED_EPISODE.relatedSlug,
-        durationSec: 18,
+        id: grab.id,
+        tag: grab.tag,
+        title: grab.title,
+        videoId: vid,
+        articleSlug: grab.articleSlug,
+        durationSec: 16,
       });
     }
-    STUDIO_GRABS.forEach((grab) => {
-      const vid = extractYouTubeId(grab.videoUrl);
-      if (vid) {
-        items.push({
-          id: grab.id,
-          tag: grab.tag,
-          title: grab.title,
-          videoId: vid,
-          articleSlug: grab.articleSlug,
-          durationSec: 15,
-        });
-      }
-    });
-    return items;
-  }, []);
+  });
+  return items;
+}
 
+const PLAYLIST = buildPlaylist();
+
+export default function LiveBroadcastHero() {
   const [activeIndex, setActiveIndex] = useState(0);
   const [isMuted, setIsMuted] = useState(true);
   const [autoCycle, setAutoCycle] = useState(true);
-  const [preferredTag, setPreferredTag] = useState<string | null>(null);
+  const iframeRef = useRef<HTMLIFrameElement | null>(null);
 
-  // GemCo Pilot: Load saved sport preference on mount
-  useEffect(() => {
-    try {
-      const saved = window.localStorage.getItem('mack_gemco_sport');
-      if (saved) setPreferredTag(saved);
-    } catch {}
-  }, []);
+  const activeItem = PLAYLIST[activeIndex] || PLAYLIST[0];
 
-  // Auto-advance channels like a continuous 24/7 CNN broadcast desk
   useEffect(() => {
-    if (!autoCycle || playlist.length <= 1) return;
-    const current = playlist[activeIndex] || playlist[0];
+    if (!autoCycle || PLAYLIST.length <= 1) return;
     const timer = setTimeout(() => {
-      setActiveIndex((prev) => (prev + 1) % playlist.length);
-    }, (current?.durationSec || 16) * 1000);
+      setActiveIndex((prev) => (prev + 1) % PLAYLIST.length);
+    }, (activeItem?.durationSec || 16) * 1000);
     return () => clearTimeout(timer);
-  }, [activeIndex, autoCycle, playlist]);
+  }, [activeIndex, autoCycle, activeItem?.durationSec]);
 
-  if (playlist.length === 0) return null;
+  if (!activeItem) return null;
 
-  const activeItem = playlist[activeIndex] || playlist[0];
-
-    const embedSrc = "https://youtube.com" + "/embed/" + activeItem.videoId + `?autoplay=1&mute=${isMuted ? 1 : 0}&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
-
-
-  const selectChannel = (idx: number, tag: string) => {
-    setActiveIndex(idx);
-    setPreferredTag(tag);
+  const sendPlayerCommand = (func: string) => {
     try {
-      window.localStorage.setItem('mack_gemco_sport', tag);
+      iframeRef.current?.contentWindow?.postMessage(
+        JSON.stringify({ event: 'command', func, args: [] }),
+        '*'
+      );
     } catch {}
   };
+
+  const handleToggleSound = () => {
+    const nextMuted = !isMuted;
+    setIsMuted(nextMuted);
+    sendPlayerCommand('playVideo');
+    sendPlayerCommand(nextMuted ? 'mute' : 'unMute');
+  };
+
+  const selectChannel = (idx: number) => {
+    setActiveIndex(idx);
+    setTimeout(() => {
+      sendPlayerCommand('playVideo');
+      sendPlayerCommand(isMuted ? 'mute' : 'unMute');
+    }, 400);
+  };
+
+  const embedSrc =
+    'https://youtube.com' +
+    '/embed/' +
+    activeItem.videoId +
+    `?autoplay=1&mute=1&enablejsapi=1&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
   return (
     <section className="bg-[#0F172A] text-white border-b-4 border-[#D97706]">
       <div className="max-w-6xl mx-auto px-4 py-6">
-        {/* Top Broadcast Network Bar */}
         <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
           <div className="flex items-center gap-2">
             <span className="inline-flex items-center gap-1.5 bg-red-600 text-white text-[10px] font-black uppercase tracking-widest px-2.5 py-1 rounded">
@@ -104,11 +114,6 @@ export default function LiveBroadcastHero() {
             <span className="text-xs font-extrabold uppercase tracking-wider text-amber-400">
               {activeItem.tag}
             </span>
-            {preferredTag && (
-              <span className="hidden sm:inline-block text-[10px] font-bold uppercase tracking-wider bg-white/10 text-emerald-300 px-2 py-0.5 rounded">
-                GemCo Pilot: Tailored
-              </span>
-            )}
           </div>
 
           <div className="flex items-center gap-2">
@@ -128,13 +133,11 @@ export default function LiveBroadcastHero() {
           </div>
         </div>
 
-        {/* Main Broadcast Split Stage */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
-          {/* Left 7 Cols: Live Auto-Playing Video Screen + Fox Glass Overlay */}
           <div className="lg:col-span-7 relative rounded-xl overflow-hidden bg-black border border-white/15 shadow-lg min-h-[340px] sm:min-h-[400px] flex flex-col justify-between">
-           
-                       <iframe
-              key={`${activeItem.videoId}-${isMuted}`}
+            <iframe
+              ref={iframeRef}
+              key={activeItem.videoId}
               src={embedSrc}
               title={activeItem.title}
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
@@ -142,22 +145,23 @@ export default function LiveBroadcastHero() {
               className="absolute inset-0 w-full h-full object-cover pointer-events-none"
             />
 
-
-            {/* Discreet Fox-Style Top-Right Network Bug + Unmute Pill */}
             <div className="relative z-10 p-3 flex items-center justify-between bg-gradient-to-b from-black/75 to-transparent">
               <button
                 type="button"
-                onClick={() => setIsMuted((prev) => !prev)}
-                className="bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs uppercase tracking-wider px-3 py-1.5 rounded-lg shadow transition"
+                onClick={handleToggleSound}
+                className={`font-black text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-lg shadow active:scale-95 transition ${
+                  isMuted
+                    ? 'bg-amber-400 hover:bg-amber-300 text-slate-950'
+                    : 'bg-[#065F46] hover:bg-emerald-700 text-white border border-emerald-400/50'
+                }`}
               >
-                {isMuted ? '🔊 Tap to Unmute' : '🔇 Mute Desk'}
+                {isMuted ? '🔊 Tap to Unmute' : '🔇 Sound ON • Mute'}
               </button>
               <span className="text-[10px] font-black uppercase tracking-[0.22em] text-white/60 select-none">
                 MACK SPORTS TV
               </span>
             </div>
 
-            {/* Translucent Lower-Third Headline Overlay */}
             <div className="relative z-10 p-4 bg-slate-950/85 backdrop-blur-md border-t border-white/15">
               <p className="text-sm sm:text-base font-black text-white leading-snug">
                 {activeItem.title}
@@ -173,25 +177,24 @@ export default function LiveBroadcastHero() {
             </div>
           </div>
 
-          {/* Right 5 Cols: Up-Next Broadcast Channel Queue */}
           <div className="lg:col-span-5 bg-slate-900/90 border border-white/15 rounded-xl p-4 flex flex-col justify-between space-y-3">
             <div className="flex items-center justify-between border-b border-white/10 pb-2">
               <span className="text-xs font-black uppercase tracking-wider text-amber-400">
                 On Air &amp; Up Next
               </span>
               <span className="text-[10px] font-bold text-slate-400">
-                {activeIndex + 1} of {playlist.length}
+                {activeIndex + 1} of {PLAYLIST.length}
               </span>
             </div>
 
-            <div className="space-y-2 flex-1">
-              {playlist.map((item, idx) => {
+            <div className="space-y-2 flex-1 max-h-[300px] overflow-y-auto pr-1">
+              {PLAYLIST.map((item, idx) => {
                 const isActive = idx === activeIndex;
                 return (
                   <button
                     key={item.id}
                     type="button"
-                    onClick={() => selectChannel(idx, item.tag)}
+                    onClick={() => selectChannel(idx)}
                     className={`w-full text-left p-3 rounded-lg border transition flex items-start gap-3 ${
                       isActive
                         ? 'bg-emerald-950/80 border-amber-400 text-white'
@@ -220,13 +223,12 @@ export default function LiveBroadcastHero() {
           </div>
         </div>
 
-        {/* Bottom Broadcast News Crawl Strip */}
         <div className="mt-4 bg-[#065F46] border border-emerald-400/30 rounded-lg px-3 py-2 flex items-center gap-3 overflow-hidden">
           <span className="bg-amber-400 text-slate-950 text-[10px] font-black uppercase tracking-wider px-2 py-0.5 rounded shrink-0">
             DESK WIRE
           </span>
           <div className="text-xs font-bold text-white truncate">
-            MCG DAY 2 STUMPS: NZ 3/109 TRAIL AUSTRALIA 228 BY 119 • DOUMBÉ KO6 JAKE PAUL IN DUBAI • PREMIER LEAGUE 3-WAY DRAW OVERROUND ALERT • RUN YOUR MULTI ON MACK AUDIT ⚡
+            SAINT DAVEY EDITORIAL LIVE • MCG DAY 2 STUMPS: NZ 3/109 TRAIL AUSTRALIA 228 BY 119 • DOUMBÉ KO6 JAKE PAUL IN DUBAI • RUN YOUR MULTI ON MACK AUDIT ⚡
           </div>
         </div>
       </div>
