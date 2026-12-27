@@ -61,7 +61,8 @@ export default function ArticleTwoHookPlayer({
       {/* Responsive 16:9 / Shorts Broadcast Stage */}
       <div className="relative w-full aspect-video bg-black">
         <iframe
-          src={`https://youtube.com{videoId}?rel=0&modestbranding=1&playsinline=1`}
+                    src={`https://youtube.com{videoId}?rel=0&modestbranding=1&playsinline=1`}
+
           title={finalTitle}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
