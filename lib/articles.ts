@@ -20,6 +20,8 @@ export interface Article {
     name: string;
     items: SeriesLink[];
   };
+    leadVideoUrl?: string;
+  leadVideoTitle?: string;
 }
 
 export const ARTICLES: Article[] = [

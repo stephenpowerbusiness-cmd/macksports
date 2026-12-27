@@ -5,6 +5,7 @@ import { useSearchParams } from 'next/navigation';
 import { ArrowLeft, Smartphone, BookOpen, Bell, CheckCircle2 } from 'lucide-react';
 import { ARTICLES } from '@/lib/articles';
 import DeskVideoPlayer from '@/components/DeskVideoPlayer';
+import ArticleTwoHookPlayer from '@/components/ArticleTwoHookPlayer';
 
 function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = use(params);
@@ -109,9 +110,12 @@ function ArticleContent({ params }: { params: Promise<{ slug: string }> }) {
           <h1 className="text-2xl md:text-3xl font-black leading-tight">{article.headline}</h1>
           <p className="text-sm font-semibold text-slate-500 border-b border-slate-100 pb-4">By {article.author}</p>
 
-          {article.videoUrl && (
-            <DeskVideoPlayer videoUrl={article.videoUrl} headline={article.headline} />
-          )}
+                   <ArticleTwoHookPlayer
+            articleSlug={article.slug}
+            leadVideoUrl={article.leadVideoUrl || article.videoUrl}
+            leadVideoTitle={article.leadVideoTitle}
+          />
+
 
           <div className="bg-slate-50 border border-dashed border-slate-300 rounded p-3 text-center text-xs text-slate-400 uppercase">
             In-Article Display Ad Slot (Responsive)
