@@ -64,7 +64,6 @@ export default function HomePage() {
 
       <LiveBroadcastHero />
 
-
         {/* Live Score / Fixture Strip */}
         <div className="bg-emerald-900/90 border-t border-emerald-800 px-4 py-2 overflow-x-auto">
           <div className="max-w-6xl mx-auto flex items-center gap-3">
@@ -84,6 +83,9 @@ export default function HomePage() {
           </div>
         </div>
       </header>
+
+      <LiveBroadcastHero />
+
 
       <main className="max-w-6xl mx-auto px-4 py-6 space-y-6">
         {/* AdSense Leaderboard */}
