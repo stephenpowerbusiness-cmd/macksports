@@ -15,9 +15,6 @@ export default function StudioPage() {
       {/* Broadcast Header Banner */}        
       <section className="bg-[#0F172A] text-white border-b-4 border-[#D97706]">
         <div className="max-w-6xl mx-auto px-4 py-8">
-          
-          
-          
                     <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
             <Link
               href="/"
@@ -33,10 +30,6 @@ export default function StudioPage() {
               Mack Audit ⚡
             </Link>
           </div>
-
-
-
-
           <div className="flex flex-wrap items-center gap-3 mb-3">
             <span className="bg-[#B91C1C] text-white text-xs font-extrabold uppercase tracking-wider px-2.5 py-1 rounded">
               ON AIR • MACK TV STUDIO
