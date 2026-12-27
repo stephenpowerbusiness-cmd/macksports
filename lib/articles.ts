@@ -34,8 +34,9 @@ export const ARTICLES: Article[] = [
     author: "Mack Sports Editorial Desk",
     publishedAt: "Dec 27, 2026",
     readTime: "4 min read",
-    leadVideoUrl: "https://youtube.com",
-    leadVideoTitle: "MCG Day 2 Stumps: Australia Scraps to Stay Alive While Old Ghosts Linger",
+    leadVideoUrl: "https://youtube.com/shorts/4xv_9XC-sHA?si=ujjkB7iGaf9BfcAE",
+    leadVideoTitle: "Saint Davey: Australian Cricket’s Most Misunderstood Hero?",
+
     slides: [
       {
         tag: "SAINT DAVEY • PART 1",

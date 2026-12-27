@@ -18,7 +18,7 @@ export interface StudioGrab {
 }
 
 export const FEATURED_EPISODE: StudioEpisode = {
-  id: "mcg-day2-stumps-01",
+    id: "mcg-day2-stumps-01",
   title: "MCG Day 2 Stumps: NZ 3/109 Trail Australia 228 by 119 | 3rd Test Recap",
   host: "Mack Sports Desk",
   publishedAt: "Dec 27, 2026",
@@ -29,6 +29,13 @@ export const FEATURED_EPISODE: StudioEpisode = {
 };
 
 export const STUDIO_GRABS: StudioGrab[] = [
+   {
+    id: "grab-saint-davey-01",
+    tag: "EDITORIAL • CRICKET",
+    title: "Saint Davey: Australian Cricket’s Most Misunderstood Hero?",
+    videoUrl: "https://youtube.com/shorts/4xv_9XC-sHA?si=ujjkB7iGaf9BfcAE",
+    articleSlug: "saint-davey-australian-crickets-perpetual-victim-rbt-seat-swap-sandpapergate",
+  },
   {
     id: "grab-doumbe-paul-ko6",
     tag: "BOXING • DUBAI RECAP",
