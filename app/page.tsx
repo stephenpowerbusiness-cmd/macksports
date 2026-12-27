@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { Flame, Play, Newspaper, ArrowUpRight, Radio } from 'lucide-react';
 import { ARTICLES } from '@/lib/articles';
 import GladAiAd from '@/components/GladAiAd';
+import LiveBroadcastHero from '@/components/LiveBroadcastHero';
 
 const SCORE_STRIP = [
   { league: 'NRL', match: 'Walsh 3 Viral Clips', status: 'LEAD', slug: 'reece-walsh-three-viral-clips-19-months' },
@@ -60,6 +61,9 @@ export default function HomePage() {
         </div>
           </nav>
         </div>
+
+      <LiveBroadcastHero />
+
 
         {/* Live Score / Fixture Strip */}
         <div className="bg-emerald-900/90 border-t border-emerald-800 px-4 py-2 overflow-x-auto">
