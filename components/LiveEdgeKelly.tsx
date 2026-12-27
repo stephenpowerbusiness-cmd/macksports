@@ -1,8 +1,15 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
 type OddsFormat = 'DECIMAL' | 'AMERICAN';
+
+export type KellyPreset = {
+  label: string;
+  odds: string;
+  winProb: string;
+  triggerId: number;
+};
 
 function toDecimal(raw: string, format: OddsFormat): number {
   const num = parseFloat(raw);
@@ -13,18 +20,26 @@ function toDecimal(raw: string, format: OddsFormat): number {
   return 0;
 }
 
-export default function LiveEdgeKelly() {
+export default function LiveEdgeKelly({ preset }: { preset?: KellyPreset | null }) {
   const [format, setFormat] = useState<OddsFormat>('DECIMAL');
   const [matchLabel, setMatchLabel] = useState<string>('Brisbane Lions vs. Carlton (H2H)');
   const [bookieOdds, setBookieOdds] = useState<string>('2.15');
   const [trueWinProb, setTrueWinProb] = useState<string>('52.0');
   const [bankroll, setBankroll] = useState<string>('2500');
 
-  const loadSampleEdge = (label: string, odds: string, prob: string) => {
+  useEffect(() => {
+    if (!preset) return;
+    setFormat('DECIMAL');
+    setMatchLabel(preset.label);
+    setBookieOdds(preset.odds);
+    setTrueWinProb(preset.winProb);
+  }, [preset]);
+
+  const loadSampleEdge = (label: string, odds: string, winProb: string) => {
     setFormat('DECIMAL');
     setMatchLabel(label);
     setBookieOdds(odds);
-    setTrueWinProb(prob);
+    setTrueWinProb(winProb);
   };
 
   const decOdds = toDecimal(bookieOdds, format);
@@ -76,9 +91,13 @@ export default function LiveEdgeKelly() {
         badge: 'bg-emerald-100 text-emerald-900 border border-emerald-300',
         border: 'border-emerald-500',
       };
-  return (
-    <section className="bg-white rounded-xl border border-slate-200 shadow-sm p-6 space-y-5">
-      <div className="flex flex-wrap items-center justify-between gap-3">
+   return (
+    <section
+      id="live-edge-kelly"
+      className="bg-white rounded-xl border border-slate-200 shadow-sm p-6 space-y-5 scroll-mt-6"
+    >
+
+ <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <span className="text-[11px] font-black uppercase tracking-wider text-emerald-800">
             Velocity Rooster 🐓 • Live Edge &amp; Fractional Kelly Engine

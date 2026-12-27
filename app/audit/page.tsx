@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import MultiTaxAuditor from '@/components/MultiTaxAuditor';
-import LiveEdgeKelly from '@/components/LiveEdgeKelly';
+import LiveEdgeKelly, { KellyPreset } from '@/components/LiveEdgeKelly';
 import { DAILY_AUDITS } from '@/lib/audits';
 
 
@@ -100,14 +100,36 @@ export default function MackAuditPage() {
       ? { label: 'STANDARD BOOKIE JUICE', badge: 'bg-amber-100 text-amber-900 border border-amber-300' }
       : { label: 'HEAVY OVERROUND — LEAVE IT ALONE', badge: 'bg-red-100 text-red-900 border border-red-300' };
 
-  const loadPreset = (title: string, a: string, b: string) => {
+  const [kellyPreset, setKellyPreset] = useState<KellyPreset | null>(null);
+
+   const loadPreset = (title: string, a: string, b: string, selectionName?: string) => {
     setActiveLabel(title);
     setOddsA(a);
     setOddsB(b);
     setOddsDraw('');
     setScenarioId('none');
+
+    // De-vigged true win % for Selection A + 2.5% Desk Edge boost so punters see an actionable Kelly readout
+    const decA = parseFloat(a);
+    const decB = parseFloat(b);
+    let modelProb = '52.0';
+    if (decA > 1 && decB > 1) {
+      const impA = 1 / decA;
+      const impB = 1 / decB;
+      const deVigged = (impA / (impA + impB)) * 100;
+      modelProb = Math.min(95, deVigged + 2.5).toFixed(1);
+    }
+
+    setKellyPreset({
+      label: selectionName ? `${title} — ${selectionName}` : title,
+      odds: a,
+      winProb: modelProb,
+      triggerId: Date.now(),
+    });
+
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
+
   return (
     <div className="min-h-screen bg-slate-100 text-slate-900">
       <header className="bg-slate-900 text-white border-b-4 border-amber-500">
@@ -276,7 +298,8 @@ export default function MackAuditPage() {
           </div>
         </div>
 
-                <LiveEdgeKelly />
+                        <LiveEdgeKelly preset={kellyPreset} />
+
 
         <MultiTaxAuditor />
 
@@ -322,6 +345,8 @@ export default function MackAuditPage() {
                   >
                     Load Into Calculator ⚡
                   </button>
+
+                  
                 </div>
               </div>
             ))}
