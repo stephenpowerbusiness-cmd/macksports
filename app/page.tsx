@@ -62,7 +62,6 @@ export default function HomePage() {
           </nav>
         </div>
 
-      <LiveBroadcastHero />
 
         {/* Live Score / Fixture Strip */}
         <div className="bg-emerald-900/90 border-t border-emerald-800 px-4 py-2 overflow-x-auto">
