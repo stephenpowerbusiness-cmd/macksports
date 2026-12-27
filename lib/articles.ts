@@ -26,6 +26,52 @@ export interface Article {
 
 export const ARTICLES: Article[] = [
       {
+    slug: "saint-davey-australian-crickets-perpetual-victim-rbt-seat-swap-sandpapergate",
+    sport: "CRICKET",
+    headline: "Saint Davey: How Australian Cricket’s Most Misunderstood Hero Never Seems to Catch a Break",
+    summary:
+      "From Cape Town ‘transparency’ to a mid-range RBT seat-swap with his kids in the back, nobody in world sport carries a heavier cross than David Warner.",
+    author: "Mack Sports Editorial Desk",
+    publishedAt: "Dec 27, 2026",
+    readTime: "4 min read",
+    leadVideoUrl: "https://youtube.com",
+    leadVideoTitle: "MCG Day 2 Stumps: Australia Scraps to Stay Alive While Old Ghosts Linger",
+    slides: [
+      {
+        tag: "SAINT DAVEY • PART 1",
+        title: "The Unsung Martyr of Australian Sport",
+        body: "To hear the PR machine tell it, David Warner is a wholesome disciple of integrity who simply absorbed every bullet for his teammates while asking for nothing in return.",
+      },
+      {
+        tag: "THE RBT RECEIPT • PART 2",
+        title: "Easter Sunday, 0.104 BAC & The Seat Swap",
+        body: "In August 2026, Waverley Local Court heard how Warner blew 0.104 with his children in the car on Easter Sunday—after attempting to swap seats in front of police at a Maroubra RBT.",
+      },
+      {
+        tag: "THE COURTROOM PLEA • PART 3",
+        title: "‘Think of the Commercial Damage’",
+        body: "His legal team argued a criminal conviction would hurt global T20 deals. Judge Clare Farnan disagreed, handing down a conviction, $1,500 fine, and 12-month interlock order.",
+      },
+      {
+        tag: "CAPE TOWN REVISIONISM • PART 4",
+        title: "Always the Victim, Never the Architect",
+        body: "Eight years after Newlands, Warner still frames his leadership ban as a botched process—proof that in Davey’s universe, accountability is always someone else’s fault.",
+      },
+    ],
+    content: [
+      "Let us take a quiet moment during the Boxing Day Test to appreciate the sheer moral fortitude of David Warner—a man who, if you listen closely enough to his media allies and speaking tour soundbites, has spent the better part of a decade being unfairly tested by a cruel, ungrateful world.",
+      "Here is Davey the family man. Davey the tireless mentor. Davey the misunderstood disciple of purity who, by his own telling, simply absorbed the slings and arrows of 2018 while everyone else ducked for cover. When you examine the myth of Saint Davey, you start to wonder how one humble servant of the baggy green managed to carry so much virtue without buckling under the weight.",
+      "Of course, every saint faces trials—and few trials are as misunderstood as pulling up to a random breath-testing station in Maroubra on Easter Sunday with your children in the back seat, blowing 0.104 (more than double the legal limit), and attempting to switch seats with a passenger in plain view of police.",
+      "When that little episode reached Waverley Local Court in August 2026—marking Warner’s 14th traffic offence—his legal team offered a plea that perfectly captured the Davey doctrine: spare him a formal criminal conviction because the global media glare and lost T20 franchise opportunities were punishment enough.",
+      "Thankfully, Judge Clare Farnan declined to canonize him on the spot, noting he would not be treated differently from any other mid-range drink driver before recording a conviction, issuing a $1,500 fine, and slapping him with a 12-month alcohol interlock order. Imagine that—facing the exact same legal consequences as an ordinary citizen after choosing to drive intoxicated with kids in the car.",
+      "Yet the truly breathtaking part of the Saint Davey saga isn’t the courtroom record; it is the unshakeable conviction that Australian cricket’s leadership ban following the Cape Town ball-tampering scandal remains one of the great injustices of modern sport.",
+      "Even now, Warner continues to lament how Cricket Australia’s 2018 investigation was ‘rushed and botched,’ leaning into revisionist narratives that paint the architects of one of cricket’s ugliest cheating scandals as collateral damage in an unfair system.",
+      "To be fair, nobody is accusing Davey of match-fixing—we stick strictly to the public ledger here. And the public ledger is crystal clear: a central figure in a premeditated ball-tampering plot who spent years demanding his leadership ban be overturned, right up until a court had to remind him that basic personal integrity applies behind the wheel too.",
+      "So the next time you hear a commentator sigh over how harshly David Warner was treated—or how cruel it was to deny him the captaincy of the national team—just remember poor little Davey. Nobody in history has ever been more unfairly held accountable for his own decisions.",
+    ],
+  },
+
+  {
     slug: "epl-boxing-day-fallout-title-race-top-four-three-way-audit",
     sport: "Soccer",
     headline: "Boxing Day Premier League Fallout: Title Race Pressure, Top-Four Squeeze & The 3-Way Draw Trap",
