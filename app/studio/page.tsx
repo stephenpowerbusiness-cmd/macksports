@@ -22,7 +22,6 @@ export default function StudioPage() {
             >
               ← Back to Mack Sports Desk
             </Link>
-
             <Link
               href="/audit"
               className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-[#D97706] hover:bg-amber-500 text-slate-950 text-xs font-extrabold uppercase tracking-wider shadow-sm transition"
@@ -47,6 +46,7 @@ export default function StudioPage() {
           </p>
         </div>
       </section>
+      
       {/* Main Feature Episode Stage */}
       <section className="max-w-6xl mx-auto px-4 py-8">
         <div className="bg-white border border-slate-200 rounded-xl shadow-sm p-5 md:p-8">
