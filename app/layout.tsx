@@ -14,12 +14,17 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 export const metadata: Metadata = {
+  metadataBase: new URL('https://macksports.com.au'),
+  alternates: {
+    canonical: './',
+  },
   title: 'Mack Sports | Breaking NRL, Combat, NFL & Australian Sports',
   description: 'Fast, unfiltered sports news, fight analysis, and market audits.',
   other: {
     'google-adsense-account': 'ca-pub-2447554630470403',
   },
 };
+
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
