@@ -18,14 +18,14 @@ export interface StudioGrab {
 }
 
 export const FEATURED_EPISODE: StudioEpisode = {
-  id: "mcg-day2-recap-01",
-  title: "Australia Bowled Out for 240 at MCG Day 2 | AUS vs NZ 3rd Test Live Recap",
+  id: "mcg-day2-stumps-01",
+  title: "MCG Day 2 Stumps: NZ 3/109 Trail Australia 228 by 119 | 3rd Test Recap",
   host: "Mack Sports Desk",
   publishedAt: "Dec 27, 2026",
-  duration: "0:13",
+  duration: "0:16",
   summary:
-    "Full Boxing Day Test Day 2 wrap from the MCG: Australia bowled out for 240 after Todd Murphy's gutsy 28 and Kyle Jamieson's 4/62, handing New Zealand total control heading into the evening session.",
-  videoUrl: "https://youtube.com/shorts/PufeU50cJsY?si=ZTukXeIJa6y4IbtU",
+    "Official Boxing Day Test Day 2 Stumps wrap from the MCG: New Zealand close at 3/109 trailing Australia's 228 by 119 runs after Pat Cummins' fighting 58 and late wickets from Boland, Hazlewood, and Todd Murphy.",
+  videoUrl: "https://youtube.com/shorts/IpusAhp10Dk?si=5hO1hSAFRJujmpvJ",
 };
 
 export const STUDIO_GRABS: StudioGrab[] = [
@@ -33,21 +33,21 @@ export const STUDIO_GRABS: StudioGrab[] = [
     id: "grab-doumbe-paul-ko6",
     tag: "BOXING • DUBAI RECAP",
     title: "Round 6 Again: Cédric Doumbé Flattens Jake Paul—Before KSI Hijacks the Ring",
-    videoUrl: "https://youtube.com/shorts/td9k7zMOGDk?si=ll-bUWFWEkQKpZS6",
+    videoUrl: "https://youtube.com",
     articleSlug: "round-6-again-cedric-doumbe-flattens-jake-paul-dubai",
   },
   {
     id: "grab-epl-draw-trap",
     tag: "MACK AUDIT ⚡ • PREMIER LEAGUE",
     title: "Boxing Day Premier League Fallout & The 3-Way Draw Overround Trap",
-    videoUrl: "https://youtube.com/shorts/wTcS5OjaM7o?si=tZgLvAREUdvwLJ-z",
+    videoUrl: "https://youtube.com",
     articleSlug: "boxing-day-premier-league-fallout-title-race-pressure-top-four-squeeze-3-way-draw-trap",
   },
   {
     id: "grab-mcg-day2-01",
     tag: "MACK SPORTS ⚡ • CRICKET",
     title: "Australia Bowled Out for 240 at MCG Day 2 | AUS vs NZ 3rd Test Live Recap",
-    videoUrl: "https://youtube.com/shorts/PufeU50cJsY?si=ZTukXeIJa6y4IbtU",
+    videoUrl: "https://youtube.com",
     articleSlug: "four-changes-zero-margin-australia-hits-panic-button-mcg-boxing-day-test",
   },
 ];
