@@ -15,6 +15,8 @@ type BroadcastChannelItem = {
 
 function extractYouTubeId(url: string): string {
   if (!url) return '';
+  const embedMatch = url.match(/youtube\.com\/embed\/([a-zA-Z0-9_-]{11})/);
+  if (embedMatch) return embedMatch[1];
   const shortsMatch = url.match(/youtube\.com\/shorts\/([a-zA-Z0-9_-]{11})/);
   if (shortsMatch) return shortsMatch[1];
   const watchMatch = url.match(/[?&]v=([a-zA-Z0-9_-]{11})/);
@@ -97,11 +99,10 @@ export default function LiveBroadcastHero() {
     }, 400);
   };
 
-  const embedSrc =
-    'https://youtube.com' +
-    '/embed/' +
-    activeItem.videoId +
-    `?autoplay=1&mute=1&enablejsapi=1&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
+     const embedSrc = `https://youtube.com{activeItem.videoId}?autoplay=1&mute=${
+    isMuted ? 1 : 0
+  }&enablejsapi=1&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
+
   return (
     <section className="bg-[#0F172A] text-white border-b-4 border-[#D97706]">
       <div className="max-w-6xl mx-auto px-4 py-6">
@@ -133,6 +134,12 @@ export default function LiveBroadcastHero() {
           </div>
         </div>
 
+
+
+
+
+
+
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
           <div className="lg:col-span-7 relative rounded-xl overflow-hidden bg-black border border-white/15 shadow-lg min-h-[340px] sm:min-h-[400px] flex flex-col justify-between">
             <iframe
@@ -142,7 +149,8 @@ export default function LiveBroadcastHero() {
               title={activeItem.title}
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
               allowFullScreen
-              className="absolute inset-0 w-full h-full object-cover pointer-events-none"
+              className="absolute inset-0 w-full h-full object-cover"
+
             />
 
             <div className="relative z-10 p-3 flex items-center justify-between bg-gradient-to-b from-black/75 to-transparent">

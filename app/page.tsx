@@ -1,6 +1,6 @@
 'use client';
 import RoosterNavDropdown from '@/components/RoosterNavDropdown';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import Link from 'next/link';
 import { Flame, Play, Newspaper, ArrowUpRight, Radio } from 'lucide-react';
 import { ARTICLES } from '@/lib/articles';
@@ -33,6 +33,17 @@ const PINNED_SPORTS = [
 export default function HomePage() {
   const [selectedSport, setSelectedSport] = useState<string>('All');
 
+   const feedRef = useRef<HTMLDivElement>(null);
+
+  const handleSelectSport = (sport: string) => {
+    setSelectedSport(sport);
+    if (feedRef.current) {
+      const yOffset = -110;
+      const y = feedRef.current.getBoundingClientRect().top + window.scrollY + yOffset;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    }
+  };
+
   const matchesSport = (articleSport: string, filter: string) => {
     const s = articleSport.trim().toLowerCase();
     const f = filter.trim().toLowerCase();
@@ -42,7 +53,7 @@ export default function HomePage() {
   };
 
   const filtered = ARTICLES.filter((a) => matchesSport(a.sport, selectedSport));
-  const [lead, ...rest] = filtered.length > 0 ? filtered : ARTICLES;
+  const [lead, ...rest] = filtered;
 
     return (
     <div className="min-h-screen bg-slate-100 text-slate-900">
@@ -179,7 +190,7 @@ export default function HomePage() {
                   </Link>
                 </div>
               </article>
-              
+
               {/* Secondary Stories Grid tucked directly below Lead Story */}
               {rest.length > 0 && (
                 <div className="grid md:grid-cols-2 gap-5 items-start">
