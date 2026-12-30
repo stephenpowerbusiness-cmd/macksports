@@ -25,7 +25,87 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
-    {
+      {
+    slug: "once-smitten-out-magic-millions-2yo-classic-eagle-farm-preludes",
+    sport: "Racing",
+    headline: "Shin Soreness KO’s Gold Coast Seed Once Smitten—Opening the Door for Saturday’s Eagle Farm Preludes",
+    summary:
+      "Gold Coast trainer Paul Shailer has scratched top two-year-old seed Once Smitten from next month’s $3m Magic Millions Classic after shin soreness struck, shifting the spotlight to Saturday’s Eagle Farm preludes.",
+    author: "Mack Sports Racing Desk",
+    publishedAt: "Dec 30, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "MAGIC MILLIONS SHAKE-UP • PART 1",
+        title: "Top Seed Scratched",
+        body: "Paul Shailer’s unbeaten juvenile Once Smitten has been ruled out of the $3m Magic Millions 2YO Classic after pulling up shin sore.",
+      },
+      {
+        tag: "GOLD COAST TO EAGLE FARM • PART 2",
+        title: "Saturday’s Prelude Pressure",
+        body: "With an automatic slot suddenly vacant, Shailer turns to Crescendoed and Iconic Scenes in Saturday’s 1200m Better Than Ready at Eagle Farm.",
+      },
+      {
+        tag: "BLACK-TYPE TEST • PART 3",
+        title: "McLean Unleashes Scheherazade",
+        body: "Gold Coast rival Stephen McLean tests black-type winner Scheherazade in the Group 3 Buffering on the same Eagle Farm card.",
+      },
+      {
+        tag: "MACK AUDIT WATCH • PART 4",
+        title: "Check the Futures Overround",
+        body: "When an early balloted seed drops out, bookies pad replacement prices—strip the market margin on Mack Audit before backing futures.",
+      },
+    ],
+    content: [
+      "The road to January’s $3 million Magic Millions 2YO Classic on the Gold Coast just suffered a major pre-New Year shock, with trainer Paul Shailer pulling top juvenile seed Once Smitten out of the series due to shin soreness.",
+      "Once Smitten had stamped herself as one of Queensland’s sharpest early-season juveniles after leading all the way under Gold Coast lights on December 18 to lock in a guaranteed berth in the January feature. Instead of heading toward a final tune-up, the filly heads straight to the paddock to protect her autumn campaign.",
+      "In two-year-old racing, one door slamming shut immediately creates a scramble for late ballot qualifiers—and all eyes now pivot north to Saturday’s Eagle Farm card.",
+      "Shailer still holds strong cards for the carnival, turning his attention to stablemates Crescendoed and Iconic Scenes in Saturday’s 1200m Better Than Ready at Eagle Farm. Both juveniles now carry extra expectation to force their way into the final Magic Millions field with less than three weeks until the Gold Coast showcase.",
+      "Meanwhile, fellow Gold Coast conditioner Stephen McLean is testing black-type winner Scheherazade in the Group 3 Buffering on the same Eagle Farm program, giving local punters plenty of genuine carnival form lines to dissect.",
+      "From a market standpoint, late scratchings of guaranteed starters always trigger aggressive price reshuffles across futures boards. Bookmakers routinely slash the next tier of candidates while inflating total market overrounds—making it essential to run revised win and place prices through Mack Audit before stepping in.",
+    ],
+  },
+  {
+    slug: "flemington-new-years-eve-twilight-bagot-handicap-kensington-stakes",
+    sport: "Racing",
+    headline: "Twilight Fireworks and Stayers’ Traps: Inside Flemington’s New Year’s Eve Card",
+    summary:
+      "Flemington closes out 2026 under twilight skies tomorrow with the Listed Bagot Handicap and Kensington Stakes—two classic tempo and overround traps for punters.",
+    author: "Mack Sports Racing Desk",
+    publishedAt: "Dec 30, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "FLEMINGTON NYE • PART 1",
+        title: "Twilight Racing Meets Fireworks",
+        body: "The VRC launches an eight-race twilight card from 4:15pm tomorrow ahead of the 9:30pm New Year’s Eve fireworks.",
+      },
+      {
+        tag: "FEATURE DOUBLE • PART 2",
+        title: "Bagot & Kensington Stakes",
+        body: "The 2800m Listed Bagot Handicap tests genuine stamina while the 1400m Kensington Stakes brings sharp straight-six form lines.",
+      },
+      {
+        tag: "JOCKEY WATCH • PART 3",
+        title: "Late Market Moves Down the Straight",
+        body: "With hot Victorian hoop Ethan Brown booked on key runners, late smart-money pushes in the final 10 minutes will be decisive.",
+      },
+      {
+        tag: "MACK AUDIT RULE • PART 4",
+        title: "Don’t Pay Staying Handicap Tax",
+        body: "Open 2800m fields routinely carry bloated bookie margins—check true no-vig place prices on Mack Audit before building your quaddie.",
+      },
+    ],
+    content: [
+      "Melbourne’s racing calendar closes out 2026 in style tomorrow afternoon as Flemington hosts its annual New Year’s Eve twilight meeting, combining eight competitive races with a 9:30pm fireworks finale.",
+      "Kicking off at 4:15pm local time, the card is anchored by a classic contrast in racing tests: the gruelling 2800-metre Listed Bagot Handicap for genuine stayers and the crisp 1400-metre Listed Kensington Stakes.",
+      "With VRC chairman Vin Cox banking on another bumper holiday crowd down the Flemington lawn and in-form Victorian rider Ethan Brown taking key mounts across the afternoon, track bias and late betting moves will dictate the quaddie legs.",
+      "Historically, twilight cards at headquarters reward horses that can settle smoothly off a true tempo rather than get caught wide chasing early speed into a stiffening afternoon breeze.",
+      "For punters, the 2800m Bagot Handicap is also one of the classic market traps on the holiday calendar. Wide-open staying races invite bookmakers to pad fixed-odds percentages well above standard metropolitan levels, squeezing value out of mid-market runners.",
+      "Before locking in an anchor leg or taking short odds on a late drifter, plug the top two market prices into Mack Audit to strip out the bookie hold and verify whether the price actually beats the horse’s true strike rate.",
+    ],
+  },
+  {
     slug: "steve-smith-84-saved-australia-left-cummins-playing-rabbit",
     sport: "CRICKET",
     headline: "Steve Smith’s 84 Saved Australia—But Left Pat Cummins Playing the Rabbit",
