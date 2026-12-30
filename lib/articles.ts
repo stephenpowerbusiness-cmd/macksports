@@ -25,6 +25,91 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+    {
+    slug: "steve-smith-84-saved-australia-left-cummins-playing-rabbit",
+    sport: "CRICKET",
+    headline: "Steve Smith’s 84 Saved Australia—But Left Pat Cummins Playing the Rabbit",
+    summary:
+      "Steve Smith’s gritty 84 off 199 balls kept Australia alive at the MCG—but departing before Lunch left Pat Cummins and rookie Todd Murphy playing defense instead of hunting.",
+    author: "Mack Sports Editorial Desk",
+    publishedAt: "Dec 30, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "MCG DAY 5 • PART 1",
+        title: "84 Runs. One Big Catch.",
+        body: "Steve Smith dragged Australia to 7/323 (lead 177) at the MCG—but falling before Lunch handed survival duty to Pat Cummins (16*) and rookie Todd Murphy (15*).",
+      },
+      {
+        tag: "TIME = CURRENCY • PART 2",
+        title: "Giving Up Time Cheaply",
+        body: "Had Smith batted through to Lunch or past triple figures, Australia would have stripped New Zealand of the overs needed for a fourth-innings chase.",
+      },
+      {
+        tag: "TACTICAL SHIFT • PART 3",
+        title: "Hunter vs. The Rabbit",
+        body: "Australia has spent 2026 surviving sessions instead of breaking opponents. One lower-order strike weapon flips the fielding captain’s plans immediately.",
+      },
+      {
+        tag: "THE FIX • PART 4",
+        title: "Unleash a BBL Blaster at No. 8",
+        body: "When the tail already gets out for single digits, adding a 90+ strike-rate disruptor carries zero downside and massive psychological upside.",
+      },
+    ],
+    content: [
+      "At Lunch on Day 5 at the MCG, Australia sits at 7/323 with a lead of 177 runs—alive in the Boxing Day Test, yet staring down a familiar tactical trap.",
+      "Every broadcast desk in the country is rightly applauding Steve Smith’s gritty 84 off 199 balls. In 40-degree heat on Day 4 and under relentless morning pressure on Day 5, the 37-year-old once again dragged Australia out of a hole when the top order faltered. Throughout 2026, Smith hasn’t suffered the kind of catastrophic single-digit collapse that ends careers overnight—instead, it has been a string of composed 20s, 40s, and 60s that left fans strangely fatigued because we have spent a decade expecting the Little General to turn every start into a match-killing 150.",
+      "Today, he got to 84. It gave Australia a pulse. And yet, when Nathan Smith’s leg-cutter caught the edge before Lunch, it exposed the exact flaw in how Australia currently plays Test cricket.",
+      "In Test cricket, runs are only half the currency on Day 5—time is the other half. Had Smith batted through to Lunch or pushed past triple figures, Australia wouldn’t just have 200+ runs on the board; they would have stripped New Zealand of the overs needed to mount a chase. Instead, Smith’s dismissal handed the survival shift to skipper Pat Cummins (16*) and rookie No. 9 Todd Murphy (15*).",
+      "Asking your captain and a young spinner to dead-bat a firing Kiwi seam attack isn’t just exhausting—it forces Australia into a defensive shell. Rather than dictating terms, Australia is once again hoping to survive long enough to deny New Zealand a short-form, one-day-style run chase in the final two sessions. Australia has stopped playing like the feared hunter—and started playing like the rabbit trying to outrun the pack.",
+      "Nobody is calling to drop Steve Smith. Even in his twilight chapter, his floor remains higher than almost anyone else in the dressing room. The real question for Australian selectors heading into Sydney and 2027 isn’t about replacing the maestro at No. 4—it is about injecting a genuine tactical disruptor at No. 7 or No. 8.",
+      "Traditionalists will argue that picking a clean-striking, Big Bash-style power hitter in the lower order is reckless because they might get out quickly. Look at the scorecard, though: Australia’s current lower order already gets out without scoring. When your tail routinely walks back to the pavilion with single-digit returns anyway, there is almost zero downside to unleashing fresh blood who can strike at 95+ and turn 20 balls into 35 or 40 runs.",
+      "Modern Test cricket isn’t won solely by attrition anymore—it is won by forcing the fielding captain to panic. Two clean sixes over mid-wicket push fielders back to the rope inside ten minutes, opening up easy singles for the set batter at the other end and creating mental blips in the opposition huddle that defensive grinding never will.",
+      "Steve Smith did his job to keep the series alive at the MCG. But if Australia wants to reclaim its aura as the side teams fear walking out against, the next bold selection move isn’t pushing a legend out the door—it is pairing Smith’s class with a fearless lower-order wrecking ball.",
+    ],
+  },
+  {
+    slug: "forget-mitch-marsh-revival-unleash-nikhil-chaudhary-test-disruptor",
+    sport: "CRICKET",
+    headline: "Forget a Mitch Marsh Revival—Unleash Nikhil Chaudhary as Australia’s Test Disruptor",
+    summary:
+      "Test cricket’s substitute laws block a managed Mitchell Marsh cameo—so selectors should hand that fearless lower-order disruptor role to Tasmanian all-rounder Nikhil Chaudhary.",
+    author: "Mack Sports Editorial Desk",
+    publishedAt: "Dec 30, 2026",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "THE PUB DEBATE • PART 1",
+        title: "Why Not a Mitch Marsh Cameo?",
+        body: "Marsh is smashing white-ball tons—but Law 24 blocks load-management subs in Tests, and he has locked in on the 2027 ODI World Cup.",
+      },
+      {
+        tag: "THE LAW 24 BLOCK • PART 2",
+        title: "No ‘Designated Hitter’ in Test Cricket",
+        body: "Walking off to save legs triggers strict penalty time under Test laws—and Marsh no longer bowls red-ball overs to balance the attack.",
+      },
+      {
+        tag: "THE REAL BOLTER • PART 3",
+        title: "Draft Nikhil Chaudhary at No. 7 or 8",
+        body: "Qualified for Australia via residency, Chaudhary already owns a Sheffield Shield 163, a 5-wicket haul, and an MCG Player-of-the-Match 66 (38).",
+      },
+      {
+        tag: "GAME CHANGER • PART 4",
+        title: "Strike Power + Genuine Leg-Spin",
+        body: "Unlike pure T20 sloggers, Chaudhary gives Cummins fifth-bowler overs on wearing Day 5 pitches alongside 90+ strike-rate firepower.",
+      },
+    ],
+    content: [
+      "Whenever Australia’s lower order bogs down on Day 5, the same pub debate sparks up across the country: why not bring Mitchell Marsh back for a one-year Test swansong as a zero-pressure, lower-order wrecking ball?",
+      "On white-ball form alone, it is easy to see the appeal. Marsh spent late 2026 bludgeoning T20I hundreds against England and tearing up the Big Bash. Imagine dropping that kind of clean power at No. 7 or No. 8 with a license to swing from the hip and flip a Test match in 25 balls.",
+      "There is just one problem: Test cricket’s rulebook—and Marsh himself—have already closed the door.",
+      "Unlike the IPL’s Impact Player rule, Test cricket doesn’t let you hide a specialist batter in the dugout to save his legs for the fourth innings. Under Law 24, substitute fielders are strictly reserved for genuine injuries sustained during the match. If a player walks off for load management, the umpires slap them with penalty time—locking them out of batting until they have served every missed minute back in the dirt.",
+      "And because Marsh no longer bowls in red-ball cricket, picking him in the lower order forces Pat Cummins and Australia’s pace attack to carry an unsustainable four-bowler workload across five days. More importantly, after stepping away from Sheffield Shield cricket and opting out of the 2027 IPL, Marsh has made it clear his focus is captaining Australia toward the 2027 ODI World Cup—not chasing a red-ball encore.",
+      "If Australian selectors want a genuine tactical disruptor who can walk out at 6/240 and turn a defensive grind into a 40-run blitz without breaking Test cricket’s rules, the answer is sitting right in front of them: Nikhil Chaudhary.",
+      "Born in Delhi and qualified for Australia via permanent residency, Chaudhary has already made his mark in green and gold—including a Player-of-the-Match 66 off 38 balls and two wickets against England right at the MCG last month. Unlike pure white-ball mercenaries who rarely touch a red ball, Chaudhary actually has the Sheffield Shield receipts to back up the fireworks, boasting a first-class century (163) and a five-wicket haul for Tasmania.",
+      "Australia’s current tail already walks back to the sheds with single-digit scores half the time. Unleashing Chaudhary at No. 7 or No. 8 forces opposing captains to push the field back immediately, gives Cummins genuine leg-spin overs on wearing Day 5 pitches, and injects the exact psychological shockwave this side needs to stop playing like the rabbit and start hunting again.",
+    ],
+  },
       {
     slug: "saint-davey-australian-crickets-perpetual-victim-rbt-seat-swap-sandpapergate",
     sport: "CRICKET",
