@@ -98,17 +98,11 @@ export default function LiveBroadcastHero() {
       sendPlayerCommand(isMuted ? 'mute' : 'unMute');
     }, 400);
   };
-
-  const embedUrl = new URL(`https://youtube.com{activeItem.videoId}`);
-  embedUrl.searchParams.set('autoplay', '1');
-  embedUrl.searchParams.set('mute', isMuted ? '1' : '0');
-  embedUrl.searchParams.set('enablejsapi', '1');
-  embedUrl.searchParams.set('loop', '1');
-  embedUrl.searchParams.set('playlist', activeItem.videoId);
-  embedUrl.searchParams.set('rel', '0');
-  embedUrl.searchParams.set('modestbranding', '1');
-  embedUrl.searchParams.set('playsinline', '1');
-  const embedSrc = embedUrl.toString();
+  const embedPath = ['', 'embed', activeItem.videoId].join('/');
+  const embedSrc =
+    'https://youtube.com' +
+    embedPath +
+    `?autoplay=1&mute=${isMuted ? 1 : 0}&enablejsapi=1&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
 
 
   return (
