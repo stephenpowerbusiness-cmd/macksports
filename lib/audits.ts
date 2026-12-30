@@ -1,59 +1,123 @@
-export type DeskAuditItem = {
-  id: string;
-  sport: string;
-  event: string;
-  matchup: string;
-  verdictBadge: string;
-  overroundTag: string;
-  selectionA: { name: string; odds: string };
-  selectionB: { name: string; odds: string };
-  angles: string[];
-};
+export type SportCategory =
+  | "All"
+  | "Racing"
+  | "NRL"
+  | "AFL"
+  | "Cricket"
+  | "NBA"
+  | "NFL"
+  | "MLB"
+  | "MLS"
+  | "EPL";
 
-export const DAILY_AUDITS: DeskAuditItem[] = [
+export interface AuditItem {
+  id: string;
+  sport: Exclude<SportCategory, "All">;
+  tier: "Aussie Core" | "US Slate" | "Across the Pond";
+  eventTitle: string;
+  marketLabel: string;
+  bookieOdds: number;
+  opposingOdds: number;
+  hitRateText: string;
+  hitCount: number;
+  sampleSize: number;
+  verdictBadge: "VALUE EDGE" | "BOOKIE TAX" | "FAIR LINE";
+  charlieNote: string;
+  updatedAt: string;
+}
+
+export const SPORT_FILTERS: SportCategory[] = [
+  "All",
+  "Racing",
+  "NRL",
+  "AFL",
+  "Cricket",
+  "NBA",
+  "NFL",
+  "MLB",
+  "MLS",
+  "EPL",
+];
+
+export const DAILY_AUDITS: AuditItem[] = [
   {
-    id: 'early-swing-totals-audit',
-    sport: 'CRICKET • BOXING DAY & BBL|16',
-    event: 'MCG 1st Innings & SCG Night Totals Watch',
-    matchup: 'Innings Total UNDER vs. Overpriced OVER Line',
-    verdictBadge: 'SYSTEMATIC UNDER EDGE 🎯',
-    overroundTag: '4.6% Margin • Swing Tax',
-    selectionA: { name: 'Innings Total OVER (Public Line)', odds: '1.88' },
-    selectionB: { name: 'Innings Total UNDER (Swing Read)', odds: '1.94' },
-    angles: [
-      'Early Swing Physics: Live grass and cloudy skies suppress first-hour boundary rates by 20–30%.',
-      'Systematic Overpricing: Retail bookies anchor totals to flat-deck averages, inflating the OVER line.',
-      'Mack Audit Play: Load into the calculator and tap "Track / Tempo Overlay (+6.0% B)" to expose the true UNDER price.',
-    ],
+    id: "rac-01",
+    sport: "Racing",
+    tier: "Aussie Core",
+    eventTitle: "Eagle Farm R7 — Open Sprint (1200m)",
+    marketLabel: "Top-3 Place vs. Fixed Win Overround",
+    bookieOdds: 2.35,
+    opposingOdds: 1.72,
+    hitRateText: "8/10 Last Starts",
+    hitCount: 8,
+    sampleSize: 10,
+    verdictBadge: "VALUE EDGE",
+    charlieNote:
+      "80% career place strike rate on firm tracks, yet the market implies just 42.6%. Classic afternoon bookie shade.",
+    updatedAt: "Today • Desk Audit",
   },
   {
-    id: 'false-shorty-sprint-audit',
-    sport: 'RACING • SPRINT SECTIONAL WATCH',
-    event: 'Public Hype Fav vs. Inside-Draw Closer',
-    matchup: 'False Shorty ($1.55) vs. Overlay Runner ($4.40)',
-    verdictBadge: 'FADE SHORTY TRAP 🛑',
-    overroundTag: '6.8% Margin • Clock Fade',
-    selectionA: { name: 'Public Hype Favourite', odds: '1.55' },
-    selectionB: { name: 'Inside-Draw Sectional Overlay', odds: '4.40' },
-    angles: [
-      'Clock Warning: Shorty burned early energy in back-to-back 400m splits and draws wide into a headwind.',
-      'True Price Gap: Stripping out mug money puts the favourite closer to $2.15, leaving clear overlay value on the rail.',
-      'Mack Audit Play: Load into the calculator and toggle "False Shorty Trap (-8.5% A)" to see the real split.',
-    ],
+    id: "cri-01",
+    sport: "Cricket",
+    tier: "Aussie Core",
+    eventTitle: "Australia Test — 1st Innings Top Order",
+    marketLabel: "Steve Smith 35+ Runs Prop",
+    bookieOdds: 1.85,
+    opposingOdds: 1.95,
+    hitRateText: "7/10 Home Tests",
+    hitCount: 7,
+    sampleSize: 10,
+    verdictBadge: "VALUE EDGE",
+    charlieNote:
+      "Implied break-even is 54.1%, while his home tempo clears 35 in 70% of recent knocks.",
+    updatedAt: "Today • Desk Audit",
   },
   {
-    id: 'clock-verified-shorty-audit',
-    sport: 'NRL / COMBAT • LINE & OVERROUND CHECK',
-    event: 'Sharp Market Line Verification',
-    matchup: 'Clock-Verified Shorty ($1.48) vs. Underdog ($2.75)',
-    verdictBadge: 'BACK SHORTY ⏱️',
-    overroundTag: '3.9% Margin • Sharp Line',
-    selectionA: { name: 'Clock-Verified Favourite', odds: '1.48' },
-    selectionB: { name: 'Market Underdog', odds: '2.75' },
-    angles: [
-      'Clean Overround: Market margin sits under 4.5%, meaning bookies are not taxing the short price.',
-      'Verified Edge: Late lineup and sectional benchmarks confirm a +6.5% true-share advantage—no need to get cute.',
-      'Mack Audit Play: Load into the calculator and tap "Clock-Verified Shorty (+6.5% A)" to verify break-even odds.',
-    ],
+    id: "nrl-01",
+    sport: "NRL",
+    tier: "Aussie Core",
+    eventTitle: "Brisbane Broncos — Futures & Try Markets",
+    marketLabel: "Reece Walsh Anytime Try / Line Tax",
+    bookieOdds: 1.90,
+    opposingOdds: 1.90,
+    hitRateText: "5/10 Away Games",
+    hitCount: 5,
+    sampleSize: 10,
+    verdictBadge: "BOOKIE TAX",
+    charlieNote:
+      "5.26% built-in juice on a coin-flip 50% hit rate. You are paying a hype tax on star power.",
+    updatedAt: "Futures Watch",
+  },
+  {
+    id: "nba-01",
+    sport: "NBA",
+    tier: "US Slate",
+    eventTitle: "US Slate — Guard Points + Assists",
+    marketLabel: "25+ P+A Alt Line Audit",
+    bookieOdds: 2.10,
+    opposingOdds: 1.82,
+    hitRateText: "7/10 With 32+ Mins",
+    hitCount: 7,
+    sampleSize: 10,
+    verdictBadge: "VALUE EDGE",
+    charlieNote:
+      "True probability sits near 46.4% after stripping the 7.5% hold—strong edge when starters log full run.",
+    updatedAt: "US Slate",
+  },
+  {
+    id: "epl-01",
+    sport: "EPL",
+    tier: "Across the Pond",
+    eventTitle: "Premier League — Shots on Target",
+    marketLabel: "Striker 2+ SOT Market",
+    bookieOdds: 1.75,
+    opposingOdds: 2.05,
+    hitRateText: "6/10 Home Fixtures",
+    hitCount: 6,
+    sampleSize: 10,
+    verdictBadge: "FAIR LINE",
+    charlieNote:
+      "57.1% implied vs. 60% actual hit rate—thin edge once the 5.9% bookmaker margin is factored in.",
+    updatedAt: "UK Wire",
   },
 ];

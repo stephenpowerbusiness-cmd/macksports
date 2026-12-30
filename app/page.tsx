@@ -15,11 +15,34 @@ const SCORE_STRIP = [
 ];
 
 
+const PINNED_SPORTS = [
+  'All',
+  'Racing',
+  'NRL',
+  'AFL',
+  'Cricket',
+  'NBA',
+  'NFL',
+  'MLB',
+  'MLS',
+  'EPL',
+  'Boxing',
+  'Combat',
+];
+
 export default function HomePage() {
   const [selectedSport, setSelectedSport] = useState<string>('All');
-  const activeSports = ['All', ...Array.from(new Set(ARTICLES.map((a) => a.sport)))];
-  const filtered = selectedSport === 'All' ? ARTICLES : ARTICLES.filter((a) => a.sport === selectedSport);
-  const [lead, ...rest] = filtered;
+
+  const matchesSport = (articleSport: string, filter: string) => {
+    const s = articleSport.trim().toLowerCase();
+    const f = filter.trim().toLowerCase();
+    if (f === 'all') return true;
+    if (f === 'epl') return s === 'epl' || s === 'soccer';
+    return s === f;
+  };
+
+  const filtered = ARTICLES.filter((a) => matchesSport(a.sport, selectedSport));
+  const [lead, ...rest] = filtered.length > 0 ? filtered : ARTICLES;
 
   return (
     <div className="min-h-screen bg-slate-100 text-slate-900">
@@ -36,12 +59,12 @@ export default function HomePage() {
             <span className="bg-emerald-500 text-slate-950 font-black px-2.5 py-0.5 rounded text-lg">MACK</span>
             <span className="text-xl font-black uppercase tracking-tight">Sports</span>
           </div>
-          <nav className="flex items-center gap-2 overflow-x-auto [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
-            {activeSports.map((sport) => (
+          <nav className="flex items-center gap-2 overflow-x-auto w-full md:w-auto pb-1 md:pb-0 [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]">
+            {PINNED_SPORTS.map((sport) => (
               <button
                 key={sport}
                 onClick={() => setSelectedSport(sport)}
-                className={`px-3 py-1 rounded text-xs font-bold uppercase transition ${
+                className={`px-3 py-1 rounded text-xs font-bold uppercase shrink-0 transition ${
                   selectedSport === sport
                     ? 'bg-emerald-500 text-slate-950'
                     : 'bg-emerald-900/70 text-emerald-100 hover:bg-emerald-800'
@@ -50,36 +73,16 @@ export default function HomePage() {
                 {sport}
               </button>
             ))}
-            <div className="flex items-center gap-2.5">
-  <Link
-    href="/audit"
-    className="bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/40 font-black text-xs px-3 py-1.5 rounded-lg uppercase tracking-wider transition"
-  >
-    Mack Audit ⚡
-  </Link>
-  <RoosterNavDropdown />
-        </div>
-          </nav>
-        </div>
-
-
-        {/* Live Score / Fixture Strip */}
-        <div className="bg-emerald-900/90 border-t border-emerald-800 px-4 py-2 overflow-x-auto">
-          <div className="max-w-6xl mx-auto flex items-center gap-3">
-            <span className="text-[10px] font-black uppercase text-emerald-300 flex items-center gap-1 shrink-0">
-              <Radio className="w-3 h-3" /> WIRE
-            </span>
-            {SCORE_STRIP.map((item, i) => (
-              <div
-                key={i}
-                className="bg-emerald-950/80 border border-emerald-700/70 rounded px-2.5 py-1 text-xs text-white shrink-0 flex items-center gap-2"
+            <div className="flex items-center gap-2.5 shrink-0 pl-1">
+              <Link
+                href="/audit"
+                className="bg-slate-800 hover:bg-slate-700 text-amber-400 border border-amber-500/40 font-black text-xs px-3 py-1.5 rounded-lg uppercase tracking-wider whitespace-nowrap transition"
               >
-                <span className="text-[10px] font-black text-emerald-400">{item.league}</span>
-                <span className="font-bold">{item.match}</span>
-                <span className="text-[10px] text-emerald-200">{item.status}</span>
-              </div>
-            ))}
-          </div>
+                Mack Audit ⚡
+              </Link>
+              <RoosterNavDropdown />
+            </div>
+          </nav>
         </div>
       </header>
 
