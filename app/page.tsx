@@ -44,46 +44,61 @@ export default function HomePage() {
   const filtered = ARTICLES.filter((a) => matchesSport(a.sport, selectedSport));
   const [lead, ...rest] = filtered.length > 0 ? filtered : ARTICLES;
 
-  return (
-        <div className="min-h-screen bg-slate-100 text-slate-900">
-      {/* Fox-Style Dual Breaking News Bar: Prominent Stationary Lead + Live Wire */}
-      <div className="bg-red-700 text-white text-xs sm:text-sm font-bold uppercase border-b-2 border-red-950 shadow-md">
-        <div className="max-w-6xl mx-auto px-4 py-2.5 sm:py-3 flex items-center gap-3.5 overflow-hidden">
-          {/* Zone 1: Stationary #1 Top-Value Headline */}
-          <div className="flex items-center gap-2.5 shrink-0 max-w-[62%] sm:max-w-[48%]">
-            <span className="bg-white text-red-700 px-2.5 py-1 rounded font-black tracking-wider text-xs shrink-0 shadow-sm">
+    return (
+    <div className="min-h-screen bg-slate-100 text-slate-900">
+      {/* Fox-Style Dual Breaking News Bar */}
+      <div className="bg-red-700 text-white text-xs sm:text-sm font-bold uppercase border-b-2 border-red-950 shadow-md overflow-hidden">
+
+        <style>{`
+          @keyframes mackWire {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+          }
+          .mack-wire-track {
+            display: flex;
+            width: max-content;
+            animation: mackWire 32s linear infinite;
+          }
+          .mack-wire-track:hover {
+            animation-play-state: paused;
+          }
+        `}</style>
+        <div className="max-w-6xl mx-auto px-4 py-2.5 flex items-center gap-3 overflow-hidden">
+          {/* Zone 1: Stationary #1 Headline */}
+          <div className="flex items-center gap-2 shrink-0 max-w-[55%] sm:max-w-[45%]">
+            <span className="bg-white text-red-700 px-2 py-0.5 rounded font-black tracking-wider text-xs shrink-0">
               BREAKING
             </span>
             {ARTICLES[0] && (
               <Link
                 href={`/article/${ARTICLES[0].slug}`}
-                className="truncate font-black tracking-tight hover:underline"
+                className="truncate font-black hover:underline"
               >
                 {ARTICLES[0].headline}
               </Link>
             )}
           </div>
 
-          {/* Broadcast Divider */}
-          <span className="text-amber-300 font-black text-base shrink-0">|</span>
+          <span className="text-amber-300 font-black shrink-0">|</span>
 
-          {/* Zone 2: Continuous Scrolling Wire (Headlines 2–6) */}
-          <div className="relative flex-1 overflow-hidden">
-            <div className="animate-mack-ticker gap-10">
+          {/* Zone 2: Single-Line Scrolling Wire */}
+          <div className="flex-1 overflow-hidden">
+            <div className="mack-wire-track items-center gap-8">
               {[...ARTICLES.slice(1, 6), ...ARTICLES.slice(1, 6)].map((item, idx) => (
                 <Link
                   key={`${item.slug}-${idx}`}
                   href={`/article/${item.slug}`}
-                  className="inline-flex items-center gap-2 text-red-50 hover:text-white transition"
+                  className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 text-red-50 hover:text-white"
                 >
                   <span className="text-amber-300 font-black">• {item.sport}:</span>
-                  <span className="font-bold">{item.headline}</span>
+                  <span>{item.headline}</span>
                 </Link>
               ))}
             </div>
           </div>
         </div>
       </div>
+
 
       {/* Ghost Media Forest Green Header */}
       <header className="bg-emerald-950 text-white border-b-4 border-emerald-500 sticky top-0 z-20">
