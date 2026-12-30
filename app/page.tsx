@@ -45,11 +45,44 @@ export default function HomePage() {
   const [lead, ...rest] = filtered.length > 0 ? filtered : ARTICLES;
 
   return (
-    <div className="min-h-screen bg-slate-100 text-slate-900">
-      {/* Breaking Ticker */}
-      <div className="bg-red-700 text-white text-xs font-bold uppercase py-1.5 px-4 flex items-center gap-2">
-        <span className="bg-white text-red-700 px-2 py-0.5 rounded font-black shrink-0">BREAKING</span>
-        <p className="truncate">{ARTICLES[0]?.headline}</p>
+        <div className="min-h-screen bg-slate-100 text-slate-900">
+      {/* Fox-Style Dual Breaking News Bar: Prominent Stationary Lead + Live Wire */}
+      <div className="bg-red-700 text-white text-xs sm:text-sm font-bold uppercase border-b-2 border-red-950 shadow-md">
+        <div className="max-w-6xl mx-auto px-4 py-2.5 sm:py-3 flex items-center gap-3.5 overflow-hidden">
+          {/* Zone 1: Stationary #1 Top-Value Headline */}
+          <div className="flex items-center gap-2.5 shrink-0 max-w-[62%] sm:max-w-[48%]">
+            <span className="bg-white text-red-700 px-2.5 py-1 rounded font-black tracking-wider text-xs shrink-0 shadow-sm">
+              BREAKING
+            </span>
+            {ARTICLES[0] && (
+              <Link
+                href={`/article/${ARTICLES[0].slug}`}
+                className="truncate font-black tracking-tight hover:underline"
+              >
+                {ARTICLES[0].headline}
+              </Link>
+            )}
+          </div>
+
+          {/* Broadcast Divider */}
+          <span className="text-amber-300 font-black text-base shrink-0">|</span>
+
+          {/* Zone 2: Continuous Scrolling Wire (Headlines 2–6) */}
+          <div className="relative flex-1 overflow-hidden">
+            <div className="animate-mack-ticker gap-10">
+              {[...ARTICLES.slice(1, 6), ...ARTICLES.slice(1, 6)].map((item, idx) => (
+                <Link
+                  key={`${item.slug}-${idx}`}
+                  href={`/article/${item.slug}`}
+                  className="inline-flex items-center gap-2 text-red-50 hover:text-white transition"
+                >
+                  <span className="text-amber-300 font-black">• {item.sport}:</span>
+                  <span className="font-bold">{item.headline}</span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </div>
       </div>
 
       {/* Ghost Media Forest Green Header */}
