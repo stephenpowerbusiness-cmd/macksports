@@ -99,9 +99,11 @@ export default function LiveBroadcastHero() {
     }, 400);
   };
 
-     const embedSrc = `https://youtube.com{activeItem.videoId}?autoplay=1&mute=${
-    isMuted ? 1 : 0
-  }&enablejsapi=1&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
+      const embedSrc =
+    'https://youtube.com' +
+    activeItem.videoId +
+    `?autoplay=1&mute=${isMuted ? 1 : 0}&enablejsapi=1&loop=1&playlist=${activeItem.videoId}&rel=0&modestbranding=1&playsinline=1`;
+
 
   return (
     <section className="bg-[#0F172A] text-white border-b-4 border-[#D97706]">
