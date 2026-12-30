@@ -71,7 +71,7 @@ export default function HomePage() {
             </span>
             {ARTICLES[0] && (
               <Link
-                href={`/article/${ARTICLES[0].slug}`}
+              href={`/news/${ARTICLES[0].slug}`}
                 className="truncate font-black hover:underline"
               >
                 {ARTICLES[0].headline}
@@ -87,7 +87,7 @@ export default function HomePage() {
               {[...ARTICLES.slice(1, 6), ...ARTICLES.slice(1, 6)].map((item, idx) => (
                 <Link
                   key={`${item.slug}-${idx}`}
-                  href={`/article/${item.slug}`}
+                  href={`/news/${item.slug}`}
                   className="inline-flex items-center gap-1.5 whitespace-nowrap shrink-0 text-red-50 hover:text-white"
                 >
                   <span className="text-amber-300 font-black">• {item.sport}:</span>
@@ -134,6 +134,7 @@ export default function HomePage() {
         </div>
       </header>
 
+
       <LiveBroadcastHero />
 
 
@@ -147,6 +148,7 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-3 gap-5 items-start">
             {/* Left Column (2/3 width): Lead Story + Secondary Stories stacked tightly */}
             <div className="lg:col-span-2 space-y-5">
+             
               <article className="bg-white rounded-xl border-t-4 border-emerald-600 shadow-sm p-6 flex flex-col">
                 <div>
                   <div className="flex items-center justify-between text-xs font-black uppercase mb-2">
@@ -177,7 +179,7 @@ export default function HomePage() {
                   </Link>
                 </div>
               </article>
-
+              
               {/* Secondary Stories Grid tucked directly below Lead Story */}
               {rest.length > 0 && (
                 <div className="grid md:grid-cols-2 gap-5 items-start">
