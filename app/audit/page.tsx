@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { DAILY_AUDITS, SPORT_FILTERS, SportCategory, AuditItem } from "@/lib/audits";
 
 export default function MackAuditPage() {
@@ -41,30 +42,46 @@ export default function MackAuditPage() {
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-900 pb-16">
-      <section className="bg-[#0F172A] text-white border-b-4 border-[#D97706]">
-        <div className="max-w-6xl mx-auto px-4 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#065F46] text-emerald-100 text-xs font-bold uppercase tracking-wider mb-3">
-              <span>⚡ Mack Audit Desk • Charlie V. Wilson</span>
-            </div>
-            <h1 className="text-3xl md:text-4xl font-black tracking-tight">
-              Prop Hit-Rate &amp; Bookie Tax Watchdog
-            </h1>
-            <p className="text-slate-300 mt-2 max-w-2xl text-sm md:text-base">
-              Strip out hidden bookmaker overround and test player prop &amp; racing hit rates against break-even math before you take a price.
-            </p>
+       <section className="bg-[#0F172A] text-white border-b-4 border-[#D97706]">
+        <div className="max-w-6xl mx-auto px-4 pt-4 pb-8">
+          <div className="flex items-center justify-between border-b border-slate-800 pb-3 mb-5">
+            <Link
+              href="/"
+              className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-wider text-emerald-400 hover:text-emerald-300 transition"
+            >
+              <span>← Back to Mack Sports Desk</span>
+            </Link>
+            <Link
+              href="/studio"
+              className="text-xs font-extrabold uppercase tracking-wider text-slate-300 hover:text-white transition"
+            >
+              24/7 Live Studio 📺
+            </Link>
           </div>
-          <div className="bg-slate-800/90 border border-slate-700 rounded-xl p-4 w-full md:w-72">
-            <p className="text-xs uppercase tracking-wider text-[#D97706] font-bold">
-              Charlie’s Desk Rule
-            </p>
-            <p className="text-xs text-slate-200 mt-1 leading-relaxed">
-              &ldquo;Never judge a price by the payout alone—if the bookie hold tops 6% or the hit rate trails implied odds, walk away.&rdquo;
-            </p>
+
+          <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+            <div>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#065F46] text-emerald-100 text-xs font-bold uppercase tracking-wider mb-3">
+                <span>⚡ Mack Audit Desk • Charlie V. Wilson</span>
+              </div>
+              <h1 className="text-3xl md:text-4xl font-black tracking-tight">
+                Prop Hit-Rate &amp; Bookie Tax Watchdog
+              </h1>
+              <p className="text-slate-300 mt-2 max-w-2xl text-sm md:text-base">
+                Strip out hidden bookmaker overround and test player prop &amp; racing hit rates against break-even math before you take a price.
+              </p>
+            </div>
+            <div className="bg-slate-800/90 border border-slate-700 rounded-xl p-4 w-full md:w-72">
+              <p className="text-xs uppercase tracking-wider text-[#D97706] font-bold">
+                Charlie’s Desk Rule
+              </p>
+              <p className="text-xs text-slate-200 mt-1 leading-relaxed">
+                &ldquo; Never judge a price by the payout alone—if the bookie hold tops 6% or the hit rate trails implied odds, walk away.&rdquo;
+              </p>
+            </div>
           </div>
         </div>
       </section>
-
       <div className="max-w-6xl mx-auto px-4 mt-8 space-y-8">
         <section className="bg-white rounded-2xl shadow-sm border border-slate-200 p-6">
           <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-100">
