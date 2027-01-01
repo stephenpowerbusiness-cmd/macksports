@@ -25,7 +25,133 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
+       /* DRAFT 1 — UNCOMMENT SATURDAY (JAN 2, 2027)
+  {
+    slug: "scg-series-decider-why-selectors-cant-put-mitchell-starc-on-ice",
+    sport: "Cricket",
+    headline: "SCG Series Decider: Why Selectors Can’t Put Mitchell Starc on Ice",
+    summary:
+      "With Australia staring down a potential first home Test series defeat to New Zealand in 33 years, Mitchell Starc’s Saturday fitness test is about winning Monday’s SCG decider—not protecting him for India.",
+    author: "Charlie V. Willison",
+    publishedAt: "Jan 2, 2027",
+    readTime: "3 min read",
+    slides: [
       {
+        tag: "SCG SERIES DECIDER • PART 1",
+        title: "Home Streak on the Line",
+        body: "Australia faces its first home Test series loss to New Zealand in 33 years if Tom Latham’s Black Caps escape Sydney unbeaten.",
+      },
+      {
+        tag: "FITNESS TEST • PART 2",
+        title: "Starc & Renshaw Return",
+        body: "Sidelined since tearing his hamstring in Adelaide, Mitchell Starc faces a decisive Saturday bowling test alongside fellow returnee Matt Renshaw.",
+      },
+      {
+        tag: "SELECTION CALL • PART 3",
+        title: "No Holding Back for India",
+        body: "Despite the five-Test India tour departing 24 hours after Sydney wraps up, Starc insists his sole focus is Monday’s first ball.",
+      },
+      {
+        tag: "MACK AUDIT WATCH • PART 4",
+        title: "Track Team Sheet Price Swings",
+        body: "When a frontline strike bowler clears medicals late, match odds swing sharply—run revised Australia win quotes through Mack Audit first.",
+      },
+    ],
+    content: [
+      "With Australia staring down a potential first home Test series defeat to New Zealand in 33 years, the selection room conversation ahead of Monday’s series decider at the SCG comes down to a simple question: do you protect Mitchell Starc for India, or do you throw everything at winning the match right in front of you?",
+      "Starc, sidelined since tearing his hamstring in Adelaide and missed desperately during the Boxing Day draw at the MCG, was back running and batting in the SCG nets before facing a decisive Saturday bowling test. The 36-year-old quick didn't mince words when asked about balancing Monday’s crunch clash against Australia’s five-Test tour of India departing the day after Sydney wraps up.",
+      "'I’m purely looking at this week; I’m not focused at all about the flight in 10 days' time,' Starc said.",
+      "On this desk, that is the exact mentality every selector should be backing. You do not hold back your strike weapon in a live home Test series—especially not at the SCG with the Trans-Tasman Trophy on the line. Alongside fellow hamstring returnee Matt Renshaw, who sprinted cleanly between wickets in a bid to reclaim his opening spot from Jake Weatherald, Starc’s presence changes the entire psychological equation for Tom Latham’s Black Caps.",
+      "Yes, the India flight leaves 24 hours after the final ball in Sydney. And yes, Starc has openly admitted he won't walk onto the park if he risks leaving Australia a bowler short. But if he passes his full-tilt bowling spell with medical clearance, there is no 'risk versus reward' debate to be had. You pick your best XI, square the series 1-1, and worry about Bengaluru once the trophy is back in the cabinet.",
+      "Charlie’s Desk Verdict: If Starc clears Saturday’s nets session at 100%, he takes the new ball on Monday morning. You don't trade a live home Test for a flight ticket.",
+    ],
+  },
+  */
+
+  /* DRAFT 2 — UNCOMMENT SUNDAY (JAN 3, 2027)
+  {
+    slug: "life-after-payne-haas-why-xavier-willison-holds-keys-brisbane-2027",
+    sport: "NRL",
+    headline: "Life After Payne Haas: Why Xavier Willison Holds the Keys to Brisbane’s 2027 Season",
+    summary:
+      "With Payne Haas reuniting with Wayne Bennett at South Sydney, 24-year-old Xavier Willison steps into Brisbane’s alpha forward role—with his 2028 PNG Chiefs exit already looming.",
+    author: "Charlie V. Willison",
+    publishedAt: "Jan 3, 2027",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "RED HILL RESET • PART 1",
+        title: "The Post-Haas Era Begins",
+        body: "Payne Haas’s blockbuster move to South Sydney leaves the biggest hole in Brisbane’s engine room in over a decade.",
+      },
+      {
+        tag: "NEXT MAN UP • PART 2",
+        title: "Willison’s Audition Year",
+        body: "At 24, Xavier Willison takes over as Brisbane’s premier middle forward—while already signed to join the expansion PNG Chiefs in 2028.",
+      },
+      {
+        tag: "REINFORCEMENTS • PART 3",
+        title: "Veteran Grit Added",
+        body: "Mitch Barnett, Shawn Blore, Dane Gagai, and Jonah Pezet arrive at Red Hill to bolster depth around Brisbane’s spine.",
+      },
+      {
+        tag: "MACK AUDIT WATCH • PART 4",
+        title: "Compare Futures Market Margins",
+        body: "Off-season roster shake-ups inflate premiership futures margins—compare Brisbane and South Sydney prices on Mack Audit before locking in early bets.",
+      },
+    ],
+    content: [
+      "The calendar has flipped to 2027, and for the Brisbane Broncos, the post-Payne Haas era is officially no longer a hypothetical—it is the reality sitting squarely on the shoulders of Xavier Willison.",
+      "With Haas packing his bags to reunite with Wayne Bennett at South Sydney—forming a terrifying Rabbitohs pack alongside Cameron Murray, David Fifita, and Tallis Duncan—Brisbane’s engine room has undergone its biggest structural shift in a decade. While the Broncos added veteran grit through Mitch Barnett, Shawn Blore, and Dane Gagai alongside playmaker Jonah Pezet, replacing the league’s premier front-rower comes down to internal elevation.",
+      "Enter Willison. At 24, he now steps into the alpha middle-forward role at Red Hill—with one massive catch hanging over the entire campaign: he has already inked his deal to join the expansion PNG Chiefs in 2028.",
+      "In rugby league, few situations test a club’s culture faster than asking a young star to lead a forward pack for 12 months while everyone in the building knows he is walking out the door next summer. Meanwhile, down at Redfern, Bennett gets a motivated Haas—provided his pre-season finger rehab stays on track—with everything to prove.",
+      "Charlie’s Desk Verdict: Brisbane’s 2027 finals ceiling won't be decided by their outside backs. If Willison plays like a man auditioning for the NRL’s top tier rather than counting down the days to 2028, the Broncos stay in the premiership hunt. If not, South Sydney just pulled off the heist of the decade.",
+    ],
+  },
+  */
+  {
+    slug: "fighter-script-wearing-thin-australian-summer-now-or-never-sabalenka",
+    sport: "Tennis",
+    headline: "The Fighter Script Is Wearing Thin: Why This Australian Summer Is Now or Never for Sabalenka",
+    summary:
+      "Aryna Sabalenka enters the Brisbane International with a clear runway after Elena Rybakina admitted physical and mental fatigue—but after going 0-for-4 in Grand Slams across 2026, her clutch edge is on trial.",
+    author: "Charlie V. Willison",
+    publishedAt: "Jan 1, 2027",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "BRISBANE INTERNATIONAL • PART 1",
+        title: "The Familiar Script",
+        body: "Win or lose, Sabalenka’s post-match speech rarely changes—claiming emotional fire lifts her above the field—but her clutch winners dried up across 2026.",
+      },
+      {
+        tag: "GRAND SLAM DROUGHT • PART 2",
+        title: "0-for-4 Since 2025 US Open",
+        body: "After falling in both the Australian and US Open finals to Rybakina and exiting early at Roland Garros and Wimbledon, the big-point magic is missing.",
+      },
+      {
+        tag: "WINDOW CLOSING • PART 3",
+        title: "Fearless Youth Closing In",
+        body: "At 28, Sabalenka still hits harder than anyone on tour, but rising stars like Mirra Andreeva are no longer blinking in the big moments.",
+      },
+      {
+        tag: "MACK AUDIT WATCH • PART 4",
+        title: "Don't Overpay on Reputation",
+        body: "Bookmakers still price Sabalenka as the clear Melbourne favorite on past pedigree—strip the outright market margin on Mack Audit before backing short quotes.",
+      },
+    ],
+    content: [
+      "Every January in Australia, the tennis world resets with the exact same wave of optimism—players, commentators, fans, and punters all convincing themselves that this is the summer their pick lifts the Daphne Akhurst Memorial Cup at Melbourne Park.",
+      "On paper, Aryna Sabalenka enters the Brisbane International this week with what looks like a golden opening. World No. 1 Elena Rybakina has been candid about the physical and mental toll she has carried since her US Open triumph, leaving the top of the women’s draw looking vulnerable.",
+      "Yet when you look past the pre-tournament hype and examine what actually happened on the court throughout 2026, a far less comfortable truth emerges for Sabalenka: since lifting her last major trophy at the 2025 US Open, the clutch edge that once separated her from the rest of the locker room has quietly gone missing.",
+      "It has almost become an end-of-tournament punchline. Regardless of how a tight match unravels, we know the post-match script before she even sits down at the microphone: 'I’m a fighter until the end, yes I’m emotional, and I use that fire to rise to a level opponents can't match.'",
+      "The problem is that by the back half of 2026, the emotion, the mid-point grunting, and the on-court frustration were all still at maximum volume—but the defining shots were no longer landing. During her peak run, when a Grand Slam final or semifinal tightened up, you could practically set your watch by Sabalenka uncorking a thumping return or painting the outside corner with a running down-the-line winner when it mattered most.",
+      "In 2026, those moments went the other way. She fell short in both the Australian Open and US Open finals against Rybakina, suffered a stunning 10-game collapse against Diana Shnaider in Paris, bowed out early at Wimbledon, and finished the year with lopsided group-stage losses to Mirra Andreeva and Elina Svitolina at the WTA Finals.",
+      "At 28, Sabalenka is no tennis pensioner—she remains one of the most powerful ball-strikers on tour. But in elite sport, windows close faster than anyone likes to admit. With younger, fearless contenders like Andreeva already swinging freely on the biggest stages, the possibilities are no longer endless.",
+      "Charlie’s Desk Verdict: Rybakina’s admitted physical and mental fatigue gives Sabalenka a clear runway this month. If she can’t turn the volume back into big-point execution during this Australian summer, we may look back at 2027 as the year her peak window officially passed her by.",
+    ],
+  },
+  {
     slug: "once-smitten-out-magic-millions-2yo-classic-eagle-farm-preludes",
     sport: "Racing",
     headline: "Shin Soreness KO’s Gold Coast Seed Once Smitten—Opening the Door for Saturday’s Eagle Farm Preludes",
