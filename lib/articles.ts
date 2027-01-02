@@ -25,7 +25,7 @@ export interface Article {
 }
 
 export const ARTICLES: Article[] = [
-       /* DRAFT 1 — UNCOMMENT SATURDAY (JAN 2, 2027)
+       
   {
     slug: "scg-series-decider-why-selectors-cant-put-mitchell-starc-on-ice",
     sport: "Cricket",
@@ -66,7 +66,7 @@ export const ARTICLES: Article[] = [
       "Charlie’s Desk Verdict: If Starc clears Saturday’s nets session at 100%, he takes the new ball on Monday morning. You don't trade a live home Test for a flight ticket.",
     ],
   },
-  */
+  
 
   /* DRAFT 2 — UNCOMMENT SUNDAY (JAN 3, 2027)
   {
