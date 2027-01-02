@@ -109,6 +109,46 @@ export const ARTICLES: Article[] = [
     ],
   },
   */
+     {
+    slug: "eagle-farm-vo-rogue-plate-saturday-racing-desk-jan-2-2027",
+    sport: "Racing",
+    headline:
+      "Eagle Farm Magic Millions Preludes: Track Bias, Big Market Plunges & Saturday Form Watch",
+    summary:
+      "True rail and a drying Good 4 deck set the stage at HQ today as Savagery Vibe, Tempranillo, and Military Tycoon headline heavy early market moves across Eagle Farm, Randwick, and Geelong.",
+    author: "Tahlia Vance",
+    publishedAt: "Jan 2, 2027",
+    readTime: "3 min read",
+    slides: [
+      {
+        tag: "EAGLE FARM HQ • TRACK & RAIL",
+        title: "Good 4 Deck & True Rail",
+        body: "Clear 30°C skies and a Penetrometer 6.3 Good 4 surface give every runner an even shot down the Ascot straight ahead of Race 1 at 12:18 PM AEST.",
+      },
+      {
+        tag: "EARLY MARKET PLUNGE • RACE 1",
+        title: "Tempranillo $5.50 into $3.00",
+        body: "Chris Waller’s runner (No.14, Ben Thompson) has been hammered in early betting off a narrow beaten-favourite run here last start.",
+      },
+      {
+        tag: "FEATURE WATCH • RACES 7 & 8",
+        title: "Savagery Vibe & Vo Rogue Plate",
+        body: "Tony Gollan’s Savagery Vibe ($5.00 into $2.60) headlines the Nudgee Stakes before Legality ($3.00) and Spicy Miss clash in the G3 Vo Rogue Plate.",
+      },
+      {
+        tag: "INTERSTATE MOVERS • NSW & VIC",
+        title: "Saltwater & Roulette King Firmed",
+        body: "Royal Randwick R4 Saltwater ($10 into $3.80) and Geelong R8 Roulette King ($11 into $6.00) lead the strongest morning pushes down south.",
+      },
+    ],
+    content: [
+      "Brisbane racing takes centre stage today as Eagle Farm hosts the Magic Millions Preludes—highlighted by the Group 3 Vo Rogue Plate (Race 8), the Nudgee Stakes (Race 7), The Buffering (Race 6), and The Eagle Way (Race 5). With the rail in the True position and clear skies pushing temperatures toward 30°C, the surface is rated a Good 4 (Penetrometer 6.3), giving every runner an even shot down the long Ascot straight.",
+      "Early market movers tell the story of where the smart money is landing at HQ. In the opener (12:18 PM AEST), Chris Waller’s Tempranillo (R1 No.14, Ben Thompson) has been heavily backed from $5.50 into $3.00 off a narrow beaten-favourite effort here last start, taking on last-start Boxing Day winner Shiny New Deel (No.1). In Race 4, Ciaron Maher’s mare Military Tycoon (No.8) has firmed from $4.50 into $2.80 after clocking a meeting-best final 400m sectional at Doomben.",
+      "Further down the card, Tony Gollan’s Savagery Vibe (R7 No.1, Blake Shinn) has been crunched from $5.00 into $2.60 in the Nudgee Stakes, while Legality ($4.40 into $3.00) and Spicy Miss headline a sharp Group 3 Vo Rogue Plate in Race 8 (4:32 PM AEST).",
+      "Interstate at Royal Randwick (Good 4, Rail +1m), the early plunges have targeted Saltwater in Race 4 ($10 into $3.80), Cardamom in Race 6 ($2.50 into $1.95), and Horseshoe Hill in Race 9 ($4.80 into $2.25). Down in Victoria for Geelong’s Black Pearl Stakes card, Orovero ($7.00 into $4.40 in R5) and Roulette King ($11 into $6.00 in R8) lead the morning firmer sheets.",
+      "Tahlia’s Desk Verdict: With the rail True on a drying Good 4 at Eagle Farm, look for horses that can settle within four lengths of the speed and build momentum before the corner—Savagery Vibe in the Nudgee Stakes and Tempranillo in the opener map cleanly for the HQ setup.",
+    ],
+  },
   {
     slug: "fighter-script-wearing-thin-australian-summer-now-or-never-sabalenka",
     sport: "Tennis",
